@@ -1,0 +1,1203 @@
+dni,nombre_ciudadano,apellidos_ciudadano,edad,texto_solicitud,categoria_ia,prioridad_codigo
+12345612,Fructuosa,Quispe Cárdenas,64,Queja contra panadería por utilizar insumos vencidos y almacenar sacos de harina en ambientes húmedos con presencia de plagas.,ALTO,3
+24693580,Clara,Rojas Cárdenas,36,Denuncia contra local nocturno que opera bajo fachada de bar excediendo los ruidos permitidos durante la madrugada.,ALTO,3
+66779900,Sebastiana,Ccori Huamán,66,Solicitud de inspección a obra civil que realiza vaciado de concreto sin haber colocado mallas de protección peatonal.,ALTO,3
+60708090,Silverio,Gutiérrez Flores,43,Solicitud de inspección a depósito de llantas al aire libre que acumula agua propiciando focos de zancudos.,ALTO,3
+12543679,Baudilio,Pari Cutipa,53,Solicitud de pintado e insonorización básica estética de las puertas del auditorio comunal del sector.,MEDIO,2
+24135698,Toribia,Zavala Huamán,81,Hundimiento severo de terreno en la plaza principal compromete estabilidad de postes y redes.,CRITICO,4
+45687901,Aurelio,Mendoza Pampa,50,Tramitación de certificado de compatibilidad de uso comercial para la apertura de una librería de barrio.,BAJO,1
+45566678,Eloy,Soto Ramos,54,Queja formal contra vecino por construir un alero que invade el espacio aéreo de mi propiedad drenando agua de lluvia a mi patio.,ALTO,3
+30405060,Gregoria,Fernández Lázaro,48,Solicitud de demolición de muro de adobe rajado que amenaza con caer sobre la vereda peatonal de la avenida.,ALTO,3
+50612483,Teófilo,Cárdenas Zavala,85,Puente peatonal con bases socavadas por torrentes del río presenta riesgo inminente.,CRITICO,4
+46815824,Justo,Soto Ramos,53,Solicito una constancia de no registrar adeudos tributarios pendientes de pago para tramitar una fianza bancaria formal.,BAJO,1
+78901278,Benigna,Fernández Soto,60,Queja por la falta de tapas de concreto en tres buzones de la red de alcantarillado público recientemente abierta.,ALTO,3
+74152896,Tomas,Maitland Castiglione,77,Sustento de emergencia por inundación de local escolar por desborde de acequia colindante en lluvias.,CRITICO,4
+22684514,Vielka,Alvarado Paucar,31,Petición de capacitación municipal en gestión de residuos sólidos para los comerciantes del mercado central.,MEDIO,2
+46789012,Gregoria,Fernández Lázaro,48,Petición de apoyo con insecticidas para control de plagas de plantas ornamentales en el parque integrador.,MEDIO,2
+66778899,Nicanor,Chávez Mendoza,45,Solicitud de nivelación de las veredas de acceso al municipio para facilitar el paso de adultos mayores.,MEDIO,2
+90909090,Avelino,Mamani Gutierrez,62,Denuncia por colapso de silo informal en vivienda colindante que está filtrando aguas servidas hacia las bases de mi domicilio.,ALTO,3
+89652315,Genoveva,Zavala Ramos,80,Canal ganadero destruido por deslizamiento deja sin agua a cientos de cabezas de vacunos.,CRITICO,4
+88990011,Casimiro,Mendoza Soto,55,Solicitud de un inspector de transporte municipal para ordenar el flujo vehicular en la hora pico escolar.,MEDIO,2
+35412881,Félix,Flores Ramos,75,Aguas residuales inundan el centro de salud local por colapso de tubería matriz de desagüe.,CRITICO,4
+34567892,Hermógenes,Huamán Rojas,58,Solicitud de retiro de raíces secas de un árbol talado que obstruye el libre diseño del jardín central.,MEDIO,2
+23568914,Clotilde,Yauri Vilca,80,Caída de poste de alta tensión sobre la vía pública genera chispas y amaga cortocircuito masivo cerca de viviendas de material noble.,CRITICO,4
+34345668,Clara,Rojas Cárdenas,35,Solicito el certificado de parámetros urbanísticos para el diseño y construcción futura de un inmueble familiar.,BAJO,1
+63254104,Epitacio,Gutiérrez Vílchez,83,Caída de rocas del cerro bloquea manantial que abastece de agua limpia al pueblo.,CRITICO,4
+85961205,Aniceto,Cárdenas Chávez,77,Derrumbe corta tubería de agua potable principal dejando sin servicio a la posta.,CRITICO,4
+55881178,Estela,Mendoza Soto,53,Tramitación de divorcio de mutuo acuerdo por la vía administrativa municipal rápida cumpliendo con las causales de ley.,BAJO,1
+77991155,Eulogia,Rojas Cárdenas,68,Queja formal contra granja avícola informal colindante con la zona urbana por generar malos olores y plagas de moscas.,ALTO,3
+45674568,Marciana,Soto Ramos,57,Petición de apoyo municipal con motoguadañas para el podado técnico del césped crecido en las bermas de la avenida.,MEDIO,2
+89031268,Lucía,Huamán Cárdenas,36,Consulta administrativa formal sobre las bases y lineamientos del próximo presupuesto participativo distrital.,BAJO,1
+12536984,Ananías,Escriba Palacios,83,Peligro de derrumbe de cornisa de adobe antigua de la sede municipal sobre vereda peatonal concurrida.,CRITICO,4
+25262729,Camilo,Ramos Quispe,56,Solicitud de inspección preventiva en el canal pluvial abierto para programar su limpieza antes del invierno.,MEDIO,2
+78451296,Primitiva,Quispe Mendoza,66,Desborde de canal de aducción de la microcentral hidráulica inunda la escuela de primaria perdiendo material educativo.,CRITICO,4
+45678945,Toribio,Chávez Gutiérrez,61,Queja contra cevichería que arroja baldes de agua con grasa y restos de mariscos directo a la pista pública al cerrar.,ALTO,3
+89031288,Leocadia,Fernández Soto,40,Denuncia contra depósito de reciclaje que acumula plásticos bloqueando el libre tránsito por las aceras de la cuadra.,ALTO,3
+35412880,Feliciano,Flores Ramos,71,Colapso de redes de alcantarillado satura de aguas servidas los pasadizos de la posta médica.,CRITICO,4
+13579247,Cipriano,Soto Ramos,62,Petición de apoyo con un camión cisterna de agua potable para llenar los tanques de reserva del comedor comunitario.,MEDIO,2
+33770067,Tomasa,Mendoza Soto,72,Inscripción ordinaria de nacimiento extemporáneo de un menor de edad adjuntando certificado de nacido vivo oficial.,BAJO,1
+99002233,Ruperto,Pilco Vilca,52,Solicitud de fiscalización ambiental por lavado de camiones cisternas de combustible en descampados agrícolas cercanos.,ALTO,3
+15426302,Amadeo,Mendoza Rivera,76,Erosión destruye tramo de vía de acceso turístico incomunicando hospedajes locales.,CRITICO,4
+45697812,Clotilde,Gutiérrez Flores,67,Petición de una campaña integral de vacunación antirrábica preventiva para los canes domésticos organizada por la comuna.,MEDIO,2
+22563478,Asunta,Pari Cutipa,65,Trámite regular de rectificación de numeración de predio urbano por duplicidad detectada en la manzana L.,BAJO,1
+44556600,Isauro,Mendoza Vicente,50,Queja vecinal por taller de carpintería que cepilla madera en la vía pública cubriendo de aserrín fino las casas del Jirón.,ALTO,3
+11335511,Petronila,Soto Ramos,63,Solicito una constancia formal de no adeudar arbitrios municipales correspondientes a los periodos fiscales pasados.,BAJO,1
+80828496,Crispín,Zavala Quispe,58,Trámite de rectificación de datos por variación del número de documento de identidad del propietario del inmueble.,BAJO,1
+47158299,Marciana,Vilcapuma Espíritu,74,Huaico cubre canales de regadío y campos de cultivo con lodo espeso en San Jerónimo.,CRITICO,4
+34567857,Erminia,Gutiérrez Mendoza,44,Solicitud de instalación de carteles informativos sobre rutas de evacuación preventiva en el local multifamiliar.,MEDIO,2
+99001123,Eufemia,Fernández Suyo,50,Petición de donación de libros y estanterías usadas para implementar la biblioteca del club juvenil comunal.,MEDIO,2
+66028958,Nélida,Pilco Vilca,36,Petición de señalización horizontal indicando zona escolar frente a la cuna guardería municipal del barrio.,MEDIO,2
+56789056,Inés,Gutiérrez Mendoza,37,Denuncia por crianza insalubre de más de quince canes en un departamento pequeño generando olores y ruidos molestos.,ALTO,3
+89122099,Agapito,Rojas Chávez,53,Solicitud de reposición de focos led quemados en los postes interiores de la alameda de la peruanidad.,MEDIO,2
+77003389,Apolinaria,Zavala Ramos,63,Tramitación de certificado de compatibilidad de uso comercial para el funcionamiento de un bazar minorista de ropa.,BAJO,1
+56789078,Baudilio,Mendoza Vicente,53,Denuncia contra taller de calzado por quemar saldos de jebe y pegamentos sintéticos por las tardes emanando humo denso.,ALTO,3
+23547691,Nélida,Chávez Huamán,49,Solicito visación técnica de memoria descriptiva de lote residencial para trámite notarial de saneamiento de propiedad.,BAJO,1
+23568918,Clotilde,Yauri Vilca,83,Caída de poste de alta tensión genera chispas y amaga cortocircuito cerca de casas.,CRITICO,4
+93260415,Adolfo,Gutiérrez Ramos,55,Solicitud de clausura de un salón de billar que opera hasta altas horas de la madrugada permitiendo peleas callejeras afuera.,ALTO,3
+10475872,Zenón,Alvares Huamán,74,Desborde violento del río Cañete inunda sembríos agrícolas y rodea bases de viviendas.,CRITICO,4
+79149157,Nicanor,Rojas Cárdenas,44,Tramitación de separación de cuerpos por mutuo acuerdo en la vía municipal rápida según la ley correspondiente.,BAJO,1
+58691235,Rufino,Mendoza Soto,76,Granizada severa tumba techo de calamina de comedor popular dejando sin alimentos a ancianos.,CRITICO,4
+69132456,Apolinaria,Vicente Huamán,82,Grieta de 15 centímetros divide el piso de la loza deportiva tras sismo leve detectado en la sierra.,CRITICO,4
+45464749,Ricardina,Chamilco Soto,58,Petición de un lote de escobas industriales y recogedores para las jornadas de limpieza dominical del mercado.,MEDIO,2
+88990044,Anselmo,Huamán Flores,57,Denuncia por almacenamiento informal de baterías de plomo usadas y chatarra electrónica expuestas a las lluvias de temporada.,ALTO,3
+78109034,Benigna,Chávez Gutiérrez,65,Queja contra cevichería del mercado por evacuar agua con residuos orgánicos directo al canal pluvial de la avenida.,ALTO,3
+90234769,Fructuosa,Quispe Cárdenas,63,Solicito la exoneración total de los arbitrios acumulados al amparo de la ley del adulto mayor y pensionista.,BAJO,1
+77889912,Braulio,Chávez Gutiérrez,70,Petición de apoyo con un camión compactador para recolectar maleza y ramas cortadas tras jornada de poda vecinal.,MEDIO,2
+99336623,Bonifacio,Chávez Gutiérrez,55,Trámite regular para la expedición de carné de sanidad del personal operativo de una empresa de catering local.,BAJO,1
+63245178,Epitacia,Gutiérrez Vílchez,79,Caída de rocas daña infraestructura de captación de agua limpia del manantial que surte al pueblo.,CRITICO,4
+22334477,Eloy,Huamán Flores,54,Denuncia por la presencia de una jauría de canes guardianes sueltos en un taller mecánico que atacan a transeúntes del barrio.,ALTO,3
+26417893,Elisabeth,Chávez Mendoza,61,Caída de rocas de gran tamaño sobre los techos de calamina de tres viviendas por el debilitamiento del cerro.,CRITICO,4
+36985214,Demetrio,Salazar Palomino,69,Derrumbe de pirca de piedra antigua sepulta canal secundario dejando sin agua de regadío a la asociación de productores de alfalfa.,CRITICO,4
+78451204,Primitiva,Quispe Mendoza,70,Desborde de canal inunda aulas de escuela de primaria perdiendo textos escolares.,CRITICO,4
+88990034,Leocadia,Quispe Zavala,40,Solicitud de parchado de una canaleta menor de concreto en el patio de reuniones comunes de la asociación vecinal.,MEDIO,2
+89210346,Antonia,Vilca Fernandez,43,Petición de un lote de baldes y contenedores para el almacenamiento ordenado de agua en el comedor popular central.,MEDIO,2
+50612478,Teófilo,Cárdenas Zavala,81,Solicitud de evacuación de emergencia por agrietamiento estructural grave y asentamiento en las bases del puente peatonal que cruza el río.,CRITICO,4
+78910234,Vicenta,Soto Huanca,46,Solicito la aprobación del plan de contingencia para el desarrollo de una feria gastronómica vecinal de fin de semana.,BAJO,1
+24262830,Benjamín,Flores Rojas,61,Petición formal de rectificación de error en la fecha de registro civil de la partida de matrimonio de mis padres.,BAJO,1
+36985217,Demetrio,Salazar Palomino,71,Derrumbe de pirca de piedra sepulta canal secundario dejando sin agua a alfalferos.,CRITICO,4
+47158297,Marciana,Vilcapuma Espíritu,72,Huaico inunda canales agrícolas con lodo denso en el sector San Jerónimo.,CRITICO,4
+56586062,Serafín,Soto Palomino,66,Tramitación de certificado de compatibilidad de uso urbano para la apertura de una oficina de asesoría contable.,BAJO,1
+77889044,Luciano,Huamán Flores,52,Petición de duplicado de la resolución administrativa que reconoció formalmente al comité vecinal de desarrollo urbano.,BAJO,1
+34765810,Gualberto,Colque Huanca,65,Consulta técnica sobre los requisitos formales exigidos para realizar un trámite de acumulación de lotes continuos.,BAJO,1
+78899901,Clementina,Rojas Cárdenas,68,Queja vecinal por taller de soldadura que realiza trabajos nocturnos generando destellos molestos y ruidos de metales.,ALTO,3
+12543700,Ananías,Escriba Palacios,84,Cornisa vieja de adobe en riesgo de desplome inmediato sobre vereda altamente transitada.,CRITICO,4
+67819023,Ruperto,Gutiérrez Vicente,59,Solicitud de fiscalización a camal de aves informal que vierte plumas y sangre directo al sistema de alcantarillado.,ALTO,3
+55917847,Lucio,Yana Apaza,42,Solicitud de reparación de las llaves de agua y cañerías del baño público ubicado en el parque infantil.,MEDIO,2
+55992267,Tomasa,Mendoza Soto,73,Petición de apoyo con un camión compactador para retirar residuos inertes acumulados tras la remodelación del local cívico.,MEDIO,2
+36254183,Hilario,Suyo Saldaña,80,Erosión fluvial daña estribo de puente carrozable dejando caseríos incomunicados.,CRITICO,4
+67679001,Aniceto,Mendoza Vicente,62,Tramitación regular de la licencia corporativa para anuncios de publicidad exterior pintados en fachada comercial.,BAJO,1
+56987013,Gualberto,Colque Huanca,64,Solicitud de apoyo con tuberías plásticas corrugadas para canalizar un pozo menor de agua de riego comunal.,MEDIO,2
+23452346,Vicenta,Mendoza Vicente,45,Petición de señalización horizontal indicando pare frente a los accesos principales de la cuna infantil del sector.,MEDIO,2
+80012346,Erminia,Chávez Gutiérrez,44,Petición de una campaña municipal de desparasitación para mascotas domésticas orientada a la salud preventiva vecinal.,MEDIO,2
+58691240,Rufina,Mendoza Soto,84,Techo de calamina de comedor popular se desploma por peso de granizada pesada.,CRITICO-4,4
+58715960,Dionisia,Alvares Huamán,70,Denuncia por filtración de agua desde el techo del mercado hacia las conexiones eléctricas de los puestos interiores.,ALTO,3
+80259157,Primitiva,Huamán Flores,68,Petición de donación de pintura de tráfico de color amarillo para demarcar el área de estacionamiento de la posta.,MEDIO,2
+45456767,Eufemia,Quispe Zavala,50,Queja contra almacén mayorista que descarga sacos de cemento levantando polvo que afecta a los negocios de comida colindantes.,ALTO,3
+89652303,Genoveva,Zavala Ramos,86,Deslizamiento destruye canal de riego ganadero aislando hatos lecheros en Carania.,CRITICO,4
+15426399,Amadeo,Mendoza Rivera,70,Carretera turística colapsa en tramo crítico impidiendo evacuación de visitantes de la zona.,CRITICO,4
+23452345,Vicenta,Gutiérrez Mendoza,53,Denuncia por invasión de pasaje común multifamiliar con la ampliación de una pared construida fuera de los planos originales.,ALTO,3
+90901213,Marciana,Fernández Soto,57,Solicitud de podado de ramas bajas de árboles antiguos que impiden la visibilidad de las cámaras de videovigilancia.,MEDIO,2
+56708955,Silvestre,Chávez Gutiérrez,62,Denuncia por la obstrucción deliberada del pasaje peatonal de una quinta mediante la colocación de armatostes de madera.,ALTO,3
+33669923,Casilda,Mendoza Pampa,65,Petición de instalación de mallas plásticas verdes para cercar el vivero municipal de plantas nativas forestales.,MEDIO,2
+55667790,Donato,Huamán Rojas,55,Petición de apoyo con personal de maestranza municipal para el pintado general del local comunal del Vaso de Leche.,MEDIO,2
+70809001,Basilia,Chávez Soto,39,Queja contra empresa por dejar zanjas abiertas en la vereda tras instalación de redes poniendo en riesgo a peatones.,ALTO,3
+41253604,Nicanor,Soto Cárdenas,67,Fuego forestal incontrolado avanza amenazando viviendas del anexo de Putinza.,CRITICO,4
+24681357,Wenceslao,Ccori Huamán,55,Denuncia por excavación profunda e inconsulta en terreno vecino que ha rajado visiblemente la pared de mi sala.,ALTO,3
+44785690,Nélida,Pilco Vilca,37,Presentación de requisitos formales para la inscripción extemporánea de nacimiento de un menor de edad en el registro civil.,BAJO,1
+14253689,Eulogia,Vicente Soto,80,Rotura de compuerta principal en la represa de almacenamiento agrícola genera una descarga violenta que inunda valles.,CRITICO,4
+11223344,Petronila,Fernández Zavala,51,Petición de un camión cisterna para el riego semanal de los plantones nativos colocados en la ladera del cerro.,MEDIO,2
+66780368,Basilia,Chávez Soto,38,Consulta administrativa sobre la vigencia del marco normativo del presupuesto participativo para asociaciones civiles.,BAJO,1
+12457824,Primitiva,Rojas Cárdenas,69,Petición de rectificación de error material ortográfico en el apellido paterno dentro del acta de la partida de matrimonio.,BAJO,1
+11335577,Benito,Gutiérrez Vicente,50,Queja contra taller de planchado y pintura que utiliza la losa deportiva comunal para parquear vehículos siniestrados.,ALTO,3
+78013478,Amador,Mendoza Vicente,57,Queja vecinal contra pollería por densa humareda provocada por la falta de limpieza y filtros en sus ductos de grasa.,ALTO,3
+33795625,Wenceslao,Ccori Huamán,55,Solicitud de afirmado con tierra y ripio en el camino peatonal que conecta la quinta con la avenida principal.,MEDIO,2
+34679034,Fausto,Huamán Flores,53,Solicitud de inspección a hostal que opera sin licencias de Defensa Civil exhibiendo conexiones eléctricas precarias.,ALTO,3
+78789091,Vicenta,Gutiérrez Mendoza,45,Solicitud de pintado de las zonas rígidas de color amarillo frente al local de la gobernación distrital del pueblo.,MEDIO,2
+99225589,Apolinaria,Zavala Ramos,62,Petición de apoyo con un camión cisterna de agua para llenar el tanque de reserva del local comunal del sector bajo.,MEDIO,2
+41253603,Nicanor,Soto Cárdenas,66,Fuego forestal descontrolado avanza hacia viviendas del anexo alto de Putinza.,CRITICO,4
+12543698,Ananías,Escriba Palacios,83,Peligro de derrumbe de cornisa de adobe antigua de la antigua sede municipal sobre vereda peatonal altamente concurrida.,CRITICO,4
+45876901,Serapio,Quispe Zavala,61,Queja formal contra restaurante por verter aceites usados al desagüe provocando atoros recurrentes en la red de la cuadra.,ALTO,3
+12364579,Toribio,Fernández Lázaro,44,Solicitud de colocación de un cartel informativo sobre las rutas turísticas del distrito en la plaza principal.,MEDIO,2
+56799765,Petronila,Fernández Soto,64,Denuncia por venta ambulante de bebidas alcohólicas a menores de edad en los exteriores del complejo deportivo del distrito.,ALTO,3
+26471897,Elena,Chávez Mendoza,64,Caída de rocas debilita cerro y destruye techos de calamina de viviendas en Huñec.,CRITICO,4
+12543699,Ananías,Escriba Palacios,80,"Cornisa de adobe colapsa parcialmente sobre vía peatonal céntrica, peligro de desprendimiento.",CRITICO,4
+56880924,Eloy,Soto Ramos,53,Petición de devolución de la tasa por derecho de trámite de subdivisión cancelada por duplicado en ventanilla.,BAJO,1
+41253687,Nicanor,Soto Cárdenas,61,Incendio forestal descontrolado destruye plantaciones de eucalipto y se aproxima a viviendas del anexo de Putinza.,CRITICO,4
+22334478,Fructuosa,Rojas Cárdenas,71,Solicitud de pintado de líneas amarillas indicando zona rígida frente a las puertas principales de la iglesia matriz.,MEDIO,2
+55881166,Rufina,Rojas Cárdenas,52,Denuncia contra residente por construir columnas de ladrillo invadiendo la franja destinada a la construcción de veredas.,ALTO,3
+41257803,Teodora,López Palomino,71,Muros de adobe de cuna infantil con grietas severas representan alto peligro.,CRITICO,4
+56987055,Toribio,Gutiérrez Mendoza,62,Petición de devolución por pago duplicado en caja de la municipalidad respecto a la tasa de derecho de trámite de subdivisión.,BAJO,1
+89012423,Fortunata,Chávez Gutiérrez,62,Consulta técnica sobre el costo actual y vigencia del trámite de renovación del certificado general de seguridad ITSE.,BAJO,1
+12131415,Teodolinda,Choque Choque,69,Queja por la filtración de humedad desde las tuberías rotas de un baño público del mercado hacia el muro colindante de mi casa.,ALTO,3
+78451203,Primitiva,Quispe Mendoza,69,Inundación en aulas de escuela primaria por desborde de canal de microcentral.,CRITICO,4
+30507102,Luciano,Quispe Zavala,52,Petición de devolución de la tasa por derecho de trámite de copia certificada cancelada erróneamente en ventanilla.,BAJO,1
+88114477,Agripina,Mendoza Vicente,69,Denuncia contra una chatarrería que acumula fierros viejos bloqueando el libre paso peatonal por la vereda principal.,ALTO,3
+12364511,Modesta,Soto Ramos,45,Queja contra bar que opera sin certificado de zonificación vigente vendiendo alcohol hasta altas horas de la madrugada.,ALTO,3
+10254791,Ricardo,Arias Paucar,74,Bases de la iglesia matriz debilitadas por filtración masiva de aguas subterráneas.,CRITICO,4
+79029135,Clara,Ramos Yucra,35,Petición de un ciclo de charlas municipales sobre prevención de anemia y nutrición para las madres de familia.,MEDIO,2
+36521405,Baudilio,Fernández Ramos,80,Quebrada Huallampi se activa arrastrando lodo hacia sector residencial bajo del pueblo.,CRITICO,4
+89898989,Teodora,Ccahuana Quispe,53,Queja vecinal por taller de pintura de autos que trabaja en plena vía pública esparciendo gases tóxicos sin mallas.,ALTO,3
+52143703,Saturnina,Gómez Guerra,75,"Lodo taponea bocatoma de central hidroeléctrica menor, pueblo sin fluido eléctrico.",CRITICO,4
+35421879,Felicitas,Flores Ramos,74,Colapso del sistema de alcantarillado principal provoca anegamiento de aguas servidas dentro del centro de salud.,CRITICO,4
+77889933,Casilda,Quispe Zavala,65,Queja contra restaurante turístico por arrojar restos de comida en la acequia madre causando atascos de agua en el sector.,ALTO,3
+74125802,Petronila,Mendoza Soto,87,Grietas severas en puente vehicular impiden el tránsito seguro de ambulancias.,CRITICO,4
+99001133,Estela,Gutiérrez Mendoza,39,Solicitud de fiscalización ambiental a una curtiembre artesanal que desecha químicos en la acequia de regadío local.,ALTO,3
+66992256,Nicanor,Soto Huanca,60,Solicitud de colocación de barandas metálicas simples en la escalera pública de concreto que sube al asentamiento.,MEDIO,2
+77889900,Rufina,Gutiérrez Vicente,52,Petición de dictado de cursos informáticos básicos en el telecentro municipal dirigidos a amas de casa.,MEDIO,2
+91241357,Vicenta,Soto Huanca,44,Petición de poda ornamental de los arbustos que tapan la visibilidad de los carteles de tránsito locales.,MEDIO,2
+45768902,Nélida,Chávez Huamán,48,Petición de donación de kits de pintura para renovar los juegos infantiles del parquecito de la cuarta etapa.,MEDIO,2
+89652304,Genoveva,Zavala Ramos,87,Deslizamiento sepulta canal ganadero dejando sin agua establos lecheros de Carania.,CRITICO,4
+12784602,Donato,Rojas de la Cruz,67,Rocas gigantes bloquean carretera hacia Tupe impidiendo transporte de carga láctea.,CRITICO,4
+78920145,Gualberto,Fernández Zavala,58,Solicitud de pintado de las rejas del perímetro del cementerio general para frenar el desgaste por humedad.,MEDIO,2
+36251495,Agripina,Suyo Tadeo,83,Tablero de control de bomba de agua quemado por cortocircuito desabastece zona alta.,CRITICO,4
+45876902,Teodolinda,Choque Choque,69,Petición de colocación de un espejo cóncavo de tránsito en la esquina ciega del pasaje San Pedro para evitar choques.,MEDIO,2
+77891479,Valeriano,Mendoza Quispe,57,Solicito fraccionamiento del impuesto predial corriente del año en curso debido a dificultades económicas temporales.,BAJO,1
+33557799,Ananías,Fernández Quispe,46,Solicitud de fiscalización a local nocturno que no respeta el horario de cierre extendiéndose con ruidos ensordecedores.,ALTO,3
+55779933,Leocadia,Mamani Gutierrez,61,Trámite de divorcio rápido de mutuo acuerdo por la vía administrativa municipal según las causales de la ley vigente.,BAJO,1
+55992266,Santusa,Gutiérrez Mendoza,42,Denuncia por crianza insalubre de cerdos dentro del perímetro urbano del distrito generando fuertes olores nauseabundos.,ALTO,3
+47586917,Eusebio,Quispe Lázaro,71,Desborde de relavera minera por lluvias intensas amenaza arroyos de consumo ganadero.,CRITICO,4
+52143700,Saturnina,Gómez Guerra,72,Lodo bloquea la bocatoma de central hidroeléctrica dejando al pueblo sin luz por horas.,CRITICO,4
+78920177,Vitaliano,Mendoza Vicente,47,Queja formal contra un chifa por no dar mantenimiento a su extractor de aire emanando olores a grasa quemada al vecindario.,ALTO,3
+33557711,Agripina,Palomino Condori,70,Presentación de descargos formales por supuesta infracción de ornato referida al pintado de fachada residencial.,BAJO,1
+12341234,Nicanor,Chávez Gutiérrez,60,Queja formal contra metalmecánica que realiza arenado de fierros al aire libre esparciendo material tóxico en la cuadra.,ALTO,3
+25314786,Benigno,Yauri Gutiérrez,76,Caída de árbol sobre cableado de alta tensión provoca chispas sobre techos de paja de establos.,CRITICO,4
+34455567,Yolanda,Fernández Lázaro,39,Solicitud de sanción para discoteca que permite el ingreso de personas excediendo el aforo máximo permitido por ley.,ALTO,3
+89652314,Genoveva,Zavala Ramos,83,Deslizamiento de lodo destruye canal secundario aislando los suministros de riego del sector ganadero de Carania.,CRITICO,4
+23234545,Nila,Fernández Soto,41,Denuncia por la colocación de puestos ambulantes de comida rápida que obstruyen la entrada principal de la posta médica.,ALTO,3
+66778822,Maximiliano,Soto Ramos,48,Solicitud de retiro de fierros de construcción expuestos en una edificación paralizada que pone en riesgo a escolares.,ALTO,3
+77018923,Braulio,Chura Maquera,42,Solicito actualización de datos en el padrón de contribuyentes por transferencia de propiedad mediante minuta notarial.,BAJO,1
+35624105,Leonarda,Arias Tadeo,87,Lluvia extrema desborda acequia del pueblo inundando salas de diez viviendas bajas.,CRITICO,4
+55779933,Lucía,Quispe Zavala,35,Denuncia por funcionamiento de terminal de colectivos informal que bloquea las rampas de emergencia del centro de salud local.,ALTO,3
+89809192,Maximiliano,Cruz Cárdenas,48,Denuncia por almacenamiento informal de chatarra tecnológica y baterías de plomo usadas expuestas a la intemperie.,ALTO,3
+53698418,Maximina,Guerra Lázaro,75,Fuego originado por cortocircuito quema pastizales y cerca cobertizos en Vilca.,CRITICO,4
+40608001,Teofila,Fernández Soto,61,Queja contra comercializadora de gas por almacenar balones de GLP al aire libre bajo el sol sin medidas de seguridad.,ALTO,3
+56807913,Maximiliana,Cruz Cárdenas,63,Petición de colocación de un letrero que prohíba arrojar basura en la esquina del jirón histórico.,MEDIO,2
+88990033,Silvestre,Soto Ramos,63,Denuncia por alteración de linderos comunales mediante la colocación de muros de piedra invadiendo el camino carrozable.,ALTO,3
+23344557,Julio,Aylas Cárdenas,45,Solicito fraccionamiento de la deuda del impuesto predial correspondiente al ejercicio fiscal del año anterior.,BAJO,1
+69123456,Apolinario,Vicente Huamán,82,Grieta de 15 centímetros de ancho divide el piso de la loza deportiva de la comunidad tras sismo leve detectado en la sierra.,CRITICO,4
+12543678,Alejo,Mendoza Vicente,47,Queja contra depósito de fierros por realizar carga y descarga bloqueando la puerta de ingreso de una cuna infantil.,ALTO,3
+23654790,Erminia,Yana Apaza,47,Petición de una jornada de limpieza pública de malezas en las cunetas laterales de la ciclovía del distrito.,MEDIO,2
+34345657,Maximiliana,Quispe Zavala,60,Solicitud de parchado de dos baches menores en la vía auxiliar asfaltada que conecta con el centro de abastos zonal.,MEDIO,2
+66778801,Fortunata,Rojas Chávez,61,Solicitud de pintado de las líneas peatonales blancas de pare frente a la institución educativa de nivel inicial.,MEDIO,2
+90919293,Casilda,Mendoza Pampa,65,Solicitud de fiscalización a un hotel que organiza eventos sociales con orquestas en la terraza superior sin aislamiento.,ALTO,3
+55667822,Vitaliano,Soto Ramos,58,Solicito un certificado negativo de catastro para el trámite de titulación de propiedad de un solar del sector.,BAJO,1
+24153602,Toribio,Zavala Huamán,83,Hundimiento en suelo de plaza de Ayaví compromete líneas principales de agua limpia.,CRITICO,4
+56708946,Casiano,Fernández Soto,52,Solicito el certificado de parámetros urbanísticos vigentes para evaluar el diseño y ampliación de un tercer piso residencial.,BAJO,1
+70718284,Hilaria,Huamán Lázaro,64,Petición de apoyo con calaminas para reparar filtraciones menores en el techo del almacén del vaso de leche.,MEDIO,2
+14235689,Eulogio,Vicente Soto,80,Rotura de compuerta principal en la represa agrícola genera descarga violenta que inunda valles.,CRITICO,4
+10305071,Silvestre,Gutiérrez Mendoza,62,Solicitud de afirmado menor de terreno con ripio en la zona destinada a estacionamiento público de la posta médica.,MEDIO,2
+56799766,Hermógenes,Soto Huamán,66,Petición de donación de sacos de arena preventivos para reforzar el canal de riego artesanal de la comunidad alta.,MEDIO,2
+58691236,Rufina,Mendoza Soto,80,"Techo de comedor popular colapsa por peso de granizada, se necesita ayuda humanitaria.",CRITICO,4
+90142356,Lucio,Soto Huamán,64,Solicitud de demolición de un alero de concreto construido sin soporte técnico que presenta grietas visibles sobre la vereda.,ALTO,3
+66880023,Vitaliano,Ccahuana Quispe,58,Solicitud de inspección preventiva de los árboles antiguos del Jirón para descartar ramas secas con riesgo de quiebre.,MEDIO,2
+50612479,Teófila,Cárdenas Zavala,79,Bases de puente peatonal socavadas por torrentes fluviales presentan riesgo inminente de caída.,CRITICO,4
+15463982,Amada,Mendoza Rivera,74,Desprendimiento del talud inferior de la carretera de herradura turística incomunica hospedajes.,CRITICO,4
+34657890,Rufina,Mendoza Quispe,70,Solicitud de inspección técnica a vivienda antigua cuyo techo de vigas de madera presenta peligro inminente de colapso.,ALTO,3
+47586915,Eusebio,Quispe Lázaro,68,Relavera minera informal se desborda amenazando con contaminar riachuelo de consumo.,CRITICO,4
+45769813,Yolanda,Fernández Lázaro,40,Solicito actualización del nombre del titular en el catastro municipal tras culminar el juicio de sucesión intestada.,BAJO,1
+34345656,Valerio,Soto Ramos,64,Solicitud de inspección a restaurante de parrillas que emite humo denso debido a la falta de mantenimiento de sus filtros.,ALTO,3
+89890223,Cipriano,Soto Ramos,61,Petición de devolución por pago indebido realizado en ventanilla respecto a derechos de copia fedateada archivada.,BAJO,1
+36251493,Agripina,Suyo Tadeo,81,Cortocircuito en tablero de bombeo deja sin agua potable a la parte alta urbana.,CRITICO,4
+74125863,Petronila,Mendoza Soto,85,Agrietamiento grave en la estructura del puente de acceso vehicular impide el ingreso de camiones de abastecimiento.,CRITICO,4
+10305082,Vitaliano,Fernández Soto,46,Tramitación regular de la licencia anual para la publicidad exterior adosada en los muros de una tienda comercial.,BAJO,1
+12435679,Crispín,Zavala Quispe,59,Solicitud de parchado de grietas menores en la losa de concreto del patio de reuniones de la comunidad.,MEDIO,2
+55881144,Agapito,Rojas Chávez,53,Denuncia por la obstrucción permanente del ingreso peatonal de una quinta mediante la colocación de mercadería pesada.,ALTO,3
+12354678,Sabina,Tito Huaman,48,Trámite regular para la obtención y renovación del carné de sanidad de operarios de panadería.,BAJO,1
+99113377,Erminia,Yana Apaza,46,Consulta administrativa sobre el costo de los derechos para la renovación del certificado general de seguridad ITSE.,BAJO,1
+47484951,Benjamín,Flores Rojas,60,Solicitud de desmalezado de las áreas verdes laterales de la avenida industrial para mejorar la visibilidad vehicular.,MEDIO,2
+89562301,Valeriano,Salazar Rojas,68,Reservorio comunal con fisuras estructurales profundas amenaza con vaciado violento.,CRITICO,4
+77991177,Rufina,Mendoza Vicente,53,Petición de fraccionamiento de la deuda acumulada del impuesto predial por encontrarse en situación económica vulnerable.,BAJO,1
+45678979,Asunta,Soto Ramos,50,Tramitación de divorcio rápido de mutuo acuerdo por la vía municipal no contenciosa según los requisitos normativos.,BAJO,1
+66778800,Alejo,Huamán Flores,51,Solicitud de retiro de reja metálica colocada de forma arbitraria bloqueando el paso de vehículos de emergencia en el pasaje.,ALTO,3
+25136487,Modestina,Huarcaya Cueva,70,Pérdida de plataforma de camino vecinal incomunica al anexo de Carania con la capital por lluvias.,CRITICO,4
+10254792,Ricardo,Arias Paucar,75,Filtraciones subterráneas graves amenazan las bases de la iglesia matriz histórica.,CRITICO,4
+34563456,Timoteo,Mendoza Vicente,66,Solicitud de clausura de local de juegos de azar que atiende de madrugada permitiendo desmanes de personas ebrias afuera.,ALTO,3
+36524101,Sabino,Quispe Huamán,65,Derrumbe de pircas de piedra por lluvias bloquea único sendero peatonal de evacuación.,CRITICO,4
+22334456,Alejo,Huamán Flores,54,Solicitud de reparación de las bancas de fierro forjado de la plazuela antigua que presentan óxido avanzado.,MEDIO,2
+56879013,Baldomero,Mendoza Vicente,65,Solicitud de afirmado menor en el acceso al paradero secundario de mototaxis para evitar charcos de agua.,MEDIO,2
+67098123,Nicanor,Rojas Cárdenas,43,Solicitud de demolición preventiva de una pirca de piedra antigua agrietada que da a un camino peatonal muy transitado.,ALTO,3
+52143701,Saturnina,Gómez Guerra,73,Lodo y piedras taponean bocatoma de hidroeléctrica menor dejando al pueblo sin luz.,CRITICO,4
+46802468,Lucio,Yana Apaza,42,Denuncia contra hostal por ruidos escandalosos y peleas constantes de huéspedes en la vía pública alterando el orden vecinal.,ALTO,3
+55779911,Agapito,Quispe Cárdenas,59,Denuncia por rotura de tubería de agua de regadío por malas maniobras de un camión pesado inundando la calle del pueblo.,ALTO,3
+23654722,Fructuosa,Huamán Flores,65,Solicito la visación técnica de planos de arquitectura de lote para trámite notarial de prescripción adquisitiva de dominio.,BAJO,1
+36251494,Agripina,Suyo Tadeo,82,"Cortocircuito quema tablero de control de bomba de agua, sector alto sin suministro.",CRITICO,4
+69123461,Apolinario,Vicente Huamán,86,Profunda grieta en losa deportiva comunal tras sismo compromete cimientos vecinos.,CRITICO,4
+22334466,Bonifacio,Mendoza Vicente,56,Denuncia contra mecánicas de motos que prueban motores a altas revoluciones en el pasaje peatonal provocando ruido excesivo.,ALTO,3
+30507090,Casimiro,Mendoza Vicente,56,Solicitud de retiro de un cartel publicitario luminoso de gran tamaño instalado deficientemente con riesgo eléctrico.,ALTO,3
+12355333,Teofila,Mendoza Soto,61,Solicito la autorización municipal para la colocación de un toldo enrollable de lona sobre el frontis de un local de ropa.,BAJO,1
+56567878,Nestor,Huamán Flores,47,Denuncia por instalación clandestina de tubería de desagüe que vierte directamente a un descampado abandonado del sector.,ALTO,3
+10254789,Ricardo,Arias Paucar,73,"Filtración de agua subterránea masiva está debilitando las bases de la iglesia matriz del pueblo, declarada patrimonio cultural.",CRITICO,4
+45871238,Lucía,Ramos Quispe,65,Canal de regadío colapsado provoca inundaciones en corrales ganaderos de la parte alta.,CRITICO,4
+22334489,Braulio,Gutiérrez Mendoza,70,Solicitud de afirmado con ripio fino en la bajada peatonal de tierra que conecta el sector alto con las escaleras de concreto.,MEDIO,2
+47851202,Restituto,Chamilco Flores,73,Incendio de pastizales se aproxima peligrosamente a depósito central de gas GLP.,CRITICO,4
+47158294,Marcial,Vilcapuma Espíritu,67,"Lodo de huaico sepulta bocatomas agrícolas en San Jerónimo, riesgo de pérdida de cosechas.",CRITICO,4
+15984729,Héctor,Rojas Gutiérrez,60,Deslizamiento en sector Callanca amenaza con destruir tubería matriz de agua limpia.,CRITICO,4
+24153605,Toribio,Zavala Huamán,86,Fisura en suelo de plaza principal expone redes de agua potable a contaminación.,CRITICO,4
+99001145,Luciano,Huamán Flores,51,Petición de señalización horizontal reflectante en los rompemuelles de asfalto ubicados en la calle de acceso comercial.,MEDIO,2
+45871237,Lucio,Ramos Quispe,66,Canal de regadío matriz colapsado inunda corrales afectando animales menores y rebaños de ovejas.,CRITICO,4
+12784598,Donato,Rojas de la Cruz,63,Caída de rocas en la vía hacia Tupe impide el paso de camiones de carga de lácteos.,CRITICO,4
+55881145,Delfina,Flores Condori,38,Petición de apoyo con personal técnico para evaluar las luminarias del parque central que parpadean constantemente.,MEDIO,2
+23568920,Clotilde,Yauri Vilca,85,Poste de alta tensión inclinado genera cortocircuitos cerca de casas de material noble.,CRITICO,4
+45697824,Rufina,Mendoza Quispe,69,Petición de rectificación de error material en el año de registro consignado en mi partida de matrimonio civil.,BAJO,1
+55881167,Vicenta,Chávez Quispe,52,Petición de duplicado de la resolución administrativa que reconoció formalmente al comité de vaso de leche sectorial.,BAJO,1
+36985215,Demetria,Salazar Palomino,70,Canal de regadío secundario obstruido por derrumbe de pirca seca deja sin agua cultivos de alfalfa.,CRITICO,4
+78243561,Timotea,Zavala Ramos,65,Caída de árbol ancestral bloquea el único puente de acceso hacia las zonas de pastoreo de Yauyos.,CRITICO,4
+45688655,Lino,Fernández Quispe,49,Solicitud de asfalto para rellenar grietas superficiales en el acceso vehicular del puente principal del distrito.,MEDIO,2
+90123412,Gualberto,Huamán Flores,64,Solicitud de fiscalización ambiental por lavado de camiones cisternas de aceite en canales agrícolas del centro poblado.,ALTO,3
+77889901,Nila,Quispe Cueva,41,Petición de una campaña informativa sobre tenencia responsable de mascotas dictada por el veterinario municipal.,MEDIO,2
+66992289,Máximo,Fernández Quispe,66,Solicito constancia de no adeudar tributos por alcabala requerida por el notario público para formalizar compraventa de lote.,BAJO,1
+63254103,Epitacio,Gutiérrez Vílchez,82,Caída de rocas bloquea manantial que surte de agua limpia a toda la localidad.,CRITICO,4
+90235691,Hermógenes,Quispe Zavala,66,Solicitud de desmalezado de las cunetas pluviales de tierra del centro poblado para evitar desbordes con las garúas.,MEDIO,2
+32145701,Gualberto,Fernández Soto,78,Muro de contención principal agrietado representa peligro de desplome sobre viviendas bajas.,CRITICO,4
+78091235,Eloy,Soto Ramos,54,Solicitud de techado menor del área de espera de la posta médica con malla raschel contra el sol.,MEDIO,2
+11235813,Cipriano,Zavala Ramos,60,Petición de rectificación de error material ortográfico en el apellido paterno consignado en la partida de defunción.,BAJO,1
+25143687,Modesto,Huarcaya Cueva,70,Pérdida de plataforma de camino vecinal incomunica al anexo de Carania con la capital de la provincia debido a lluvias torrenciales.,CRITICO,4
+45127900,Gregorio,Chamilco Vílchez,78,Ruptura de tubería de agua inunda sótanos comerciales afectando estructuras bajas.,CRITICO,4
+24680357,Serafín,Soto Ramos,67,Denuncia por rotura de vereda pública por parte de un propietario para construir rampa vehicular privada sin permiso.,ALTO,3
+57913680,Paula,Rojas Cárdenas,43,Denuncia por filtración de agua desde el segundo piso del mercado comunal hacia las cajas eléctricas de los puestos bajos.,ALTO,3
+10475874,Zenón,Alvares Huamán,76,Río Cañete desbordado inunda cultivos de papa y debilita muros de casas ribereñas.,CRITICO,4
+90129012,Eusebio,Chávez Gutiérrez,51,Solicitud de retiro de cables de telefonía cortados que cuelgan sobre las barandas de un puente peatonal de alto tránsito.,ALTO,3
+45780146,Nicanor,Chávez Gutiérrez,43,Petición de apoyo con un gasfitero municipal para resanar fugas menores en el caño de la cocina del local del vaso de leche.,MEDIO,2
+22446689,Reynaldo,Chávez Gutiérrez,46,Solicitud de desarenado de las veredas peatonales colindantes con los cerros perimétricos tras vientos fuertes.,MEDIO,2
+91360257,Olegario,Huamán Flores,54,Solicitud de fiscalización a empresa de transportes por usar la plaza principal del pueblo como paradero informal de buses.,ALTO,3
+53698416,Maximina,Guerra Lázaro,73,Fuego forestal por corto en transformador de Vilca amenaza cobertizos ganaderos.,CRITICO,4
+36251490,Agripino,Suyo Tadeo,74,Tablero de control de pozo de agua quemado por cortocircuito desabastece a la población alta.,CRITICO,4
+44770034,Anselmo,Ramos Yucra,57,Solicitud de pintado de cebras para el paso de peatones en la intersección de la avenida central con el jirón.,MEDIO,2
+12543611,Lino,Quispe Zavala,52,Presentación de requisitos legales para la inscripción extemporánea de nacimiento en los libros del registro civil municipal.,BAJO,1
+59826071,Valerio,Mendoza Tadeo,63,Denuncia contra bar local por expender bebidas alcohólicas adulteradas en botellas sin registro sanitario a jóvenes de la zona.,ALTO,3
+52146399,Leandro,Vicente Huamán,68,Subestación eléctrica inundada requiere bombeo urgente para evitar daños severos y apagón.,CRITICO,4
+32145704,Gualberto,Fernández Soto,81,Muro de contención principal presenta grietas severas con alto riesgo de colapso.,CRITICO,4
+74125896,Tomasa,Maitland Castiglione,77,Sustento de emergencia por inundación de local escolar a pocos días de iniciar el año escolar por desborde de acequia colindante.,CRITICO,4
+67809123,Isidro,Flores Condori,53,Presentación de descargo formal sustentado contra una papeleta de infracción administrativa por ocupación temporal menor.,BAJO,1
+11223378,Fortunata,Chávez Gutiérrez,61,Petición de mallas metálicas simples para reforzar de manera preventiva el corral comunal del proyecto ganadero menor.,MEDIO,2
+12123434,Máximo,Mendoza Vicente,52,Queja vecinal por taller de confecciones que opera las 24 horas provocando vibraciones molestas en las estructuras de adobe.,ALTO,3
+79135803,Valeriano,Mendoza Vicente,55,Petición de apoyo con mallas metálicas simples para cercar provisionalmente el perímetro del jardín de plantas nativas.,MEDIO,2
+90142367,Teófilo,Quispe Lázaro,64,Solicitud de ripiado y nivelación manual de la berma lateral de la avenida que acumula lodo con la garúa.,MEDIO,2
+70901234,Hermógenes,Huamán Flores,58,Queja contra carnicería del mercado vecinal que desecha vísceras en descomposición en los contenedores públicos domésticos.,ALTO,3
+67896789,Flavia,Quispe Zavala,49,Solicitud de demolición técnica de un muro de ladrillos inestable levantado de forma informal sin columnas en el callejón.,ALTO,3
+67896801,Timotea,Chávez Gutiérrez,68,Solicito una constancia de no registrar adeudos tributarios corrientes ante la gerencia de administración predial municipal.,BAJO,1
+44556690,Apolonaria,Gutiérrez Mendoza,58,Solicitud de instalación de mallas plásticas de sombra en los juegos mecánicos columpios del parque de la madre.,MEDIO,2
+53684129,Maximino,Guerra Lázaro,70,Cortocircuito en transformador del anexo de Vilca origina incendio forestal en pastizales secos.,CRITICO,4
+22334467,Asunta,Fernández Quispe,50,Solicitud de reparación de las bisagras metálicas oxidadas de las puertas de los baños públicos de la plazuela.,MEDIO,2
+22346924,Gregoria,Fernández Lázaro,47,Solicito la autorización administrativa para la colocación de un toldo desplegable no permanente sobre la vereda del negocio.,BAJO,1
+33568092,Toribio,Chávez Gutiérrez,61,Presentación de descargos formales ante una multa por pintar la fachada exterior sin la notificación previa de colores aprobados.,BAJO,1
+68037935,Justo,Soto Ramos,54,Petición de apoyo con carretillas y palas municipales para la limpieza de la maleza crecida en el canal pluvial.,MEDIO,2
+10245789,Saturnino,Alvares Vicente,72,Urgente desborde del río Cañete afecta hectáreas de cultivo de papa en la zona baja del distrito amenazando viviendas.,CRITICO,4
+53698412,Maximina,Guerra Lázaro,70,Cortocircuito en el transformador de media tensión del anexo de Vilca origina incendio forestal en pastizales secos.,CRITICO,4
+47586918,Eusebio,Quispe Lázaro,72,Desborde de relavera minera por lluvias intensas amenaza arroyos de consumo ganadero.,CRITICO,4
+60937182,Eufemia,Fernández Suyo,50,Solicitud de retiro de cables de telefonía en desuso que cuelgan peligrosamente sobre la entrada de una institución educativa.,ALTO,3
+77991134,Leocadia,Mamani Gutierrez,60,Petición de colocación de un cartel preventivo de velocidad máxima de treinta kilómetros por hora en el ingreso.,MEDIO,2
+47158296,Marciana,Vilcapuma Espíritu,71,Huaico inunda canales de regadío con lodo espeso bloqueando suministro en San Jerónimo.,CRITICO,4
+44556689,Nélida,Quispe Cárdenas,48,Solicitud de colocación de rejillas plásticas reforzadas en las cunetas peatonales para evitar atascos de hojas secas.,MEDIO,2
+36593748,Priscila,Salazar Mendoza,34,Solicitud de intervención por ruidos molestos originados por una carpintería metálica que trabaja los domingos temprano.,ALTO,3
+11345870,Hermógenes,Huamán Rojas,57,Tramitación de certificado de compatibilidad de uso industrial para un taller mecánico menor en zona de comercio zonal.,BAJO,1
+63251479,Benita,López Rivera,65,Falla estructural en vaso de represa comunal enciende las alarmas por posible desborde masivo.,CRITICO,4
+45127899,Gregorio,Chamilco Vílchez,77,Tubería matriz de agua rota inunda locales comerciales y daña bases estructurales.,CRITICO,4
+57913681,Silverio,Chávez Gutiérrez,46,Petición de donación de pintura de tráfico blanca y rodillos para demarcar los cajones de estacionamiento de la posta.,MEDIO,2
+45789214,Nicanor,Chávez Mendoza,43,Solicito la actualización del nombre del titular en los recibos de arbitrios municipales tras proceso de herencia anticipada.,BAJO,1
+77003388,Teofila,Gutiérrez Mendoza,60,Queja vecinal contra taller de planchado por emitir ruidos de lijado neumático persistentes en días feriados.,ALTO,3
+88002244,Bonifacio,Chávez Gutiérrez,56,Denuncia por la construcción clandestina de un muro divisorio cortando el libre tránsito de un sendero peatonal andino.,ALTO,3
+15984725,Héctor,Rojas Gutiérrez,56,Deslizamiento en Callanca pone en peligro inminente la tubería matriz de agua potable.,CRITICO,4
+68038046,Primitiva,Huamán Flores,69,Solicito la visación y aprobación del plan de seguridad de un establecimiento comercial dedicado al rubro de ferretería.,BAJO,1
+47125893,Marcial,Vilcapuma Espíritu,69,Huaico arrastra lodo y piedras en sector San Jerónimo obstruyendo canales y cubriendo cultivos.,CRITICO,4
+99113356,Sebastiana,Ccori Huamán,66,Petición de instalación de contenedores públicos fijos en las inmediaciones del anfiteatro municipal al aire libre.,MEDIO,2
+11335599,Rufina,Gutiérrez Mendoza,70,Queja contra panificadora por el ruido crónico del motor de su generador eléctrico de emergencia encendido toda la noche.,ALTO,3
+36524103,Sabino,Quispe Huamán,67,Derrumbe de pircas históricas por lluvias intensas bloquea el camino de evacuación.,CRITICO,4
+63254178,Epitacio,Gutiérrez Vílchez,79,Caída de rocas daña gravemente la infraestructura de captación de agua limpia del manantial que surte al pueblo.,CRITICO,4
+34577555,Hermógenes,Soto Huamán,65,Solicito copia debidamente fedateada de los planos catastrales generales de la manzana M de la urbanización del sol.,BAJO,1
+15984726,Héctor,Rojas Gutiérrez,57,Deslizamiento en sector Callanca amenaza con destruir la tubería principal de agua.,CRITICO,4
+36521498,Baudilio,Fernández Ramos,75,Deslizamiento activo de lodo en la quebrada Huallampi amenaza directamente viviendas del barrio bajo del distrito.,CRITICO,4
+44556601,Zacarías,Fernández Soto,53,Solicitud de engrasado y mantenimiento preventivo general de los arcos y estructuras metálicas del complejo deportivo municipal.,MEDIO,2
+92930415,Héctor,Rojas Vicente,55,Solicitud de retiro de cables eléctricos en desuso que cuelgan a baja altura en el ingreso de un parque infantil público.,ALTO,3
+81829394,Flavia,Cárdenas Mendoza,49,Denuncia por obstrucción de la ciclovía principal con andamios y materiales de una obra particular sin autorización.,ALTO,3
+47158293,Marciana,Vilcapuma Espíritu,69,Huaico arrastra lodo y piedras en el sector San Jerónimo obstruyendo canales de regadío y cubriendo campos de cultivo.,CRITICO,4
+67788890,Modestino,Huamán Flores,51,Solicitud de inspección por almacenamiento masivo de cartón y plástico inflamable en una vivienda sin extintores.,ALTO,3
+52146305,Leandro,Vicente Huamán,75,Subestación eléctrica inundada requiere bombeo urgente para evitar apagón general.,CRITICO,4
+33770044,Fortunata,Rojas Chávez,61,Solicitud de inspección ambiental a lavadero de autos informal que utiliza aceites químicos sin pozos de sedimentación.,ALTO,3
+36524102,Sabino,Quispe Huamán,66,Derrumbe de pircas de piedra por fuertes lluvias bloquea sendero de evacuación.,CRITICO,4
+11223367,Modesta,Huamán Flores,45,Petición de donación de calaminas galvanizadas simples para reparar el cobertizo de herramientas comunales del sector.,MEDIO,2
+23466444,Lino,Fernández Quispe,48,Consulta administrativa sobre las tasas vigentes consignadas en el TUPA para la inspección de edificaciones multifamiliares.,BAJO,1
+33557711,Martina,Fernández Soto,42,Solicitud de inspección de seguridad a casona antigua de adobe cuyos techos presentan rajaduras estructurales severas.,ALTO,3
+20406081,Agripina,Mendoza Vicente,69,Petición de donación de maceteros plásticos grandes para embellecer el ingreso del centro de atención al adulto mayor.,MEDIO,2
+35465768,Oswaldo,Soto Mendoza,51,Solicitud de inspección a un hotel que opera sin licencias de Defensa Civil y presenta cables expuestos en pasadizos.,ALTO,3
+36254185,Hilario,Suyo Saldaña,82,Erosión fluvial destruye estribo de puente aislando el paso de emergencias rurales.,CRITICO,4
+85142644,Casilda,Paucar Raymundo,88,Filtración crítica de agua de lluvia daña bases estructurales de posta de Huangáscar.,CRITICO,4
+41253688,Nicanor,Soto Cárdenas,63,"Fuego forestal rodea viviendas en Putinza, brigadas comunitarias solicitan apoyo urgente.",CRITICO,4
+45127902,Gregorio,Chamilco Vílchez,80,Tubería matriz de agua rota inunda locales comerciales y daña cimientos estructurales.,CRITICO,4
+35791468,Dionisia,Quispe Zavala,70,Solicitud de intervención por ruidos molestos originados por una carpintería metálica que labora los domingos desde temprano.,ALTO,3
+40608113,Sebastiana,Huamán Flores,64,Solicito la expedición de un certificado negativo de catastro predial para sustentar un expediente técnico registral.,BAJO,1
+35624179,Leonarda,Arias Tadeo,79,Lluvia extrema desborda acequia del pueblo inundando salas y cocinas de diez viviendas.,CRITICO,4
+66880044,Luciano,Alvarado Paucar,48,Solicito constancia de no adeudar alcabala ni impuesto predial requerida por la notaría para una compraventa.,BAJO,1
+13582480,Toribio,Rojas Chávez,63,Solicitud de mantenimiento y engrasado de los juegos infantiles columpios y subibajas del parque de la tercera etapa.,MEDIO,2
+35412879,Félix,Flores Ramos,74,Colapso del sistema de alcantarillado principal provoca anegamiento de aguas servidas dentro del centro de salud de la localidad.,CRITICO,4
+68024791,Camilo,Chávez Gutiérrez,56,Solicitud de fiscalización a local que almacena solventes químicos para calzado sin ventilación en zona densamente poblada.,ALTO,3
+47812365,Restituta,Chamilco Flores,71,Fuego avanza sin control en zona forestal colindante con depósito de balones de gas del distrito.,CRITICO,4
+14253601,Eulogia,Vicente Soto,81,Represa agrícola sufre daños en compuerta inundando valles productivos de la zona.,CRITICO,4
+74125897,Tomás,Maitland Castiglione,73,Acequia desbordada inunda aulas de colegio público impidiendo inicio programado de clases.,CRITICO,4
+44881178,Ananías,Fernández Quispe,47,Solicito la visación de planos de arquitectura para proceso notarial de rectificación de áreas y linderos del lote.,BAJO,1
+13151719,Sonia,Zavala Cárdenas,39,Solicito una constancia de no adeudar tributos prediales obligatorios para efectuar un trámite notarial de herencia.,BAJO,1
+78109234,Rufina,Chávez Gutiérrez,52,Queja vecinal contra taller de planchado de autos por emitir ruidos de lijado y martilleo persistentes los domingos.,ALTO,3
+14253675,Vicenta,Soto Mendoza,75,Río Omas erosiona defensas ribereñas y compromete bases de puente de alto tránsito vecinal.,CRITICO,4
+56567879,Clara,Rojas Cárdenas,36,Solicitud de reposición de la señalización vertical de flechas de dirección de tránsito dañada en la esquina del jirón.,MEDIO,2
+78129034,Teodora,Ccahuana Quispe,52,Consulta sobre los requisitos del TUPA para el trámite de visación de planos destinados a servicios básicos.,BAJO,1
+25634183,Martina,Lázaro Vicente,72,"Huaico inunda y bloquea la carretera de acceso a Laraos, ambulancias detenidas.",CRITICO,4
+44556699,Modestino,Chávez Gutiérrez,51,Queja formal contra residente por edificar un alero de concreto que invade el espacio aéreo de mi predio vertiendo agua pluvial.,ALTO,3
+78012547,Teofila,Fernández Quispe,40,Tramitación regular de la tarjeta de acreditación para manipulación y comercialización de alimentos en la feria.,BAJO,1
+33445567,Leandra,Rojas Cárdenas,57,Petición de apoyo con listones de madera para reparar el portón de ingreso de la granja comunal escolar.,MEDIO,2
+89351281,Efraín,Palomino Condori,47,Solicitud de mantenimiento preventivo del cerco perimétrico de la loza deportiva que tiene mallas sueltas.,MEDIO,2
+23475690,Flavia,Cárdenas Mendoza,49,Petición de poda de las ramas bajas de los árboles que tapan las señales de tránsito de giro preferencial.,MEDIO,2
+14253651,Simeón,Soto Cárdenas,77,Rocas destruyen tramo de tubería de agua termal afectando turismo y economía.,CRITICO,4
+22669934,Zenón,Rojas Flores,61,Solicitud de apoyo con operarios municipales para realizar el blanqueado con cal de los muros del cementerio público.,MEDIO,2
+30507091,Vitaliano,Fernández Soto,47,Solicitud de apoyo con un operario municipal para resanar el piso de concreto del patio de reuniones comunales.,MEDIO,2
+89623145,Genovivo,Zavala Ramos,83,Deslizamiento de lodo destruye canal secundario aislando suministros de riego en sector ganadero.,CRITICO,4
+47604859,Serafín,Soto Palomino,67,Queja contra camiones de carga que se estacionan en zona rígida impidiendo la visibilidad del cruce peatonal escolar.,ALTO,3
+77139069,Donato,Choque Choque,59,Solicitud de apoyo con motoguadañas municipales para el corte de maleza crecida en los bordes de la carretera.,MEDIO,2
+85142640,Casildo,Paucar Raymundo,81,Estructura de la posta de Huangáscar cede por filtraciones masivas de agua de lluvia en bases.,CRITICO,4
+41257805,Teodora,López Palomino,73,Pared de adobe de cuna infantil presenta abombamiento severo con alto riesgo.,CRITICO,4
+57926813,Aniceto,Mendoza Vicente,63,Denuncia penal administrativa por alteración de linderos y construcción clandestina invadiendo pasaje peatonal del barrio.,ALTO,3
+78451202,Primitiva,Quispe Mendoza,68,Desborde de canal inunda aulas de escuela primaria dañando mobiliario y textos.,CRITICO,4
+45780145,Gisela,Rojas Cárdenas,36,Queja por quema de llantas y basura plástica durante las noches por parte de recicladores informales en la ribera fluvial.,ALTO,3
+12345646,Erminia,Gutiérrez Mendoza,45,Solicito una constancia de no registrar deudas pendientes por multas tributarias en la gerencia de rentas.,BAJO,1
+33557790,Ermelinda,Vicente Chávez,55,Petición de mallas metálicas para techar el gallinero comunal del proyecto productivo de madres de familia.,MEDIO,2
+80260268,Rufina,Chávez Gutiérrez,51,Solicito una constancia de no adeudar arbitrios municipales de los periodos fiscales de los últimos tres años.,BAJO,1
+47158295,Marciana,Vilcapuma Espíritu,70,Huaico cubre canales de regadío y campos de cultivo con lodo espeso en San Jerónimo.,CRITICO,4
+90233110,Apolonaria,Chávez Gutiérrez,58,Petición de instalación de carteles de cuidado con los niños en las inmediaciones del centro recreativo infantil.,MEDIO,2
+88990156,Isidro,Gutiérrez Mendoza,53,Solicito la actualización de datos del titular del inmueble en el padrón predial tras adjudicación hereditaria por el notario.,BAJO,1
+70718283,Toribio,Fernández Lázaro,44,Queja contra una cevichería que limpia los depósitos de grasa en la vereda dejando la superficie resbalosa y peligrosa.,ALTO,3
+56708923,Eusebio,Chávez Soto,51,Solicitud de colocación de tachos fijos cilíndricos para residuos comunes en las tres paradas de autobuses de la avenida.,MEDIO,2
+52146303,Leandro,Vicente Huamán,73,Subestación eléctrica inundada requiere extracción de agua para evitar cortocircuito total.,CRITICO,4
+56890123,Olegario,Cárdenas Mendoza,54,Solicitud de colocación de rejillas metálicas de drenaje en un badén para evitar la acumulación de hojas secas.,MEDIO,2
+12435678,Clotilde,Gutiérrez Flores,67,Queja contra panadería local por el fuerte ruido persistente del motor de sus hornos industriales durante toda la noche.,ALTO,3
+80900102,Valeriano,Mendoza Quispe,56,Denuncia por venta ilegal de balones de gas en una cochera privada sin contar con las licencias de seguridad mínimas.,ALTO,3
+50612484,Teófilo,Cárdenas Zavala,86,"Bases de puente peatonal socavadas por torrentes fluviales, peligro de caída.",CRITICO,4
+35412882,Félix,Flores Ramos,76,Aguas servidas inundan centro de salud por falla masiva en red de alcantarillado.,CRITICO,4
+45127897,Gregoria,Chamilco Vílchez,72,Tubería matriz rota inunda sótanos comerciales generando grandes pérdidas materiales y grietas.,CRITICO,4
+79135924,Justo,Soto Ramos,46,Solicito la aprobación del plan de contingencia básico de seguridad para un evento religioso regular en vía pública.,BAJO,1
+45678967,Sebastiana,Gutiérrez Mendoza,66,Queja por falta de mantenimiento en el alumbrado público dejando las esquinas oscuras propiciando asaltos a los vecinos.,ALTO,3
+34577544,Teofila,Mendoza Soto,60,Petición de colocación de un cartel preventivo indicando prohibición de estacionar camiones de carga en calles angostas.,MEDIO,2
+67890190,Asunta,Soto Ramos,50,Petición de donación de pintura de tráfico amarilla y brochas para demarcar el área de estacionamiento preferencial médico.,MEDIO,2
+25634182,Martina,Lázaro Vicente,71,Huaico mantiene bloqueada la carretera hacia Laraos impidiendo paso de emergencias.,CRITICO,4
+52143704,Saturnina,Gómez Guerra,76,Lodo taponea bocatoma de hidroeléctrica menor dejando al pueblo sin luz por 24 horas.,CRITICO,4
+24693602,Alejo,Mendoza Vicente,48,Solicito la exoneración legal de arbitrios municipales anuales conforme a los beneficios de ley establecidos para jubilados.,BAJO,1
+89562302,Valeriano,Salazar Rojas,69,Reservorio de agua potable agrietado presenta riesgo de rotura y vaciado violento.,CRITICO,4
+79900012,Crispín,Zavala Quispe,59,Queja vecinal contra pollería por la densa humareda provocada por falta de limpieza en sus ductos de extracción de hollín.,ALTO,3
+63254105,Epitacio,Gutiérrez Vílchez,84,Manantial de abastecimiento comunal colapsado por caída de piedras desde el cerro.,CRITICO,4
+44556711,Agripina,Fernández Soto,68,Petición de devolución por pago cobrado indebidamente respecto al derecho de trámite de subdivisión de lote.,BAJO,1
+45796802,Honorato,Quispe Tacuri,60,Solicitud de nivelación de terreno con rodillo mecánico para habilitar un espacio de juegos tradicionales.,MEDIO,2
+23568935,Nicanor,Chávez Gutiérrez,44,Solicito la autorización municipal para la colocación de un toldo enrollable de lona sin anuncios frente a mi bodega.,BAJO,1
+25143693,Modesto,Huarcaya Cueva,75,Lluvias torrenciales causan pérdida de plataforma en camino vecinal aislando a Carania.,CRITICO,4
+78234562,Timotea,Zavala Ramos,67,"Árbol caído bloquea el puente de acceso principal a campos de pastoreo, ganado atrapado.",CRITICO,4
+56987032,Plácido,Canaza Quispe,60,Trámite de rectificación de linderos por error tipográfico en la base de datos catastral del municipio distrital.,BAJO,1
+52163984,Leandra,Vicente Huamán,70,"Huaico inunda el sótano de la subestación eléctrica del distrito, peligro de apagón general.",CRITICO,4
+52143702,Saturnina,Gómez Guerra,74,Desprendimiento de lodo bloquea bocatoma de hidroeléctrica dejando al pueblo sin luz.,CRITICO,4
+89124589,Nélida,Fernández Soto,48,Denuncia por el uso indebido de megáfonos a alto volumen por parte de comerciantes ambulantes en los linderos del hospital.,ALTO,3
+77991133,Toribio,Rojas Chávez,63,Queja contra mercado por verdir aguas de lavado de pescado directo al canal pluvial generando olores fétidos urbanos.,ALTO,3
+20406080,Rufina,Gutiérrez Mendoza,52,Denuncia contra panadería local por emanación de hollín denso debido al uso de hornos a leña con maderas tratadas con químicos.,ALTO,3
+22334455,Justo,Soto Ramos,47,Solicitud de mantenimiento de las puertas de madera de los puestos del mercado San Ildefonso.,MEDIO,2
+67098124,Feliciana,Chura Maquera,56,Petición de pintado general del mobiliario urbano bancas y postes de la plazuela de la integración.,MEDIO,2
+22456981,Modesta,Rojas Chávez,50,Solicito una constancia de habitabilidad del predio multifamiliar para la obtención de financiamiento bancario residencial.,BAJO,1
+23234557,Aurelio,Huamán Flores,48,Trámite ordinario para la rectificación de la numeración del predio urbano por discordancia con registros públicos.,BAJO,1
+78451297,Primitivo,Quispe Mendoza,68,Microcentral hidroeléctrica inundada por canal colapsado deja sin luz a escuelas y hogares.,CRITICO,4
+99001256,Honorato,Soto Ramos,59,Consulta sobre el estado de viabilidad de los proyectos vecinales presentados al presupuesto participativo anual.,BAJO,1
+41253699,Juan,Vicente Soto,69,Incendio de pastizales avanza sin control hacia las viviendas del sector alto de la localidad.,CRITICO,4
+99001122,Teofila,Fernández Quispe,42,Petición de colocación de gibas de asfalto preventivas en la calle posterior de la zona comercial del distrito.,MEDIO,2
+44556712,Honorato,Quispe Zavala,58,Solicito el certificado de parámetros urbanísticos vigentes para evaluar el diseño de un tercer piso residencial.,BAJO,1
+88990045,Aurelio,Rojas Cárdenas,49,Solicitud de reparación de las veredas de concreto de la plaza de armas que presentan fisuras leves por antigüedad.,MEDIO,2
+13579246,Priscila,Fernández Soto,34,Queja vecinal por acumulación masiva de estiércol de ganado vacuno en un corral urbano generando focos de contaminación.,ALTO,3
+23654709,Teodolinda,Choque Choque,68,Requiero la emisión del certificado catastral descriptivo de mi lote urbano para adjuntar a minuta notarial.,BAJO,1
+69123458,Apolinario,Vicente Huamán,83,"Grieta profunda cruza loza deportiva comunal tras sismo, comprometiendo muros vecinos.",CRITICO,4
+88002245,Luciano,Alvarado Paucar,49,Solicitud de apoyo con un soldador municipal para reparar los arcos metálicos de fútbol dañados de la loza.,MEDIO,2
+69607172,Apolinaria,Zavala Ramos,62,Solicitud de demolición de un muro de ladrillo pandereta inestable levantado de forma informal en el límite de un pasaje.,ALTO,3
+55992289,Modesto,Soto Huamán,53,Tramitación de la licencia corporativa para avisos publicitarios adosados en la estructura exterior de un minimarket.,BAJO,1
+40608002,Leocadia,Soto Ramos,40,Petición de señalización horizontal reflectante en las curvas del camino carrozable de ingreso al centro poblado.,MEDIO,2
+63254102,Epitacio,Gutiérrez Vílchez,81,Caída de rocas del cerro bloquea manantial de captación de agua limpia del pueblo.,CRITICO,4
+14253605,Eulogia,Vicente Soto,85,Falla en compuerta de represa agrícola inunda valles destruyendo cultivos listos.,CRITICO,4
+34455668,Estela,Suyo Palomino,38,Trámite regular de rectificación de área de terreno urbano en el catastro municipal mediante levantamiento topográfico.,BAJO,1
+34679046,Rufina,Gutiérrez Mendoza,53,Consulta sobre las tasas y costos del TUPA vigentes para el otorgamiento del certificado de inspección técnica ITSE.,BAJO,1
+55667823,Maximiliana,Huamán Flores,61,Inscripción ordinaria extemporánea de nacimiento de un menor de edad adjuntando el certificado oficial de nacido vivo.,BAJO,1
+14253674,Vicenta,Soto Mendoza,78,Desborde del río Omas inunda campos de alfalfa y pone en riesgo directo las bases del puente peatonal interdistrital.,CRITICO,4
+96853215,Silveria,Beltrán Candela,70,Laguna Piscococha llega a nivel crítico de desborde amenazando directamente viviendas de Tanta.,CRITICO,4
+44668833,Justo,Quispe Zavala,47,Solicitud de colocación de gibas de asfalto preventivas en la calle posterior de la zona escolar para ordenar el tráfico.,MEDIO,2
+57926824,Leandra,Fernández Soto,39,Solicitud de colocación de tachos públicos para colillas y papeles en los alrededores de la alameda de la cultura.,MEDIO,2
+33445588,Justina,Rojas Cárdenas,62,Solicitud de clausura para discoteca que permite el ingreso de clientes excediendo el aforo de seguridad de Defensa Civil.,ALTO,3
+14253653,Simeón,Soto Cárdenas,79,Desprendimiento de rocas destruye tubería de agua termal afectando turismo local.,CRITICO,4
+67686971,Priscila,Salazar Mendoza,34,Petición de apoyo con un operario municipal para soldar las bisagras rotas del portón del complejo deportivo.,MEDIO,2
+78234564,Timoteo,Zavala Ramos,67,Árbol ancestral derribado bloquea el único puente hacia zonas de pastoreo en Yauyos.,CRITICO,4
+14151617,Anselmo,Ramos Yucra,57,Queja formal contra taller que realiza arenado de metales al aire libre esparciendo polvo de sílice nocivo para los vecinos.,ALTO,3
+11447723,Casilda,Mendoza Pampa,64,Solicito el cambio de titularidad de la cuenta corriente de tributos por motivo de adjudicación judicial de herencia.,BAJO,1
+74125805,Petronila,Mendoza Soto,90,"Estructura vial cede tras lluvias, impidiendo paso de ambulancias de urgencia.",CRITICO,4
+96853218,Silverio,Beltrán Candela,76,Laguna Piscococha en nivel crítico de desborde por lluvias torrenciales en Tanta.,CRITICO,4
+33669945,Delfina,Flores Condori,39,Solicito copia literal del certificado negativo de catastro del lote rústico cinco para presentarlo ante el notario público.,BAJO,1
+80012557,Teodolinda,Mendoza Soto,66,Tramitación de certificado de compatibilidad de uso comercial para el legal funcionamiento de una peluquería en la zona.,BAJO,1
+11447700,Lino,Fernández Quispe,49,Queja contra bar que expende alcohol sin contar con certificado de Defensa Civil y carece de salidas de emergencia.,ALTO,3
+34567868,Teodolinda,Fernández Soto,66,Solicito la visación y aprobación del plan de contingencia de seguridad para una feria artesanal regulada de fin de semana.,BAJO,1
+24567890,Marciana,Lázaro Huamán,58,Petición de asfalto en frío para parchar tres baches pequeños que dificultan el tránsito de bicicletas.,MEDIO,2
+96853220,Silverio,Beltrán Candela,78,Laguna Piscococha llega a nivel crítico de desborde amenazando viviendas de Tanta.,CRITICO,4
+35641782,Leonardo,Arias Tadeo,82,Inundación repentina en viviendas de zona baja por colapso de acequia madre tras granizada extrema.,CRITICO,4
+22334489,Apolonaria,Gutiérrez Mendoza,59,Tramitación de la licencia corporativa anual de anuncios publicitarios adosados en fachada de centro odontológico.,BAJO,1
+85124639,Casimiro,Paucar Raymundo,84,Filtración crítica de agua lodosa en las bases del puesto de salud de Huangáscar genera riesgo.,CRITICO,4
+69607173,Oswaldo,Soto Mendoza,51,Solicitud de reposición de adoquines de concreto sueltos en el paseo peatonal turístico del centro histórico.,MEDIO,2
+85961202,Aniceto,Cárdenas Chávez,74,Derrumbe destruye tuberías de agua potable dejando sin servicio básico a pobladores.,CRITICO,4
+45688654,Valeriano,Mendoza Vicente,55,Queja contra restaurante por arrojar aceites quemados y grasas directo al drenaje público saturando las redes de la zona.,ALTO,3
+96853219,Silverio,Beltrán Candela,77,Precipitaciones elevan laguna Piscococha a nivel crítico con peligro para Tanta.,CRITICO,4
+85961201,Aniceto,Cárdenas Chávez,73,Tubería principal rota por derrumbe deja sin agua potable a toda la comunidad urbana.,CRITICO,4
+58691237,Rufina,Mendoza Soto,81,Acumulación de granizada desploma techo de calamina del comedor popular central.,CRITICO,4
+22558845,Alejo,Rojas Flores,55,Solicito una constancia de no registrar adeudos de tributos corrientes ante la gerencia de recaudación predial.,BAJO,1
+34567856,Luciano,Chávez Gutiérrez,49,Solicitud de clausura de cantina clandestina que opera sin licencias congregando delincuentes en el pasaje de la zona.,ALTO,3
+23456757,Ruperto,Mendoza Vicente,59,Presentación de descargos por presunta infracción de ornato en la refacción estética de muros de fachada de vivienda.,BAJO,1
+44568146,Timotea,Rojas Vicente,64,Solicito copia simple del acta de la sesión ordinaria de consejo municipal correspondiente al mes de marzo pasado.,BAJO,1
+55556666,Nicanor,Chávez Mendoza,45,Denuncia por bloqueo de rampa de acceso para personas con discapacidad mediante la colocación de mercadería.,ALTO,3
+99336611,Inés,Huamán Rojas,41,Petición de apoyo con un electricista municipal para reparar el interruptor general del sistema de luces de la loza.,MEDIO,2
+14253649,Simeón,Soto Cárdenas,75,Rocas destruyen tuberías de captación de agua termal afectando la economía turística local.,CRITICO,4
+24153604,Toribio,Zavala Huamán,85,Hundimiento en suelo de plaza de Ayaví compromete líneas de agua potable limpia.,CRITICO,4
+70142540,Carlos,Mendoza Huamán,51,Hundimiento en pista principal representa riesgo de volcadura de camiones pesados.,CRITICO,4
+85961234,Aniceto,Cárdenas Chávez,72,Derrumbe de gran magnitud sepulta tramo de la red de tuberías de agua potable dejando desabastecido a todo el distrito.,CRITICO,4
+33557733,Eulogia,Huamán Flores,67,Solicito la autorización municipal reglamentaria para instalar un toldo enrollable de lona sin avisos frente al negocio.,BAJO,1
+23466432,Silverio,Chávez Gutiérrez,46,Denuncia por vertido de líquidos químicos de tintorería informal directamente en el buzón de desagüe de la cuadra residencial.,ALTO,3
+67900876,Justo,Soto Ramos,47,Solicitud de intervención por invasión del derecho de vía en camino de herradura por parte de posesionarios informales.,ALTO,3
+69123460,Apolinario,Vicente Huamán,85,Grieta ancha divide piso de loza deportiva tras sismo leve detectado en la sierra.,CRITICO,4
+36254181,Hilario,Suyo Saldaña,78,"Puente carrozable pierde estabilidad por erosión fluvial del río Mala, caseríos aislados.",CRITICO,4
+58691234,Rufina,Mendoza Soto,79,"Colapso del techo del comedor popular del distrito por acumulación de granizada pesada, se requieren calaminas de urgencia.",CRITICO,4
+78787878,Efraín,Palomino Condori,47,Denuncia contra discoteca clandestina que opera los días de semana violando el toque de queda de ruidos en zona residencial.,ALTO,3
+15426303,Amadeo,Mendoza Rivera,77,Erosión daña vía de acceso turístico incomunicando hospedajes y cabañas de la zona.,CRITICO,4
+57926935,Serapio,Quispe Zavala,60,Presentación de descargos por presunta infracción administrativa de ornato en la refacción estética de muros de fachada.,BAJO,1
+77003301,Nila,Soto Huamán,43,Petición de rectificación de error material de digitación en el nombre del titular dentro de la partida de matrimonio del archivo.,BAJO,1
+23466433,Casimiro,Gutiérrez Vicente,57,Solicitud de reparación de la malla raschel del patio central del colegio de nivel primario dañada por vientos.,MEDIO,2
+90011234,Teodosia,López Huamán,67,Petición de devolución de tasa administrativa pagada por un trámite anulado de manera previa a su calificación técnica.,BAJO,1
+66778933,Leocadia,Quispe Zavala,41,Trámite ordinario para obtener la renovación del carné de sanidad del personal de atención del mercado de abastos.,BAJO,1
+78011988,Fructuosa,Huamán Rojas,71,Petición de apoyo con un camión recolector de desmonte para retirar restos de veredas rotas tras faena dominical.,MEDIO,2
+10305070,Nicanor,Chávez Gutiérrez,43,Queja formal contra la junta de regantes por cortes arbitrarios del suministro de agua para parcelas agrícolas productivas.,ALTO,3
+36524105,Sabino,Quispe Huamán,69,Bloqueo por derrumbe de pircas históricas corta vía de escape peatonal del anexo.,CRITICO,4
+26471899,Elena,Chávez Mendoza,66,Cerro debilitado deja caer rocas destruyendo techos de calamina de viviendas en Huñec.,CRITICO,4
+34586701,Héctor,Rojas Vicente,55,Solicitud de reparación de las bisagras y pasadores oxidados de las rejas de protección del anfiteatro de la alameda.,MEDIO,2
+79135802,Sonia,Gutiérrez Mendoza,38,Queja formal contra panadería por el ruido ensordecedor de su extractor industrial de aire que no apagan por las noches.,ALTO,3
+67098143,Antonia,Vilca Fernandez,44,Solicito el certificado de parámetros urbanísticos para la regularización de una edificación residencial terminada.,BAJO,1
+34765891,Ruperto,Pilco Vilca,52,Solicitud de reparación de la vereda de concreto en el paradero principal que presenta fisuras por el uso constante.,MEDIO,2
+34685791,Sabina,Tito Huaman,46,Petición de mantenimiento general de las luminarias de la losa deportiva multifuncional de la tercera etapa.,MEDIO,2
+67896790,Gregoria,Huamán Flores,51,Petición de letreros informativos con los horarios oficiales de recojo de residuos para los comercios de la cuadra.,MEDIO,2
+96587412,Sotera,Ramos Zavala,63,Colapso del colector principal de desagüe inunda con aguas negras las calles aledañas al mercado de abastos.,CRITICO,4
+25634179,Martín,Lázaro Vicente,65,Bloqueo total por huaico en carretera hacia Laraos detiene el ingreso de personal médico de apoyo.,CRITICO,4
+78901312,Donato,Rojas Cárdenas,56,Solicito la autorización municipal ordinaria para colocar un toldo enrollable de lona sin avisos frente al establecimiento.,BAJO,1
+78901290,Ruperto,Soto Ramos,52,Queja formal contra mercado de abastos por acumular jabas de madera obstruyendo las zonas señalizadas de evacuación.,ALTO,3
+25361401,Benigna,Yauri Gutiérrez,77,Poste eléctrico caído sobre establos genera cortocircuitos sobre techos de paja.,CRITICO,4
+69826071,Ezequiel,Lázaro Vicente,49,Solicitud de fiscalización a local que almacena insumos químicos para calzado sin ventilación adecuada en zona urbana.,ALTO,3
+74125804,Petronila,Mendoza Soto,89,Grietas críticas en puente de acceso impiden el ingreso de ambulancias de urgencia.,CRITICO,4
+14253604,Vicenta,Soto Mendoza,81,Río Omas erosiona ribera poniendo en riesgo estabilidad de bases del puente peatonal.,CRITICO,4
+44557788,Leocadia,Mamani Gutierrez,60,"Queja por la falta de iluminación pública por desidia en el mantenimiento, incrementando los robos en el pasaje.",ALTO,3
+46802579,Ezequiel,Huamán Flores,49,Queja contra camiones de carga pesada que se estacionan tapando la visibilidad del cruce peatonal de la escuela primaria.,ALTO,3
+34765833,Hermógenes,Rojas Cárdenas,58,Tramitación de la licencia corporativa anual de anuncios y publicidad exterior adosados en fachadas comerciales de la zona.,BAJO,1
+74125803,Petronila,Mendoza Soto,88,Grietas severas en puente vehicular impiden tránsito seguro de ambulancias y carga.,CRITICO,4
+78920157,Teófilo,Quispe Lázaro,63,Solicito copia simple del plano catastral actualizado de la tercera etapa de la urbanización residencial del este.,BAJO,1
+88225501,Agapito,Quispe Cárdenas,59,Solicitud de donación de plantones de eucalipto para reforestar las márgenes de la acequia comunal del sector rural.,MEDIO,2
+44668800,Modesto,Soto Huamán,52,"Queja vecinal por taller de carpintería que almacena viruta y madera seca en el pasadizo común, riesgo de incendio.",ALTO,3
+89011098,Vicenta,Soto Huanca,44,Denuncia por funcionamiento de pozo de extracción de agua sin autorización que está secando los suministros vecinales.,ALTO,3
+78002146,Modestino,Huamán Flores,50,Trámite regular para obtener la renovación del carné de sanidad del personal de atención del mercado de abastos.,BAJO,1
+58596061,Timoteo,Lázaro Huamán,66,Denuncia por la presencia de agua estancada en las excavaciones de una obra paralizada generando plagas de mosquitos.,ALTO,3
+12543704,Ananías,Escriba Palacios,88,Cornisa antigua de adobe en peligro inminente de caer sobre vereda peatonal concurrida.,CRITICO,4
+78451205,Primitiva,Quispe Mendoza,71,Microcentral hidroeléctrica inundada por canal colapsado deja sin luz al distrito.,CRITICO,4
+11558845,Eulogia,Chávez Mendoza,67,Trámite de rectificación de los datos de área construida en la ficha catastral de la gerencia de administración tributaria.,BAJO,1
+56789090,Lucio,Quispe Zavala,63,Solicito constancia formal de no adeudar alcabala ni impuesto predial obligatorios requerida para un proceso notarial.,BAJO,1
+10254794,Ricardo,Arias Paucar,77,Bases de iglesia matriz debilitadas críticamente por filtración masiva subterránea.,CRITICO,4
+12364591,Héctor,Rojas Vicente,56,Solicito la visación y aprobación del plan de contingencia básico para una ceremonia religiosa regular en plaza pública.,BAJO,1
+96587401,Sotera,Ramos Zavala,64,Aguas residuales brotan de buzón principal inundando calles aledañas al mercado municipal.,CRITICO,4
+56890325,Rufina,Gutiérrez Vicente,53,Petición de devolución de la tasa por derecho de inspección técnica vehicular cobrada de manera indebida.,BAJO,1
+78109254,Isauro,Tito Huaman,51,Inscripción extemporánea de nacimiento en el registro del estado civil cumpliendo con la presentación de testigos de ley.,BAJO,1
+90234567,Valeriano,Mendoza Quispe,56,Solicitud de reubicación de un contenedor de basura público que dificulta el parqueo de la ambulancia del centro de salud.,MEDIO,2
+96587402,Sotera,Ramos Zavala,65,Colapso de buzón de desagüe inunda con aguas negras las cercanías de zona comercial.,CRITICO,4
+88990012,Valerio,Mendoza Tadeo,63,Solicitud de mejoramiento de la rampa de acceso para coches de bebés en la vereda sur de la plaza de armas.,MEDIO,2
+90011123,Ermelinda,Vicente Chávez,55,Solicitud de retiro de escombros metálicos oxidados depositados en el parque infantil por un taller de herrería local.,ALTO,3
+67900877,Modesta,Quispe Cárdenas,45,Solicitud de pintado e impermeabilización estética de las bancas de madera rústica instaladas en el paseo peatonal.,MEDIO,2
+78901291,Lucio,Quispe Zavala,64,Solicitud de desarenado de las aceras peatonales colindantes con las dunas bajas tras el paso de vientos de temporada.,MEDIO,2
+25361404,Benigna,Yauri Gutiérrez,80,Poste caído genera cortocircuitos continuos sobre techos de paja de establos altos.,CRITICO,4
+90919294,Ezequiel,Lázaro Vicente,49,Solicitud de colocación de un reductor de velocidad en la recta de ingreso al complejo de viviendas sociales.,MEDIO,2
+12784597,Donato,Rojas de la Cruz,65,Rocas gigantes bloquean vía principal a Tupe cortando el suministro de víveres esenciales.,CRITICO,4
+34679035,Primitiva,Rojas Cárdenas,68,Solicitud de letreros informativos con los horarios oficiales de recojo de basura en las principales esquinas comerciales.,MEDIO,2
+90920406,Camilo,Ramos Quispe,57,Trámite para la disolución del vínculo matrimonial por mutuo acuerdo bajo la modalidad de la ley especial de divorcio rápido.,BAJO,1
+33557722,Petronila,Soto Ramos,64,Petición de apoyo con un gasfitero para arreglar las llaves de paso del agua de los lavaderos del comedor popular.,MEDIO,2
+23252729,Ricardina,Chamilco Soto,59,Trámite para la emisión del carné de sanidad del personal de cocina del comedor infantil de la asociación.,BAJO,1
+60800335,Erminia,Chávez Gutiérrez,43,Petición de duplicado de resolución jefatural emitida por el área de rentas en el año fiscal dos mil veintidós.,BAJO,1
+24153698,Toribio,Zavala Huamán,81,Hundimiento severo de terreno en la plaza principal de Ayaví compromete la estabilidad de postes eléctricos y redes de agua.,CRITICO,4
+47851236,Restituto,Chamilco Flores,71,"Fuego avanza sin control en la zona forestal colindante con el depósito de balones de gas del distrito, urgencia crítica.",CRITICO,4
+70901235,Baudilio,Rojas Cárdenas,56,Solicitud de colocación de un letrero informativo sobre los horarios de riego del parque comunal integrador.,MEDIO,2
+66003390,Agapito,Quispe Cárdenas,58,Solicito la actualización del titular del predio en los registros de catastro municipal por fallecimiento del causante.,BAJO,1
+56789014,Toribio,Chávez Gutiérrez,61,Solicitud de mantenimiento preventivo de las piletas ornamentales de agua de la plaza de la cultura.,MEDIO,2
+45812736,Luciano,Ramos Quispe,64,Inundación severa por colapso de canal de regadío matriz. El agua está ingresando a corrales de animales.,CRITICO,4
+36251489,Agripina,Suyo Tadeo,78,Cortocircuito e incendio menor en tablero de control del pozo de bombeo deja sin agua potable a la parte alta de la ciudad.,CRITICO,4
+55779944,Eulogia,Huamán Flores,66,Petición de donación de plantones de molle para forestar de manera preventiva las laderas de la acequia comunal.,MEDIO,2
+67902368,Casimiro,Mendoza Vicente,57,Petición de apoyo con un camión cisterna municipal para el riego interdiario de las bermas de césped de la avenida.,MEDIO,2
+41253702,Juana,Vicente Soto,70,Fuego en pastizales secos avanza rápidamente hacia la zona urbana alta del distrito.,CRITICO,4
+22223333,Eulogia,Quispe Lázaro,67,Denuncia por la construcción de un sótano ilegal que está desestabilizando la cimentación de la quinta vecina.,ALTO,3
+14253603,Eulogia,Vicente Soto,83,Dañada compuerta de represa agrícola inunda valles destruyendo cultivos de campaña.,CRITICO,4
+34363840,Casiano,Yauri Cárdenas,60,Solicito copia fedateada de la resolución que otorga el reconocimiento oficial a nuestra junta directiva vecinal.,BAJO,1
+36524104,Sabino,Quispe Huamán,68,Derrumbe de pircas por lluvias intensas bloquea el sendero principal de evacuación.,CRITICO,4
+11447722,Justo,Fernández Soto,54,Queja contra distribuidora comercial por estacionar camiones en la acera obligando a peatones a caminar por la pista.,ALTO,3
+67018923,Fermín,Pari Condori,45,Solicito copia certificada de la resolución de gerencia que aprueba la habilitación urbana del sector cuatro.,BAJO,1
+74125899,Tomasa,Maitland Castiglione,79,Acequia colindante se desborda inundando patio y aulas de institución educativa.,CRITICO,4
+85961204,Aniceto,Cárdenas Chávez,76,Derrumbe corta tuberías de agua potable dejando sin servicio básico a toda la población.,CRITICO,4
+22446611,Valeriano,Fernández Soto,55,Solicitud de parchado de dos baches pequeños superficiales en la ciclovía asfaltada que bordea el parque vecinal.,MEDIO,2
+74125900,Tomasa,Maitland Castiglione,80,Acequia desbordada inunda local escolar a pocos días de iniciar el año lectivo.,CRITICO,4
+78013490,Hermógenes,Quispe Zavala,65,Trámite de rectificación de linderos teóricos por error de digitación en el catastro de la gerencia de rentas.,BAJO,1
+77889034,Zacarías,Mendoza Vicente,52,Consulta sobre los costos y derechos estipulados en el TUPA vigente para tramitar el certificado ITSE de detalle.,BAJO,1
+57687990,Fausto,Vicente Fernández,53,Denuncia por la instalación de un criadero de cerdos ilegal en el patio posterior de una vivienda de material noble.,ALTO,3
+77991155,Sebastiana,Ccori Huamán,66,Petición de rectificación de error ortográfico material en el nombre de la madre consignado en la partida de nacimiento.,BAJO,1
+99990000,Lino,Soto Huamán,53,Solicitud de inspección técnica a andamios defectuosos instalados en la fachada de una obra sin mallas protectoras.,ALTO,3
+85916234,Aniceta,Cárdenas Chávez,72,Derrumbe de gran magnitud sepulta tramo de tuberías de agua potable dejando desabastecido al pueblo.,CRITICO,4
+66992255,Apolonaria,Chávez Gutiérrez,58,Solicitud de retiro de rejas metálicas instaladas en una calle pública sin contar con la autorización municipal.,ALTO,3
+13572468,Vielka,Alvarado Paucar,31,Solicitud de fiscalización a local de chatarra que acumula fierros oxidados expuestos en la vereda impidiendo el paso de escolares.,ALTO,3
+36254179,Hilario,Suyo Saldaña,77,"Colapso de estribo izquierdo del puente carrozable por erosión del río Mala, incomunicando a tres caseríos productivos.",CRITICO,4
+20406092,Leocadia,Soto Ramos,41,Solicito la actualización de datos del titular del inmueble urbano en el padrón predial tras un proceso judicial de herencia.,BAJO,1
+78012345,Silverio,Gutiérrez Flores,43,Solicitud de retiro de un poste de madera antiguo que quedó sin cables tras la modernización eléctrica.,MEDIO,2
+45474951,Priscila,Salazar Mendoza,35,Solicito la exoneración de arbitrios municipales en base a la ley de incentivos tributarios para personas pensionistas.,BAJO,1
+36251491,Agripina,Suyo Tadeo,79,Cortocircuito inactiva pozo de bombeo privando de agua potable a sectores altos del distrito.,CRITICO,4
+34566543,Honorato,Quispe Tacuri,60,Solicitud de retiro de cables de telecomunicaciones caídos y colgando a baja altura a raíz del choque de un camión.,ALTO,3
+14253605,Vicenta,Soto Mendoza,82,Río Omas debilita defensas ribereñas poniendo en peligro bases del puente peatonal.,CRITICO,4
+99351281,Braulio,Chura Maquera,41,Solicitud de inspección técnica preventiva en los postes de alumbrado del parque para verificar su estabilidad.,MEDIO,2
+12784596,Donato,Rojas de la Cruz,62,Desprendimiento masivo de rocas en la variante de acceso a Tupe mantiene varados a camiones con productos lácteos.,CRITICO,4
+23465789,Honorato,Quispe Tacuri,61,Petición de duplicado de resolución de gerencia de desarrollo urbano emitida en el período fiscal de dos mil veinticuatro.,BAJO,1
+89019023,Basilia,Mendoza Vicente,37,Solicito la visación y aprobación del plan de seguridad de contingencia básico para un evento tradicional regulado.,BAJO,1
+12784600,Donato,Rojas de la Cruz,65,Rocas gigantes bloquean carretera hacia Tupe impidiendo transporte de lácteos.,CRITICO,4
+12345634,Vitaliano,Huamán Flores,58,Queja contra bodega por dejar contenedores de desperdicios orgánicos destapados en la intemperie atrayendo insectos.,ALTO,3
+56575859,Antonia,Vilca Fernandez,43,Denuncia por la colocación ilegal de rompemuelles de cemento excesivamente altos sin pintar ni señalizar en la calle principal.,ALTO,3
+96853217,Silverio,Beltrán Candela,75,Precipitaciones extremas elevan nivel de laguna Piscococha con peligro para Tanta.,CRITICO,4
+22669933,Donato,Huamán Rojas,55,Denuncia por la venta clandestina de pirotécnicos prohibidos en una bodega del centro poblado sin medidas contra incendios.,ALTO,3
+90142399,Luciano,Soto Ramos,51,Solicitud de inspección a edificación cuyos andamios sin amarrar se encuentran suspendidos sobre los techos vecinos.,ALTO,3
+56891257,Rufina,Gutiérrez Mendoza,52,Solicitud de pintado e impermeabilización de las graderías de concreto de la cancha de fulbito del sector alto.,MEDIO,2
+11452367,Wenceslao,Ccori Huamán,56,Petición de fraccionamiento de pago para arbitrios municipales acumulados correspondientes a los dos últimos años.,BAJO,1
+15984728,Héctor,Rojas Gutiérrez,59,Deslizamiento de tierra en Callanca amenaza con destruir captación de agua potable.,CRITICO,4
+10254795,Ricardo,Arias Paucar,78,Filtración masiva compromete las bases de la iglesia matriz del pueblo y su torre.,CRITICO,4
+45688666,Modesta,Quispe Cárdenas,46,Consulta formal al área de planeamiento sobre el estado actual de los proyectos aprobados en el presupuesto participativo.,BAJO,1
+33445590,Santusa,Mendoza Vicente,42,Petición de una jornada preventiva de desinsectación en los alrededores de los canales pluviales secos del distrito.,MEDIO,2
+15426305,Amadeo,Mendoza Rivera,79,Carretera turística colapsa en tramo crítico impidiendo evacuación de visitantes.,CRITICO,4
+47586912,Eusebio,Quispe Lázaro,66,Desborde de relavera minera informal cercana amenaza con contaminar el riachuelo que sirve para consumo de ganado vacuno.,CRITICO,4
+89652305,Genoveva,Zavala Ramos,88,Canal ganadero destruido por deslizamiento deja sin agua a establos de Carania.,CRITICO,4
+45876701,Inés,Quispe Zavala,41,"Queja vecinal por taller de carpintería que acumula aserrín y maderas secas junto al medidor de luz, peligro de amago.",ALTO,3
+23568917,Clotilde,Yauri Vilca,82,Poste de alta tensión inclinado genera cortocircuito cerca de viviendas familiares.,CRITICO,4
+45172896,Gregoria,Chamilco Vílchez,75,Ruptura violenta de tubería matriz de agua genera pozo profundo inundando sótanos de comercios locales.,CRITICO,4
+50607080,Timotea,Rojas Vicente,65,Denuncia contra taller de carpintería que usa pegamentos tóxicos afectando la salud de adultos mayores colindantes.,ALTO,3
+12233345,Nélida,Chávez Huamán,48,Queja contra restaurante que saca sus mesas y sillas a la vereda pública impidiendo el paso libre de los peatones.,ALTO,3
+12341235,Isidro,Gutiérrez Mendoza,52,Solicitud de techado menor con malla raschel en la zona de descanso de adultos mayores ubicada en la plazuela central.,MEDIO,2
+23475622,Fructuosa,Quispe Zavala,71,Denuncia por la acumulación de desmonte y tierra de excavación frente a las puertas del local comunal del distrito.,ALTO,3
+67899876,Clara,Ramos Yucra,35,Solicitud de intervención por construcción de un tercer piso que sobrepasa los linderos rozando cables de luz.,ALTO,3
+22334479,Nélida,Quispe Cárdenas,49,Solicito la visación técnica de seguridad del plan de contingencia básico para una feria gastronómica vecinal regulada.,BAJO,1
+45780157,Casimiro,Mendoza Vicente,56,Solicito copia certificada del plano catastral actualizado de la tercera etapa de la urbanización residencial.,BAJO,1
+89113257,Clementina,Rojas Cárdenas,67,Petición de duplicado de resolución jefatural emitida por el área de rentas en el año fiscal dos mil veintitrés.,BAJO,1
+26471895,Elena,Chávez Mendoza,62,Cerro debilitado deja caer piedras gigantes destruyendo techos de calamina en el anexo de Huñec.,CRITICO,4
+25361405,Benigna,Yauri Gutiérrez,81,Chispas en cables rotos por caída de árbol amenazan con quemar forrajes secos.,CRITICO,4
+41257802,Teodora,López Palomino,70,"Paredes de adobe de cuna infantil con grietas profundas, se solicita clausura y ayuda.",CRITICO,4
+50612480,Teófilo,Cárdenas Zavala,82,Puente peatonal en estado crítico por asentamiento de bases tras crecida violenta del río.,CRITICO,4
+67819046,Martina,Soto Ramos,43,Consulta sobre las tasas y costos del TUPA para el otorgamiento del certificado de inspección técnica ITSE.,BAJO,1
+56789079,Teodolinda,Fernández Soto,67,Solicitud de colocación de un espejo cóncavo de tránsito en la intersección ciega del jirón antiguo para evitar roces.,MEDIO,2
+33457035,Olegario,Cárdenas Mendoza,55,Consulta técnica sobre el costo actual por metro cuadrado de los derechos de edificación según el TUPA municipal.,BAJO,1
+33445590,Donato,Huamán Rojas,54,Tramitación de divorcio rápido de mutuo acuerdo por la vía municipal no contenciosa bajo la ley especial vigente.,BAJO,1
+33445599,Antonia,Gutiérrez Mendoza,43,Solicitud de intervención municipal ante la invasión de la vereda peatonal por la exhibición de motocicletas de un comercio.,ALTO,3
+12456981,Eulogia,Quispe Lázaro,66,Presentación de la documentación formal para registrar el cambio de estado civil de soltera a casada en el registro civil.,BAJO,1
+22558812,Maximiliano,Cruz Cárdenas,48,Solicitud de parchado de las uniones de asfalto en el puente de ingreso que generan vibraciones en los autos.,MEDIO,2
+88002277,Nicanor,Gutiérrez Mendoza,43,Solicitud de colocación de pernos adicionales de fijación en las calaminas de la tribuna de la losa multifuncional.,MEDIO,2
+12748596,Donata,Rojas de la Cruz,62,Desprendimiento masivo de rocas en acceso a Tupe mantiene varados camiones con productos lácteos.,CRITICO,4
+15482637,Julio,Aylas Cárdenas,44,Queja contra almacén mayorista que descarga sacos de cemento levantando polvo que afecta los negocios de comida aledaños.,ALTO,3
+24153603,Toribio,Zavala Huamán,84,Hundimiento en suelo de plaza de Ayaví expone redes principales de agua potable.,CRITICO,4
+56567890,Vicenta,Gutiérrez Mendoza,44,Solicito la visación técnica de planos y memoria descriptiva para un trámite notarial de saneamiento físico legal.,BAJO,1
+23242526,Gualberto,Colque Huanca,64,Denuncia por ruidos molestos continuos provocados por compresor industrial de una vulcanizadora que opera de noche.,ALTO,3
+34765890,Justo,Soto Ramos,54,Solicitud de fiscalización a un carwash que utiliza pozos de agua informales afectando la presión del agua vecinal.,ALTO,3
+46802591,Basilia,Gutiérrez Mendoza,39,Tramitación de certificado de compatibilidad de uso para la apertura formal de una oficina de servicios contables.,BAJO,1
+45871240,Lucía,Ramos Quispe,67,Inundación por colapso de canal matriz ingresa agua a los corrales de animales altos.,CRITICO,4
+63251482,Benito,López Rivera,66,Agrietamiento en vaso de represa comunal genera temor de desborde hacia el valle.,CRITICO,4
+89210365,Serafina,Quispe Tacuri,71,Solicito visación técnica de planos y memoria descriptiva para un trámite de prescripción adquisitiva notarial.,BAJO,1
+23456745,Leocadia,Rojas Cárdenas,60,Denuncia contra minifábrica de colchones informal por emitir partículas de algodón que afectan las vías respiratorias vecinales.,ALTO,3
+36985216,Demetrio,Salazar Palomino,70,Derrumbe de muro antiguo obstruye canal de regadío afectando la producción de alfalfa.,CRITICO,4
+71048293,Nestor,Ramos Vicente,47,Queja formal contra dueño de predio que arroja basura y restos de poda de árboles bloqueando el canal secundario de riego.,ALTO,3
+66880044,Zenón,Huamán Flores,61,Solicitud de clausura de almacén comercial que manipula balones de oxígeno de forma precaria en el sótano de una vivienda.,ALTO,3
+77778888,Casimiro,Mendoza Soto,55,Queja por filtración constante de agua proveniente de un hostal del segundo piso que ha dañado mi techo de yeso.,ALTO,3
+45768901,Gualberto,Fernández Zavala,58,Queja vecinal por ruidos molestos provocados por iglesia que realiza cultos con parlantes a todo volumen en la noche.,ALTO,3
+23567092,Serapio,Huamán Cárdenas,52,Solicito visación de planos de subdivisión de lote urbano de mutuo acuerdo entre los copropietarios registrales.,BAJO,1
+14253652,Simeón,Soto Cárdenas,78,Rocas destruyen tramo de tubería de agua termal afectando gravemente turismo local.,CRITICO,4
+12345635,Sebastiana,Rojas Cárdenas,63,Solicitud de podado de copas altas de ficus que bloquean la proyección de luz de los postes públicos hacia las veredas.,MEDIO,2
+68037924,Marciana,Fernández Soto,57,Solicitud de retiro de paneles publicitarios metálicos instalados sin pernos adecuados con riesgo de caída por vientos.,ALTO,3
+90123413,Donato,Rojas Cárdenas,55,Solicitud de colocación de un letrero de velocidad máxima regulada a treinta kilómetros en las calles internas residenciales.,MEDIO,2
+23568923,Hilaria,Quispe Zavala,64,Denuncia por funcionamiento de taller de imprenta clandestino que emite gases tóxicos de tintas y solventes inflamables.,ALTO,3
+41257894,Teodora,López Palomino,66,Pared de adobe de cuna infantil presenta abombamiento severo con alto riesgo de desplome.,CRITICO,4
+92159304,Sonia,Zavala Cárdenas,38,Solicitud de retiro de montículos de piedra chancada abandonados en la vía pública por una obra particular paralizada.,ALTO,3
+14253648,Simeón,Soto Cárdenas,71,Tubería de captación de agua termal rota por rocas destruye el ingreso económico del complejo.,CRITICO,4
+23452357,Marciana,Soto Ramos,59,Trámite regular para obtener la renovación del carné de sanidad del personal encargado de cocina del mercado zonal.,BAJO,1
+22446600,Silvestre,Soto Lázaro,62,Solicito constancia formal de no presentar deudas pendientes por arbitrios municipales para postular a licitación.,BAJO,1
+55667712,Sabina,Soto Ramos,66,Petición de colocación de dos letreros informativos indicando prohibición de arrojar basura en los linderos de la acequia.,MEDIO,2
+80011123,Fany,Cárdenas Flores,42,Denuncia por el uso de megáfonos a alto volumen por parte de comerciantes informales en los exteriores de la iglesia.,ALTO,3
+99113355,Benigna,Gutiérrez Mendoza,65,Solicitud de intervención por ruidos molestos crónicos de una fábrica artesanal de ladrillos que opera de madrugada.,ALTO,3
+53698414,Maximina,Guerra Lázaro,71,Cortocircuito en transformador del anexo Vilca desata incendio forestal en pastos secos.,CRITICO,4
+45674579,Gregoria,Huamán Flores,49,Solicito la exoneración de arbitrios municipales anuales conforme a los beneficios de ley vigentes establecidos para jubilados.,BAJO,1
+68024813,Petronila,Fernández Soto,63,Presentación de recursos de descargo administrativo formal contra una multa por supuesta infracción de ornato exterior.,BAJO,1
+24693591,Bonifacio,Chávez Gutiérrez,56,Petición de asfalto en frío para parchar un hundimiento angosto provocado por el asentamiento de la red de agua.,MEDIO,2
+15984723,Héctor,Rojas Gutiérrez,55,Deslizamiento de tierra en el sector Callanca amenaza con sepultar el canal de captación que abastece de agua potable a toda la comunidad.,CRITICO,4
+11335578,Clementina,Rojas Cárdenas,68,Petición de apoyo con un camión cisterna municipal para el riego del parque ecológico del sector alto.,MEDIO,2
+41253602,Nicanor,Soto Cárdenas,65,Fuego forestal incontrolado avanza hacia viviendas del anexo alto de Putinza.,CRITICO,4
+89123456,Basilia,Chávez Soto,39,Petición de personal de maestranza municipal para el pintado de las graderías de la losa de fulbito.,MEDIO,2
+36373839,Nicanor,Soto Huanca,60,Solicitud de clausura de un local de videojuegos que opera hasta la madrugada fomentando la presencia de escolares evadidos.,ALTO,3
+66778934,Aurelio,Rojas Cárdenas,50,Solicito la visación técnica de planos de arquitectura de predio para trámite notarial de prescripción adquisitiva de dominio.,BAJO,1
+41253601,Nicanor,Soto Cárdenas,64,Incendio forestal se propaga hacia el anexo de Putinza amenazando viviendas familiares.,CRITICO,4
+50709012,Lino,Soto Ramos,54,Denuncia por la construcción de un sótano ilegal que está desestabilizando estructuralmente la cimentación de la quinta.,ALTO,3
+40506070,Olegario,Cárdenas Mendoza,54,Queja por la instalación de carteles publicitarios informales que tapan las cámaras de seguridad municipales.,ALTO,3
+33445601,Sabina,Soto Ramos,67,Trámite de rectificación de área construida en la ficha catastral de la gerencia de administración tributaria distrital.,BAJO,1
+23234546,Honorato,Soto Ramos,58,Petición de donación de tubos de PVC ligeros para encauzar una pequeña filtración de agua de regadío en el camino rural.,MEDIO,2
+56891256,Crispín,Chávez Gutiérrez,59,Denuncia por la instalación de un criadero de cerdos ilegal en el patio posterior de una vivienda urbana sin control de olores.,ALTO,3
+11224455,Silvestre,Soto Lázaro,63,Queja contra mini market por dejar contenedores de basura destapados con restos orgánicos atrayendo moscas en la cuadra.,ALTO,3
+60800124,Sebastiana,Huamán Flores,63,Petición de apoyo con mallas de protección para delimitar el área de crianza del proyecto productivo de cuyes.,MEDIO,2
+52146398,Leandro,Vicente Huamán,70,"Huaico inunda el sótano de la subestación eléctrica del distrito, peligro inminente de apagón generalizado.",CRITICO,4
+56575860,Casiano,Yauri Cárdenas,61,Solicitud de reposición de la señalización vertical de Pare que fue dañada por el impacto de un vehículo liviano.,MEDIO,2
+10475871,Zenón,Alvares Huamán,73,Río Cañete se desborda en el sector bajo inundando sembríos y debilitando cercos de casas.,CRITICO,4
+45871239,Lucía,Ramos Quispe,66,Canal de regadío matriz roto inunda corrales de ganado menor en la zona alta.,CRITICO,4
+53698415,Maximina,Guerra Lázaro,72,Incendio forestal iniciado por corto en transformador amenaza cobertizos en Vilca.,CRITICO,4
+12543703,Ananías,Escriba Palacios,87,Cornisa vieja de adobe con riesgo de desplome sobre vereda peatonal muy concurrida.,CRITICO,4
+66778812,Agripina,Fernández Soto,69,Solicitud de mantenimiento y engrasado de las cadenas y bisagras de los columpios del parque infantil del sector.,MEDIO,2
+70901446,Ruperto,Gutiérrez Vicente,58,Solicito la exoneración de pago de los arbitrios municipales anuales amparado en mi beneficio de ley como pensionista.,BAJO,1
+89562304,Valeriano,Salazar Rojas,71,Reservorio de agua potable agrietado tiene riesgo inminente de rotura y vaciado.,CRITICO,4
+78011999,Apolonaria,Chávez Gutiérrez,59,Solicito certificado de parámetros urbanísticos obligatorios para el saneamiento y diseño de un inmueble unifamiliar.,BAJO,1
+11223377,Feliciana,Rojas Cárdenas,56,Queja por filtración de agua desde las tuberías rotas del baño público de la loza deportiva hacia las paredes de mi hogar.,ALTO,3
+66880022,Inés,Huamán Rojas,41,Solicitud de retiro de escombros de concreto depositados en la vereda pública frente a una obra paralizada por meses.,ALTO,3
+35624103,Leonarda,Arias Tadeo,85,Granizada desborda acequia madre inundando interiores de múltiples casas residenciales.,CRITICO,4
+41275893,Teodoro,López Palomino,68,Agrietamiento profundo en muros de adobe de cuna municipal obliga a evacuación inmediata de niños.,CRITICO,4
+78234563,Timoteo,Zavala Ramos,66,Árbol colosal cae y bloquea puente vial hacia zonas altas de pastoreo en Yauyos.,CRITICO,4
+68606274,Fausto,Vicente Fernández,54,Consulta administrativa sobre el estado actual del proyecto de presupuesto participativo de la zona cuatro.,BAJO,1
+88240170,Fortunata,Colque Huanca,68,Petición de instalación de tres bancas de concreto en la alameda peatonal para descanso de los adultos mayores.,MEDIO,2
+78109277,Bonifacio,Fernández Soto,54,Trámite regular para obtener la renovación del carné de sanidad del personal encargado de atención en el mercado de abastos.,BAJO,1
+78899012,Eufemia,Fernández Suyo,49,Tramitación ordinaria de la licencia de uso de elementos publicitarios adosados en fachada de centro estético.,BAJO,1
+78109235,Plácido,Canaza Quispe,61,Solicitud de colocación de piedras de canto rodado para empedrar el ingreso rústico al centro artesanal comunal.,MEDIO,2
+90123534,Braulio,Gutiérrez Mendoza,41,Solicito copia del plano catastral descriptivo de la manzana L de la urbanización residencial para subsanar observaciones.,BAJO,1
+12784601,Donato,Rojas de la Cruz,66,Caída de rocas gigantes en vía hacia Tupe interrumpe transporte de carga láctea.,CRITICO,4
+12457812,Oswaldo,Soto Ramos,51,Queja contra vecinos que arrojan basura y desmonte en el cauce seco de la quebrada elevando el riesgo ante desbordes.,ALTO,3
+34563457,Aniceto,Fernández Soto,63,Solicitud de reposición de adoquines de concreto sueltos en el bulevar peatonal turístico del casco histórico.,MEDIO,2
+90213457,Modestino,Huamán Flores,51,Solicitud de pintado de las zonas rígidas de color amarillo en el frontis de la iglesia matriz del distrito.,MEDIO,2
+99001267,Vicenta,Mendoza Vicente,43,Petición de devolución por pago duplicado en caja del municipio respecto a las tasas por derecho de copia fedateada.,BAJO,1
+89562303,Valeriano,Salazar Rojas,70,Reservorio de agua potable con fisuras estructurales profundas genera alarma de rotura.,CRITICO,4
+23568919,Clotilde,Yauri Vilca,84,Poste eléctrico inclinado genera cortocircuitos sobre vía pública cerca de viviendas.,CRITICO,4
+10475869,Zenón,Alvares Huamán,72,Urgente desborde del río Cañete en la zona baja afectando hectáreas de cultivo de papa y amenazando cimientos de viviendas colindantes.,CRITICO,4
+44881155,Braulio,Chávez Gutiérrez,70,Queja vecinal contra local de eventos que opera los días de semana con música a alto volumen excediendo límites permitidos.,ALTO,3
+45677654,Maximiliana,Cruz Cárdenas,63,Queja formal contra pollería cuyo ducto de chimenea expulsa grasa directa a las ventanas de las viviendas vecinas.,ALTO,3
+41253703,Juana,Vicente Soto,71,Incendio de pastizales se propaga rápidamente hacia viviendas del sector urbano alto.,CRITICO,4
+78011987,Eulogia,Quispe Zavala,66,Queja contra vecino por instalar taller de carpintería que usa pegamentos tóxicos afectando la salud respiratoria vecinal.,ALTO,3
+11223366,Yolanda,Quispe Zavala,39,Queja contra restaurante de comida rápida que coloca sus mesas en la vereda pública impidiendo el tránsito peatonal libre.,ALTO,3
+12364502,Nestor,Rojas Chávez,45,Solicito copia certificada del plano catastral descriptivo de la manzana H de la urbanización para fines de unificación técnica.,BAJO,1
+33674589,Lucio,Yana Apaza,41,Solicito la expedición del certificado de parámetros urbanísticos para la remodelación de un local comercial de dos pisos.,BAJO,1
+11112222,Justo,Soto Ramos,47,Queja por la presencia de cables eléctricos pelados expuestos en la fachada de un mercado de abastos local.,ALTO,3
+66891425,Benigna,Fernández Soto,62,Solicito copia del plano catastral de la manzana H de la urbanización con el fin de subsanar observaciones registrales.,BAJO,1
+89102346,Justina,Quispe Zavala,62,Petición de colocación de pernos de sujeción adicionales en las calaminas del techo de la tribuna comunal.,MEDIO,2
+91360268,Nicanor,Rojas Cárdenas,43,Solicitud de retiro de tierra y piedras acumuladas a un lado de la vereda pública tras lluvias de baja intensidad.,MEDIO,2
+32145703,Gualberto,Fernández Soto,80,Muro de contención principal con severas grietas amenaza viviendas multifamiliares.,CRITICO,4
+45566779,Máximo,Zavala Lázaro,51,Solicito el certificado de parámetros urbanísticos para evaluar la viabilidad de edificar departamentos residenciales.,BAJO,1
+33445600,Silvestre,Mendoza Vicente,63,Solicito la actualización del titular del inmueble urbano en los registros de catastro municipal por sucesión intestada.,BAJO,1
+78900987,Isidro,Flores Condori,52,Queja vecinal por ruidos de golpes metálicos provenientes de una herrería sin aislamiento acústico instalada recientemente.,ALTO,3
+81829395,Fausto,Vicente Fernández,53,Solicitud de instalación de letreros preventivos de cruce peatonal en las esquinas aledañas al mercado zonal.,MEDIO,2
+74125901,Tomasa,Maitland Castiglione,81,Desborde de acequia inunda local escolar poniendo en riesgo inicio de clases.,CRITICO,4
+78091234,Lucía,Huamán Cárdenas,35,Queja formal contra criadero de aves informal instalado en un terreno baldío por generar olores desagradables y plagas.,ALTO,3
+45678968,Ruperto,Mendoza Vicente,59,Petición de apoyo con plantones nativos molles y jacarandás para campaña de forestación de las bermas centrales de la avenida.,MEDIO,2
+36254180,Hilario,Suyo Saldaña,74,Erosión fluvial destruye estribo de puente aislando por completo el paso de ambulancias rurales.,CRITICO,4
+12355322,Rufina,Chávez Gutiérrez,52,Petición de apoyo con un topógrafo municipal para delimitar de forma preventiva las manzanas de la asociación de vivienda.,MEDIO,2
+23574680,Zacarías,Vilca Fernandez,57,Solicitud de apoyo con un volquete municipal para retirar tierra acumulada de una faena vecinal de veredas.,MEDIO,2
+66992278,Timoteo,Lázaro Huamán,65,Solicito la exoneración del pago de tasas por arbitrios municipales de acuerdo a la ley general de pensionistas.,BAJO,1
+23475602,Clotilde,Gutiérrez Flores,68,Tramitación ordinaria de divorcio de mutuo acuerdo bajo el amparo de la ley especial de competencia de la alcaldía.,BAJO,1
+67098923,Bonifacio,Rojas Cárdenas,56,Solicitud de retiro de bloques de asfalto rotos dejados en la vereda tras reparaciones inconclusas de una empresa pública.,ALTO,3
+33770045,Eulogia,Chávez Mendoza,68,Petición de instalación de mallas protectoras contra palomas en los techos del mercado central de abastos.,MEDIO,2
+89819395,Paula,Fernández Soto,44,Solicito la validación y visación del plan de seguridad de un establecimiento comercial de venta de ropa.,BAJO,1
+69123462,Apolinario,Vicente Huamán,87,Grieta de 15 centímetros divide el piso de loza deportiva comunal tras sismo en sierra.,CRITICO,4
+25634181,Martina,Lázaro Vicente,70,"Carretera hacia Laraos obstruida por piedras gigantes, ambulancias no pueden circular.",CRITICO,4
+33669944,Primitiva,Quispe Zavala,68,Solicitud de fiscalización a un taller de lavado de autos que usa pozos informales reduciendo el agua potable vecinal.,ALTO,3
+34586790,Sebastiana,Huamán Flores,63,Solicitud de clausura de local comercial que vende bebidas alcohólicas a menores en los exteriores de un parque deportivo.,ALTO,3
+23654789,Leandra,Fernández Soto,39,Denuncia por la instalación precaria de cables de televisión cruzando la vía pública a muy baja altura rozando camiones.,ALTO,3
+13582491,Benigna,Gutiérrez Mendoza,66,Petición de duplicado de la resolución de gerencia municipal del año fiscal anterior referida a licencias especiales.,BAJO,1
+66880055,Serapio,Rojas Cárdenas,50,Solicitud de mantenimiento general preventivo de las barandas metálicas simples de la escalera peatonal de concreto.,MEDIO,2
+77003367,Vicenta,Chávez Quispe,53,Petición de donación de herramientas agrícolas rastrillos y tijeras de podar para el comité de áreas verdes.,MEDIO,2
+10254793,Ricardo,Arias Paucar,76,Filtración subterránea masiva debilita bases de la iglesia matriz patrimonio histórico.,CRITICO,4
+78907891,Olegario,Rojas Cárdenas,54,Solicitud de inspección preventiva de los postes de madera antiguos de telecomunicaciones para verificar su verticalidad.,MEDIO,2
+12436580,Amador,Gutiérrez Rojas,56,Inscripción ordinaria extemporánea de defunción en el registro del estado civil adjuntando el certificado médico.,BAJO,1
+14253606,Vicenta,Soto Mendoza,83,Río Omas erosiona defensas ribereñas comprometiendo bases de puente peatonal.,CRITICO,4
+35678901,Cipriano,Zavala Ramos,61,Solicitud de instalación de mallas protectoras en las ventanas de la biblioteca municipal del sector.,MEDIO,2
+22446688,Tomasa,Mendoza Soto,73,Denuncia por arrojo de basura orgánica masiva a espaldas de la posta de salud atrayendo aves carroñeras y roedores.,ALTO,3
+91357024,Zulma,Fernández Soto,45,Solicitud de retiro de montículos de piedra chancada abandonados en la calle por una obra de construcción civil paralizada.,ALTO,3
+89012389,Agapito,Soto Ramos,48,Denuncia contra local multifamiliar que realiza eventos con parlantes de alta potencia en el patio común en la noche.,ALTO,3
+46802580,Timotea,Rojas Cárdenas,69,Solicitud de asfalto en frío para nivelar la berma de concreto frente al paradero de transporte público urbano.,MEDIO,2
+45871242,Lucía,Ramos Quispe,69,Canal de regadío matriz roto inunda corrales de ganado menor en la zona alta.,CRITICO,4
+67890167,Bonifacio,Mendoza Vicente,56,Solicitud de retiro de reja metálica colocada arbitrariamente por un residente bloqueando el libre tránsito del pasaje.,ALTO,3
+89890101,Ricardina,Gutiérrez Mendoza,58,Denuncia contra lavandería por usar insumos químicos corrosivos cuyo olor traspasa los muros afectando a menores de edad.,ALTO,3
+88013647,Apolonaria,Quispe Zavala,64,Solicito constancia de posesión pacífica de lote urbano para sustentar expediente ante el organismo de formalización.,BAJO,1
+11223345,Apolonaria,Quispe Zavala,63,Petición de una jornada municipal de desratización preventiva en los canales de regadío secos de la periferia.,MEDIO,2
+11223356,Teodolinda,Mendoza Soto,67,Petición de donación de plantones ornamentales cucardas y poncianas para embellecer los bordes de la loza de fulbito.,MEDIO,2
+11223355,Inés,Gutiérrez Mendoza,37,Queja contra panadería por utilizar insumos vencidos y almacenar harina junto a venenos para roedores e insectos.,ALTO,3
+78451201,Primitiva,Quispe Mendoza,67,Inundación en local escolar por desborde de canal de aducción de microcentral eléctrica.,CRITICO,4
+77889923,Vitaliano,Soto Ramos,47,Petición de apoyo con carretillas palas y picos municipales para la faena dominical de limpieza de la alameda céntrica.,MEDIO,2
+35704602,Benigna,Gutiérrez Mendoza,65,Solicitud de colocación de un letrero de zona monumental en el frontis de la iglesia colonial del distrito.,MEDIO,2
+85142639,Casilda,Paucar Raymundo,84,Filtración crítica de agua lodosa en las bases del puesto de salud de Huangáscar genera riesgo de desplome de muros.,CRITICO,4
+15426304,Amadeo,Mendoza Rivera,78,Erosión destruye tramo de carretera turística aislando cabañas y hoteles del sector.,CRITICO,4
+44679203,Inés,Gutiérrez Mendoza,36,Solicito la expedición de una constancia de no adeudar multas administrativas para la renovación de mi brevete especial.,BAJO,1
+34586733,Agapito,Huamán Flores,53,Solicitud de fiscalización a panificadora por emitir ceniza y tizón debido al uso indebido de maderas pintadas en el horno.,ALTO,4
+79135791,Fortunata,Colque Huanca,68,Denuncia por la quema constante de cables de cobre en descampado cercano provocando nubes de humo plástico nocivo.,ALTO,3
+90213456,Eulogia,Chávez Mendoza,68,Solicitud de inspección a local de venta de comida por no contar con campana extractora llenando de humo las casas altas.,ALTO,3
+99001155,Delfina,Rojas Cárdenas,38,Solicitud de fiscalización a hostal comercial que realiza espectáculos musicales en la azotea sin contar con insonorización.,ALTO,3
+70142542,Carlos,Mendoza Huamán,53,Hundimiento en pista principal representa riesgo de volcadura de camiones de carga.,CRITICO,4
+56799777,Fructuosa,Huamán Rojas,70,Petición de fraccionamiento de la deuda del impuesto predial y arbitrios por encontrarse en situación económica vulnerable.,BAJO,1
+58619234,Rufino,Mendoza Soto,79,"Colapso del techo del comedor popular del distrito por acumulación de granizada pesada, urge calaminas.",CRITICO,4
+89123658,Lino,Soto Huamán,54,Petición de copia del informe técnico sustentatorio emitido por el área de fiscalización tributaria de la comuna.,BAJO,1
+41257804,Teodora,López Palomino,72,Paredes de adobe de cuna infantil presentan fallas severas con alto peligro de desplome.,CRITICO,4
+68024680,Donato,Choque Choque,59,Queja formal por la instalación de una feria ambulante de comida con balones de gas expuestos y sin extintores.,ALTO,3
+52146301,Leandro,Vicente Huamán,71,Inundación en subestación eléctrica pone en riesgo de cortocircuito general al distrito.,CRITICO,4
+12543478,Ananías,Mendoza Vicente,46,Queja contra depósito de materiales por realizar maniobras de carga pesada bloqueando la puerta de una escuela inicial.,ALTO,3
+14253647,Simeón,Soto Cárdenas,74,Desprendimiento de rocas destruye tramo de tubería de captación de agua termal afectando el turismo y economía de la zona.,CRITICO,4
+90233211,Agripina,Mendoza Vicente,68,Solicito la visación técnica de planos de arquitectura de vivienda para trámite notarial de prescripción adquisitiva.,BAJO,1
+36521402,Baudilio,Fernández Ramos,77,Lodo desciende activamente por quebrada Huallampi hacia viviendas de la zona baja.,CRITICO,4
+36985219,Demetrio,Salazar Palomino,73,Canal de regadío secundario obstruido por derrumbe deja sin agua parcelas de alfalfa.,CRITICO,4
+41253704,Juana,Vicente Soto,72,"Incendio forestal avanza rápidamente hacia zona urbana alta del distrito, urgen cisternas.",CRITICO,4
+33669956,Leandra,Chávez Mendoza,39,Presentación de descargos por presunta infracción administrativa de ornato en la refacción de pintura de muros de fachada.,BAJO,1
+50612481,Teófilo,Cárdenas Zavala,83,"Bases del puente peatonal debilitadas críticamente tras crecida del río, riesgo de colapso.",CRITICO,4
+36254182,Hilario,Suyo Saldaña,79,"Erosión del río Mala colapsa estribo de puente carrozable, incomunicando caseríos.",CRITICO,4
+56677789,Justina,Quispe Zavala,62,Denuncia por arrojo de aguas residuales de lavado de ropa comercial directamente a la pista pública generando lodo verdoso.,ALTO,3
+77114401,Inés,Huamán Rojas,42,Petición de devolución por pago indebido realizado en caja respecto al derecho de trámite de copia fedateada.,BAJO,1
+47851205,Restituto,Chamilco Flores,75,"Incendio forestal alcanza linderos de almacén de combustibles, peligro extremo.",CRITICO,4
+10254790,Ricardina,Arias Paucar,75,Filtración masiva compromete las bases de piedra de la iglesia principal del pueblo y su torre.,CRITICO,4
+67918024,Aurelio,Mendoza Pampa,49,Solicitud de reparación de la chapa y puerta metálica de ingreso al local comunal multifamiliar.,MEDIO,2
+11223389,Santusa,Mendoza Vicente,51,Consulta formal sobre el estado de viabilidad del proyecto vecinal presentado al programa del presupuesto participativo.,BAJO,1
+78234565,Timoteo,Zavala Ramos,68,Caída de árbol bloquea el único puente de acceso a las zonas de pastoreo altas.,CRITICO,4
+77902536,Agapito,Soto Ramos,47,Consulta administrativa sobre las fechas y plazos de amnistía tributaria para la condonación de intereses moratorios.,BAJO,1
+44556678,Julio,Aylas Cárdenas,44,Solicitud de podado técnico de las copas altas de los ficus que reducen la iluminación de las redes públicas.,MEDIO,2
+68024792,Basilia,Gutiérrez Mendoza,38,Solicitud de mantenimiento preventivo de las luminarias led ubicadas en los pasajes internos de la asociación de vivienda.,MEDIO,2
+10203040,Marciana,Lázaro Huamán,58,Queja contra eventos bailables los fines de semana en losas deportivas que se extienden con venta ilegal de alcohol.,ALTO,3
+35624104,Leonarda,Arias Tadeo,86,Granizada extrema desborda acequia madre inundando cocinas y salas de casas bajas.,CRITICO,4
+66778890,Máximo,Zavala Lázaro,52,Solicitud de colocación de tapas plásticas reforzadas en las cajas de registro de agua del parque comunal.,MEDIO,2
+36521401,Baudilio,Fernández Ramos,76,Lodo corre activamente por la quebrada Huallampi hacia zona residencial del distrito.,CRITICO,4
+96853214,Silverio,Beltrán Candela,73,"Desborde inminente de la laguna altoandina Piscococha debido a lluvias continuas, amenaza al poblado de Tanta.",CRITICO,4
+20304050,Cipriano,Zavala Ramos,61,Denuncia por vertido de residuos químicos de tintorería informal directamente en el buzón de desagüe de la cuadra.,ALTO,3
+24153601,Toribio,Zavala Huamán,82,Plaza de armas de Ayaví presenta hundimiento de suelo afectando redes de agua potable.,CRITICO,4
+74125898,Tomasa,Maitland Castiglione,78,Desborde de acequia inunda centro escolar poniendo en riesgo el inicio del año lectivo.,CRITICO,4
+56798012,Clara,Ramos Yucra,33,Solicito constancia de no adeudo tributario para adjuntar a expediente de postulación laboral en el sector público.,BAJO,1
+89018902,Timotea,Chávez Gutiérrez,69,Petición de bolsas de cemento y arena fina para el tarrajeo estético menor del almacén del vaso de leche.,MEDIO,2
+14151618,Paula,Fernández Soto,43,Petición de apoyo con un técnico carpintero para reparar las mesas de estudio del centro de desarrollo juvenil.,MEDIO,2
+66778811,Reynaldo,Mendoza Vicente,46,Solicitud de inspección por almacenamiento masivo de cartones secos en una prendería informal sin extintores operativos.,ALTO,3
+34576890,Maximiliana,Cruz Cárdenas,62,Solicito exoneración legal del pago de impuesto predial amparado en mi condición de viuda y pensionista del Estado.,BAJO,1
+79148035,Cipriano,Soto Ramos,62,Queja por funcionamiento irregular de fábrica de ladrillos artesanal que emite humo negro denso afectando la salud respiratoria.,ALTO,3
+78708284,Ezequiel,Lázaro Vicente,50,Presentación de recurso de descargo administrativo formal frente a una notificación de supuesta multa por aviso exterior.,BAJO,1
+15984724,Héctor,Rojas Gutiérrez,58,Deslizamiento de lodo pone en riesgo captación principal de agua potable para tres comunidades.,CRITICO,4
+89210145,Alejo,Gutiérrez Mendoza,47,Denuncia por la edificación clandestina de un muro divisorio de piedra cortando el libre paso de un camino peatonal rural.,ALTO,3
+34586713,Eusebio,Chávez Soto,51,Solicito una constancia de no adeudar tributos municipales exigida para culminar un proceso de dación en pago.,BAJO,1
+67819066,Agripina,Gutiérrez Mendoza,69,Solicitud de retiro de cadenas instaladas en una calle pública por un vecino sin poseer autorización de la municipalidad.,ALTO,3
+44881156,Benito,Gutiérrez Vicente,50,Solicitud de reparación del piso adoquinado de la plazuela de la madre que presenta hundimientos menores.,MEDIO,2
+74125902,Tomasa,Maitland Castiglione,82,Acequia colindante se desborda inundando patio y aulas de centro escolar del pueblo.,CRITICO,4
+89124590,Lino,Soto Ramos,49,Petición de colocación de gibas de asfalto preventivas en la calle residencial posterior para ordenar el tránsito de autos.,MEDIO,2
+78234567,Timoteo,Zavala Ramos,70,Caída de árbol ancestral bloquea el único puente hacia zonas ganaderas de Yauyos.,CRITICO,4
+63251483,Benito,López Rivera,67,Falla estructural en vaso de represa comunal enciende alarmas de desborde en el valle.,CRITICO,4
+25361478,Benigna,Yauri Gutiérrez,76,Caída de árbol de gran tamaño sobre el cableado de alta tensión provoca chispas sobre techos de paja de establos.,CRITICO,4
+11223368,Lucio,Soto Huamán,63,Presentación de recursos de descargo administrativo formal contra una multa referida al pintado exterior de fachada.,BAJO,1
+66880066,Nicanor,Gutiérrez Mendoza,44,Consulta al área de planeamiento sobre el estado actual de los proyectos de inversión aprobados en el presupuesto participativo.,BAJO,1
+25634180,Martina,Lázaro Vicente,69,Carretera hacia Laraos bloqueada por huaico masivo de lodo impide el paso de ambulancias.,CRITICO,4
+88225599,Honorato,Soto Ramos,58,Denuncia por desvío ilegal del cauce de un riachuelo comunitario para beneficio exclusivo de una propiedad agraria privada.,ALTO,3
+33445577,Benigna,Fernández Soto,62,Solicitud de intervención por vertido de lodos de minería artesanal en las inmediaciones del camino vecinal del pueblo.,ALTO,3
+50709013,Luciano,Quispe Zavala,51,Solicitud de mantenimiento general preventivo en el tablero eléctrico de la loza deportiva multifuncional del barrio.,MEDIO,2
+41257893,Teodora,López Palomino,68,Agrietamiento profundo en los muros de adobe de la cuna municipal obliga a la evacuación inmediata de los menores.,CRITICO,4
+11558822,Nélida,Quispe Cárdenas,48,Queja contra taller de planchado y pintura por invadir el pasaje vecinal bloqueando la salida de autos particulares.,ALTO,3
+32145700,Gualberto,Fernández Soto,77,Muro de contención con fallas estructurales graves amenaza con desplomarse sobre casas contiguas.,CRITICO,4
+44806736,Asunta,Pari Cutipa,64,Petición de donación de pintura y brochas para el remozado de la fachada del local del Vaso de Leche.,MEDIO,2
+34678103,Primitiva,Rojas Flores,69,Tramitación de licencia corporativa anual de anuncios publicitarios pintados sobre pared lateral en predio propio.,BAJO,1
+67902379,Lino,Soto Ramos,48,Petición de fraccionamiento de la deuda del impuesto predial por encontrarse temporalmente desempleado.,BAJO,1
+99225501,Flavia,Cárdenas Mendoza,50,Presentación de descargos por supuesta infracción administrativa debido al pintado de muros en el perímetro de vivienda.,BAJO,1
+80259146,Gregoria,Quispe Zavala,51,Denuncia por la apertura de un pozo séptico ilegal a menos de cinco metros de distancia de la red de tuberías de agua potable.,ALTO,3
+88889999,Teofila,Fernández Quispe,42,Denuncia contra chatarrería por almacenar estructuras metálicas pesadas apiladas inestablemente junto a mi vivienda.,ALTO,3
+13456789,Aniceto,Chávez Quispe,66,Solicitud de reparación de las veredas rotas por el crecimiento de raíces de un árbol antiguo de la plaza.,MEDIO,2
+77114488,Sabina,Fernández Soto,66,Queja por acumulación masiva de basura comercial y restos orgánicos a espaldas del mercado provocando plagas de roedores.,ALTO,3
+37604859,Máximo,Zavala Lázaro,52,Solicitud de inspección a un restaurante de parrillas que emite humo denso debido a la falta de mantenimiento de sus filtros.,ALTO,3
+23242527,Teodosia,López Huamán,66,Petición de instalación de mallas tipo raschel sobre los juegos mecánicos del parque infantil del sector bajo.,MEDIO,2
+63251480,Benito,López Rivera,64,Vaso de represa comunal con agrietamientos severos genera alarma de inundación en el valle.,CRITICO,4
+25143691,Modesto,Huarcaya Cueva,73,Lluvias destruyen plataforma de camino vecinal incomunicando al anexo de Carania.,CRITICO,4
+55667711,Serafina,Fernández Soto,72,Denuncia por colocación ilegal de rompemuelles de concreto sin pintar ni señalizar causando daños a vehículos y frenazos.,ALTO,3
+36521499,Baudilio,Fernández Ramos,71,Quebrada Huallampi se activa arrastrando lodo hacia sector residencial bajo del pueblo.,CRITICO,4
+55779912,Agripina,Palomino Condori,71,Petición de bolsas de yeso y cemento para resanar rajaduras estéticas en el cerco perimétrico del local cívico.,MEDIO,2
+47851204,Restituto,Chamilco Flores,75,Incendio de pastizales avanza con fuerza hacia depósitos de gas de la comunidad.,CRITICO,4
+45871236,Lucía,Ramos Quispe,64,Inundación severa por colapso de canal de regadío matriz en la zona agrícola alta. El agua está ingresando a los corrales de animales.,CRITICO,4
+36524189,Sabino,Quispe Huamán,64,Derrumbe de pircas de piedra en el sector arqueológico por lluvias intensas bloquea el camino principal de evacuación.,CRITICO,4
+78789112,Marciana,Fernández Soto,58,Solicito la actualización del nombre del titular en el catastro municipal tras culminar el proceso de herencia intestada.,BAJO,1
+77991166,Primitiva,Chávez Gutiérrez,68,Petición de apoyo con carretillas y rastrillos municipales para la jornada comunal de ordenamiento del vivero.,MEDIO,2
+12233446,Leandra,Rojas Cárdenas,58,Trámite de renovación de licencia de funcionamiento para establecimiento comercial dedicado a la venta de calzado.,BAJO,1
+14236745,Vicente,Soto Mendoza,78,Desborde del río Omas inunda campos de alfalfa y pone en riesgo bases del puente peatonal.,CRITICO,4
+32174569,Geronimo,Fernández Soto,76,Peligro inminente de colapso de muro de contención principal en vivienda multifamiliar debido a lluvias constantes.,CRITICO,4
+56708935,Gualberto,Fernández Zavala,57,Solicito la autorización reglamentaria para colocar un toldo de lona enrollable mecánico en el frontis del negocio.,BAJO,1
+67686970,Isauro,Tito Huaman,50,Solicitud de retiro de fierros de construcción expuestos en una edificación abandonada que pone en riesgo a niños peatones.,ALTO,3
+56879012,Martina,Soto Ramos,42,Denuncia por funcionamiento de paradero de mototaxis informal que bloquea la salida de emergencias del mercado zonal.,ALTO,3
+46815713,Alejo,Mendoza Vicente,47,Petición de apoyo con un camión recolector para realizar una campaña de eliminación de objetos en desuso de las azoteas.,MEDIO,2
+22334488,Plácido,Chávez Gutiérrez,61,Denuncia por ruidos molestos continuos provocados por el compresor de aire de una llantería que atiende de madrugada.,ALTO,3
+90462392,Teodora,Ccahuana Quispe,53,Petición de apoyo con un camión recolector de basura adicional para el sector durante las fiestas patronales.,MEDIO,2
+41253701,Juana,Vicente Soto,69,Incendio forestal avanza con vientos fuertes hacia el casco urbano alto del pueblo.,CRITICO,4
+25634184,Martina,Lázaro Vicente,73,"Carretera hacia Laraos bloqueada por huaico masivo, se impide el ingreso de auxilio.",CRITICO,4
+44556677,Serapio,Huamán Cárdenas,50,Solicitud de techado con calaminas transparentes para un sector del patio del club de madres de la zona.,MEDIO,2
+63251481,Benito,López Rivera,65,Vaso de represa comunal agrietado genera riesgo de inundación repentina en el valle.,CRITICO,4
+80246913,Benjamín,Mendoza Vicente,60,Denuncia por colocación de un quiosco de golosinas informal obstruyendo el tránsito de sillas de ruedas en la vereda médica.,ALTO,3
+96587403,Sotera,Ramos Zavala,66,Buzón de desagüe colapsado inunda con aguas residuales las cercanías del mercado.,CRITICO,4
+85142643,Casilda,Paucar Raymundo,87,Filtraciones pluviales graves inundan bases estructurales de la posta de Huangáscar.,CRITICO,4
+70142538,Carlos,Mendoza Huamán,49,Hundimiento crítico de asfalto en vía principal genera riesgo de accidentes en carga pesada.,CRITICO,4
+99336600,Maximiliana,Quispe Zavala,60,Solicitud de clausura preventiva de camal informal que desecha residuos orgánicos directamente a la acequia de regadío.,ALTO,3
+34353638,Adolfo,Gutiérrez Ramos,55,Solicitud de reparación del sistema de bombeo de agua de la pileta central del paseo de los héroes.,MEDIO,2
+70142537,Carla,Mendoza Huamán,50,Plataforma asfáltica hundida en la vía principal puede ocasionar volcadura de buses de pasajeros.,CRITICO,4
+22669956,Benito,Gutiérrez Vicente,51,Solicito el certificado de parámetros urbanísticos vigentes para proyectar la ampliación de un tercer piso residencial.,BAJO,1
+47586916,Eusebio,Quispe Lázaro,70,Desborde de relavera minera informal amenaza con contaminar riachuelo ganadero.,CRITICO,4
+63254179,Epitacio,Gutiérrez Vílchez,76,Manantial de abastecimiento comunal colapsado por caída de piedras de gran tamaño del cerro.,CRITICO,4
+26471894,Eleno,Chávez Mendoza,60,Rocas desprendidas del cerro perforan techos de calamina de viviendas familiares en Huñec.,CRITICO,4
+56987812,Toribio,Huamán Flores,63,Denuncia por rotura de tubería de agua de riego secundario por el paso negligente de un camión pesado de carga.,ALTO,3
+26471898,Elena,Chávez Mendoza,65,Rocas gigantes caen sobre techos de calamina de casas en Huñec por cerro debilitado.,CRITICO,4
+13582479,Aurelio,Huamán Flores,49,Queja formal contra taller mecánico que invade la vía pública obstaculizando el libre tránsito con chatarra vehicular.,ALTO,3
+79148046,Serapio,Quispe Zavala,61,Solicitud de mantenimiento preventivo de las barandas de quincha y madera de las escaleras peatonales andinas.,MEDIO,2
+90321256,Leandra,Mendoza Vicente,39,Solicitud de intervención municipal por ruidos molestos crónicos de una fábrica artesanal de tejas que opera de noche.,ALTO,3
+41253698,Juana,Vicente Soto,67,"Fuego descontrolado en pastizales secos avanza rápidamente hacia la zona urbana alta del distrito, se requiere apoyo de cisternas.",CRITICO,4
+78907912,Silverio,Gutiérrez Mendoza,42,Presentación de descargos formales ante una notificación de supuesta multa por colocación de letrero en fachada comercial.,BAJO,1
+89900123,Nestor,Ramos Vicente,48,Solicito cambio de nombre del contribuyente titular del inmueble tras la formalización de la escritura de compraventa.,BAJO,1
+57595163,Hilaria,Huamán Lázaro,65,Solicito copia simple del plano catastral matriz del distrito correspondiente al área de expansión residencial.,BAJO,1
+67902367,Fany,Gutiérrez Mendoza,42,Solicitud de fiscalización a distribuidora de gas que estaciona camiones bloqueando las salidas de cochera de la cuadra.,ALTO,3
+70142541,Carlos,Mendoza Huamán,52,Hundimiento en asfalto de calle principal puede generar volcadura de camiones de carga.,CRITICO,4
+80130246,Isidro,Flores Condori,52,Solicitud de apoyo con cal para desinfectar las cunetas secas antes del inicio de las temporadas de lluvias.,MEDIO,2
+89031245,Asunta,Fernández Quispe,50,Denuncia por la excavación de una zanja profunda en la vía pública por parte de una empresa que la dejó abandonada.,ALTO,3
+11223311,Alejo,Huamán Flores,54,Queja vecinal por taller textil que opera con maquinaria pesada de madrugada provocando vibraciones en las paredes.,ALTO,3
+89012302,Nélida,Huamán Flores,48,Petición de apoyo con un técnico electricista municipal para revisar las llaves del tablero de luces de la losa deportiva.,MEDIO,2
+47851203,Restituto,Chamilco Flores,74,Incendio de pastizales avanza con velocidad hacia depósito central de gas del pueblo.,CRITICO,4
+85142645,Casilda,Paucar Raymundo,89,Estructura de la posta de Huangáscar cede por filtraciones masivas de agua en bases.,CRITICO,4
+10475873,Zenón,Alvares Huamán,75,Río Cañete desbordado afecta hectáreas de papa y amenaza cimientos de viviendas.,CRITICO,4
+34658702,Baldomero,Mendoza Vicente,64,Trámite ordinario para la obtención de la licencia de anuncios y publicidad exterior de un consultorio dental.,BAJO,1
+35412885,Félix,Flores Ramos,79,Aguas servidas inundan el centro de salud por falla masiva en red de alcantarillado.,CRITICO,4
+67991035,Justina,Quispe Zavala,63,Solicito la expedición de certificado negativo de catastro de predio urbano para fines de titulación registral.,BAJO,1
+88902580,Petronila,Fernández Zavala,51,Trámite de rectificación de linderos teóricos en la base de datos de la gerencia de rentas y catastro.,BAJO,1
+67980123,Teófilo,Quispe Lázaro,64,Solicitud de clausura de local comercial que almacena fuegos artificiales de manera clandestina en zona residencial.,ALTO,3
+99230145,Zacarías,Vilca Fernandez,54,Solicito certificado negativo de catastro para sustentar la inmatriculación de un predio rural colindante.,BAJO,1
+23475689,Luciano,Quispe Zavala,51,Denuncia por filtración de aguas de regadío mal controladas que están humedeciendo la base del cerco perimétrico comunal.,ALTO,3
+96823514,Silvestre,Beltrán Candela,73,"Desborde inminente de la laguna altoandina Piscococha debido a lluvias, amenaza al poblado de Tanta.",CRITICO,4
+32145699,Gualberta,Fernández Soto,73,Grietas críticas en muro estructural de contención amenazan con colapsar sobre viviendas bajas.,CRITICO,4
+12355321,Timotea,Rojas Cárdenas,69,Queja contra antena de telecomunicaciones instalada de forma precaria sobre un techo de adobe antiguo sin autorización.,ALTO,3
+77889922,Ermelinda,Fernández Soto,55,Queja vecinal por taller de metalmecánica que realiza labores nocturnas emitiendo fuertes destellos de soldadura y ruidos.,ALTO,3
+56891268,Teofila,Fernández Soto,61,Consulta administrativa formal sobre las bases y lineamientos del próximo presupuesto participativo del distrito.,BAJO,1
+70142536,Carlos,Mendoza Huamán,48,Hundimiento de la plataforma asfáltica en la calle principal del distrito pone en riesgo de volcadura a camiones de carga pesada.,CRITICO,4
+14235647,Simeona,Soto Cárdenas,74,Desprendimiento de rocas destruye tramo de tubería de captación de agua termal afectando el turismo.,CRITICO,4
+36373840,Sonia,Zavala Cárdenas,38,Petición de colocación de un tacho metálico fijo para colillas de cigarrillos y papeles pequeños en el bulevar.,MEDIO,2
+91357025,Justo,Soto Ramos,47,Petición de asignación de un barrendero permanente para el cuidado y ornato de la plaza principal los fines de semana.,MEDIO,2
+88002266,Baudilio,Pari Cutipa,52,Solicito la autorización permanente para instalar un toldo de lona enrollable sin publicidad en el frontis de mi casa.,BAJO,1
+35412884,Félix,Flores Ramos,78,Aguas servidas inundan la posta médica por falla en el alcantarillado principal.,CRITICO,4
+45674567,Apolinaria,Fernández Soto,62,Queja vecinal por olores a solventes acrílicos de un taller de pintura de muebles que carece de chimeneas de ventilación.,ALTO,3
+44770055,Nicanor,Huamán Flores,43,Queja formal contra restaurante por verter grasas al sistema de drenaje causando atascos en las cajas de registro.,ALTO,3
+14253690,Eulogia,Vicente Soto,77,Falla en compuerta de represa agrícola inunda zonas bajas destruyendo cultivos listos para cosechar.,CRITICO,4
+35791113,Asunta,Pari Cutipa,64,Queja contra panificadora industrial que descarga camiones pesados a las 3 a.m. destruyendo las veredas del vecindario.,ALTO,3
+56785690,Olegario,Rojas Cárdenas,55,Tramitación de certificado de compatibilidad de uso para la apertura de una oficina privada de asesoría jurídica.,BAJO,1
+14253603,Vicenta,Soto Mendoza,80,Río Omas erosiona ribera amenazando la estabilidad estructural de puente peatonal.,CRITICO,4
+77889934,Maximiliana,Huamán Flores,60,Petición de donación de maceteros de cemento medianos para decorar las esquinas peatonales de la alameda de la peruanidad.,MEDIO,2
+33445566,Eulogia,Quispe Lázaro,67,Petición de reposición de focos quemados en el pasadizo peatonal interno de la alameda de los próceres.,MEDIO,2
+89210388,Benigna,Soto Ramos,64,Petición de duplicado de resolución jefatural emitida por el área de administración tributaria en el año fiscal anterior.,BAJO,1
+44668844,Serapio,Rojas Cárdenas,51,Consulta administrativa sobre las tasas y derechos estipulados en el TUPA vigente para inspección técnica multifamiliar.,BAJO,1
+12543702,Ananías,Escriba Palacios,86,Peligro de derrumbe de cornisa de adobe sobre vereda peatonal muy concurrida.,CRITICO,4
+67900888,Agapito,Rojas Chávez,52,Trámite regular para la rectificación de la numeración de predio urbano por discordancia con el título de propiedad.,BAJO,1
+56987012,Primitiva,Huamán Flores,68,Denuncia contra un vecino por construir columnas invadiendo dos metros de la vía pública destinada a futuras veredas.,ALTO,3
+34577543,Basilia,Gutiérrez Mendoza,38,Solicitud de demolición de muro perimetral rajado por sismo que amenaza con colapsar sobre la vereda pública concurrida.,ALTO,3
+44556688,Agapito,Soto Ramos,48,Queja contra una cevichería que vierte baldes con restos de mariscos directamente a la vereda pública afectando el ornato.,ALTO,3
+88002266,Benito,Chávez Gutiérrez,50,Denuncia por colocación de rejas con llave en los extremos de la calle impidiendo el paso libre de unidades de seguridad.,ALTO,3
+99001266,Baudilio,Chávez Gutiérrez,54,Tramitación de certificado de compatibilidad de uso comercial para el funcionamiento de una librería en zona residencial.,BAJO,1
+36512498,Baudilia,Fernández Ramos,75,Deslizamiento activo de lodo en la quebrada Huallampi amenaza viviendas del barrio bajo del pueblo.,CRITICO,4
+55667700,Clementina,Gutiérrez Mendoza,68,Denuncia por arrojo de aguas servidas de lavado de ropa comercial directo a la pista generando anegamientos y mal olor.,ALTO,3
+35624178,Leonarda,Arias Tadeo,82,Inundación repentina en viviendas de la zona baja por colapso de la acequia madre tras granizada extrema en la cumbre.,CRITICO,4
+67678989,Teodosia,Rojas Cárdenas,66,Solicitud de retiro de cables de telefonía en desuso que cuelgan peligrosamente sobre el ingreso del local escolar.,ALTO,3
+11447734,Apolonaria,Huamán Cárdenas,64,Tramitación de certificado de compatibilidad de uso comercial para el funcionamiento legal de un bazar de ropa en la zona.,BAJO,1
+32145702,Gualberto,Fernández Soto,79,Peligro de colapso de muro de contención agrietado por lluvias en vivienda multifamiliar.,CRITICO,4
+89122098,Serapio,Huamán Flores,50,Denuncia por arrojo de desmonte de construcción en medio de la losa deportiva impidiendo las actividades recreativas.,ALTO,3
+69123457,Apolinario,Vicente Huamán,80,Sismo leve abre profunda grieta en losa deportiva comunal comprometiendo terreno colindante.,CRITICO,4
+23455432,Sabina,Tito Huaman,46,Denuncia contra almacén de maderas por obstruir las salidas de emergencia de un pasaje multifamiliar con parihuelas.,ALTO,3
+35624102,Leonarda,Arias Tadeo,84,Granizada desborda acequia madre inundando interiores de múltiples casas bajas.,CRITICO,4
+99013691,Justo,Soto Ramos,46,Solicito el certificado de zonificación y vías para corroborar la viabilidad de un proyecto de edificación multifamiliar.,BAJO,1
+88114499,Lino,Mendoza Vicente,49,Denuncia por la crianza de cabras en el patio trasero de una vivienda urbana sin las condiciones higiénicas mínimas.,ALTO,3
+36215489,Agripino,Suyo Tadeo,78,Cortocircuito e incendio menor en tablero de control del pozo de bombeo deja sin agua a la parte alta.,CRITICO,4
+78789090,Adolfo,Chávez Gutiérrez,55,Queja formal contra propietario que arroja basura y restos de poda bloqueando el libre paso del canal secundario de riego.,ALTO,3
+47568912,Eusebia,Quispe Lázaro,66,Desborde de relavera minera informal cercana amenaza con contaminar el riachuelo de consumo ganadero.,CRITICO,4
+35624101,Leonarda,Arias Tadeo,83,Acequia madre colapsa por granizada extrema inundando patios y salas de varias viviendas.,CRITICO,4
+67678990,Isidro,Chávez Gutiérrez,52,Petición de apoyo con carretillas y palas municipales para realizar la faena comunal de limpieza de caminos andinos.,MEDIO,2
+78415296,Primitivo,Quispe Mendoza,66,Desborde de canal de aducción de la microcentral inunda la escuela de primaria perdiendo material.,CRITICO,4
+89102345,Zenón,Rojas Flores,61,Denuncia por la colocación de tranqueras metálicas en la calle pública bloqueando el paso de vehículos particulares y serenos.,ALTO,3
+66778823,Honorato,Quispe Zavala,58,Solicitud de apoyo con un volquete municipal para retirar la maleza cortada acumulada tras jornada vecinal de limpieza.,MEDIO,2
+90142379,Zenón,Rojas Flores,62,Petición de fraccionamiento de la deuda del impuesto predial corriente debido al cese temporal de actividades comerciales.,BAJO,1
+44770033,Fructuosa,Huamán Rojas,71,Queja contra una veterinaria informal que arroja residuos biológicos peligrosos directamente a los tachos públicos.,ALTO,3
+89890102,Aniceto,Mendoza Vicente,63,Petición de instalación de tres tachos metálicos fijos para papeles en el paseo peatonal de la alameda de los próceres.,MEDIO,2
+50709224,Baudilio,Rojas Cárdenas,55,Tramitación del carné de sanidad obligatorio para el personal encargado del expendio de abarrotes en el mercado.,BAJO,1
+33446677,Vitaliano,Ccahuana Quispe,58,Solicitud de clausura de una cantina clandestina que expende licor barato atrayendo personas de mal vivir al sector.,ALTO,3
+55667799,Apolonaria,Quispe Zavala,63,Denuncia por crianza insalubre de más de veinte canes en una vivienda pequeña que genera olores y ladridos de madrugada.,ALTO,3
+55679257,Silverio,Gutiérrez Flores,44,Requiero la expedición de un certificado catastral actualizado para fines de unificación de partidas registrales.,BAJO,1
+41235698,Juanito,Vicente Soto,67,"Fuego descontrolado en pastizales secos avanza rápidamente hacia la zona urbana alta, se requiere cisternas.",CRITICO,4
+58691239,Rufina,Mendoza Soto,83,Techo de calamina de comedor popular se desploma por peso de granizada severa.,CRITICO,4
+35704713,Leandra,Fernández Soto,40,Tramitación de certificado de compatibilidad de uso para la apertura formal de un centro de conciliación extrajudicial.,BAJO,1
+56677890,Nila,Quispe Cueva,40,Inscripción regular de nacimiento extemporáneo de una menor nacida dentro de la jurisdicción distrital.,BAJO,1
+78920134,Teodolinda,Mendoza Soto,67,Queja formal contra pollería por la expulsión de hollín graso a través de su chimenea ensuciando fachadas vecinas.,ALTO,3
+55667789,Estela,Suyo Palomino,39,Petición de asfalto en frío para rellenar zanjas angostas dejadas tras reparaciones de tuberías domiciliarias.,MEDIO,2
+90123457,Toribio,Chávez Gutiérrez,60,Solicitud de inspección técnica a andamios defectuosos instalados en la fachada de un edificio en remodelación en el centro.,ALTO,3
+70124536,Carlota,Mendoza Huamán,48,Hundimiento de la plataforma asfáltica en la calle principal pone en riesgo de volcadura a camiones de carga.,CRITICO,4
+69123459,Apolinario,Vicente Huamán,84,"Sismo causa profunda grieta en losa deportiva, afectando cimientos de casas vecinas.",CRITICO,4
+45871241,Lucía,Ramos Quispe,68,Inundación por colapso de canal matriz ingresa agua a corrales ganaderos altos.,CRITICO,4
+55780314,Bonifacio,Mendoza Vicente,55,Tramitación de divorcio por la vía notarial y municipal rápida bajo la ley especial de separación de mutuo acuerdo.,BAJO,1
+41253700,Juana,Vicente Soto,68,Incendio forestal avanza rápidamente amenazando las viviendas de la zona urbana alta.,CRITICO,4
+45464748,Plácido,Canaza Quispe,61,Queja vecinal por taller de melamine que corta tableros en la calle cubriendo de aserrín las fachadas y autos de la cuadra.,ALTO,3
+90120134,Valeriano,Fernández Soto,54,Trámite de divorcio por mutuo acuerdo bajo la modalidad no contenciosa en la vía administrativa de la alcaldía distrital.,BAJO,1
+34765690,Agapito,Soto Ramos,59,Solicitud de fiscalización a bar que funciona fuera del horario legal vendiendo alcohol a personas en estado crítico.,ALTO,3
+67890201,Nélida,Huamán Flores,47,Petición de rectificación de error tipográfico en el nombre del titular dentro del acta de la partida de matrimonio del archivo.,BAJO,1
+35791480,Silverio,Chávez Gutiérrez,47,Solicito la exoneración de arbitrios municipales en base a los beneficios de ley vigentes establecidos para pensionistas.,BAJO,1
+90123458,Agapito,Soto Ramos,48,Solicitud de pintado de las líneas amarillas de seguridad peatonal en los cuatro bordes del parque central.,MEDIO,2
+12463579,Santusa,Canaza Quispe,50,Petición de abono y tierra preparada para los jardines del puesto de salud satelital de la comunidad.,MEDIO,2
+88225512,Toribio,Rojas Chávez,64,Solicito un certificado negativo de catastro para el trámite de titulación de propiedad de un solar rural del sector.,BAJO,1
+24680369,Timotea,Rojas Cárdenas,68,Petición de duplicado de la resolución de alcaldía emitida en el periodo fiscal anterior referida a organizaciones sociales.,BAJO,1
+70937182,Paula,Fernández Soto,43,Queja formal contra panadería por el constante ruido de su extractor industrial de aire que no deja dormir por las noches.,ALTO,3
+88990145,Sabina,Fernández Soto,65,Solicito copia del plano catastral actualizado de la manzana F de la asociación de vivienda para un trámite técnico.,BAJO,1
+90321457,Isauro,Tito Huaman,50,Solicitud de apoyo municipal con maquinaria pesada motoniveladora para el tendido de ripio en la vía vecinal alta.,MEDIO,2
+58691238,Rufina,Mendoza Soto,82,"Colapso del techo del comedor popular por granizada pesada, urgen calaminas.",CRITICO,4
+41253605,Nicanor,Soto Cárdenas,68,"Fuego forestal rodea viviendas en Putinza, brigadas solicitan apoyo inmediato.",CRITICO,4
+32145698,Gualberto,Fernández Soto,76,Peligro inminente de colapso de muro de contención principal en vivienda multifamiliar. Presenta grietas severas tras las últimas lluvias fluviales.,CRITICO,4
+96587405,Sotera,Ramos Zavala,68,Aguas servidas inundan calles céntricas por colapso de buzón matriz del mercado.,CRITICO,4
+25143689,Modesto,Huarcaya Cueva,71,Camino vecinal hacia Carania pierde plataforma por intensas lluvias dejando aislado el pueblo.,CRITICO,4
+10247589,Ricarte,Arias Paucar,73,Filtración de agua subterránea masiva está debilitando las bases de la iglesia matriz declarada patrimonio.,CRITICO,4
+22558834,Anselmo,Ramos Yucra,58,Petición de devolución de la tasa cobrada en exceso por el derecho de certificación de firmas en mesa de partes.,BAJO,1
+80246802,Braulio,Chura Maquera,41,Solicitud de inspección técnica a balcón antiguo de quincha que presenta desprendimientos crónicos sobre la vereda.,ALTO,3
+23568924,Serapio,Huamán Flores,50,Petición de donación de plantones de molle y ficus para arborizar las laderas del cerro y mejorar el entorno urbano.,MEDIO,2
+25143690,Modesto,Huarcaya Cueva,72,Lluvias torrenciales causan pérdida de plataforma en camino vecinal aislando a Carania.,CRITICO,4
+77880011,Baudilio,Pari Cutipa,53,Queja formal contra mercado por permitir la acumulación de cajas de madera tapando las zonas de evacuación interna.,ALTO,3
+90224368,Reynaldo,Chávez Gutiérrez,47,Solicito exoneración de arbitrios municipales amparado en la ley de beneficios tributarios vigentes para pensionistas.,BAJO,1
+46484052,Oswaldo,Soto Mendoza,52,Consulta técnica sobre el valor y vigencia del certificado de inspección técnica de seguridad en edificaciones básicas.,BAJO,1
+47586914,Eusebio,Quispe Lázaro,67,Lluvias provocan desborde de relavera minera con alto riesgo de contaminación de riachuelos.,CRITICO,4
+25361402,Benigna,Yauri Gutiérrez,78,Poste caído genera cortocircuitos sobre techos de paja de establos comunitarios.,CRITICO,4
+45456768,Aurelio,Huamán Flores,49,Petición de mallas tipo raschel adicionales para ampliar el sombreado del patio de recreo del nido municipal.,MEDIO,2
+58596062,Zulma,Gutiérrez Chávez,45,Petición de pintura blanca reflectante para señalizar los sardineles de concreto de la alameda principal.,MEDIO,2
+88129034,Santusa,Canaza Quispe,49,Petición de devolución de dinero por concepto de pago duplicado en la tasa de derecho de trámite de subdivisión.,BAJO,1
+36541892,Sabina,Quispe Huamán,64,Derrumbe de pircas de piedra en sector arqueológico por lluvias bloquea camino de evacuación.,CRITICO,4
+63251478,Benito,López Rivera,63,Agrietamiento súbito en el vaso de la represa comunal genera temor de desborde y afectación directa al valle del distrito.,CRITICO,4
+90123459,Ruperto,Gutiérrez Vicente,59,Solicitud de asfalto en frío para rellenar zanjas angostas dejadas por instalaciones de redes de telecomunicaciones.,MEDIO,2
+56708912,Erminia,Chávez Gutiérrez,44,Denuncia por la quema de plásticos y llantas viejas en un descampado urbano provocando densas nubes de humo negro.,ALTO,3
+22446600,Gualberto,Mendoza Vicente,58,Denuncia por vertido de líquidos hidráulicos usados directo a la red de desagüe pluvial por parte de un taller mecánico.,ALTO,3
+89031279,Dionisia,Huamán Flores,71,Tramitación regular de la licencia anual para elementos de publicidad exterior y letreros adosados en fachadas comerciales.,BAJO,1
+67788901,Valerio,Mendoza Tadeo,64,Solicito visación de planos de arquitectura para trámite judicial de prescripción adquisitiva sobre predio urbano.,BAJO,1
+78920168,Serafín,Quispe Zavala,64,Solicito la visación técnica de planos de arquitectura de vivienda para trámite notarial de prescripción adquisitiva de dominio.,BAJO,1
+24680358,Gregoria,Quispe Zavala,51,Solicitud de reparación de las bancas de concreto de la alameda central que presentan fisuras por la antigüedad.,MEDIO,2
+99124758,Alejo,Huamán Flores,53,Solicito la búsqueda registral y copia de la partida de matrimonio del año mil novecientos ochenta y cinco en el archivo central.,BAJO,1
+77114489,Modesto,Soto Huamán,52,Petición de colocación de un rompemuelles de asfalto preventivo frente al ingreso peatonal de la losa multifuncional.,MEDIO,2
+48715960,Nila,Quispe Cueva,41,Queja por obstrucción de veredas con exhibición de muebles de madera por parte de carpinterías locales en la avenida.,ALTO,3
+36245179,Hilaria,Suyo Saldaña,77,"Colapso de estribo izquierdo del puente carrozable por erosión del río Mala, aislando caseríos.",CRITICO,4
+55896701,Donato,Choque Choque,58,Solicito visación de planos de lote multifamiliar para proceso judicial de deslinde y amojonamiento.,BAJO,1
+33445589,Agapito,Chávez Gutiérrez,53,Petición de apoyo con operarios municipales para realizar el blanqueado de los muros exteriores de la posta de salud.,MEDIO,2
+34563468,Cipriano,Quispe Zavala,61,Petición de duplicado de resolución jefatural emitida por el área de rentas en el periodo fiscal de dos mil veintitrés.,BAJO,45
+68799001,Gisela,Ramos Soto,36,Solicitud de fiscalización a distribuidora de abarrotes que bloquea la calle con camiones obstruyendo el tránsito del barrio.,ALTO,3
+90901334,Gregoria,Quispe Zavala,50,Solicito la expedición de un certificado negativo de catastro urbano para adjuntar a expediente de inmatriculación.,BAJO,1
+63254101,Epitacio,Gutiérrez Vílchez,80,Manantial de agua potable bloqueado por caída masiva de rocas desde el cerro alto.,CRITICO,4
+80247035,Eulogia,Quispe Zavala,67,Tramitación de divorcio rápido de mutuo acuerdo en la vía administrativa de la municipalidad según la ley especial.,BAJO,1
+89562315,Valeriano,Salazar Rojas,69,"Reservorio de agua presenta grieta longitudinal, se teme vaciado violento sobre zona urbana.",CRITICO,4
+14371526,Ricardina,Chamilco Soto,58,Queja vecinal por acumulación masiva de estiércol de ganado en un predio urbano colindante atrayendo moscas.,ALTO,3
+12364578,Leocadia,Soto Ramos,40,Queja vecinal por ruidos molestos provenientes de un taller de confecciones industrial que trabaja de madrugada.,ALTO,3
+35373941,Zulma,Gutiérrez Chávez,46,Solicito la autorización para instalar un toldo publicitario enrollable en los exteriores de un salón de belleza.,BAJO,1
+74125801,Petronila,Mendoza Soto,86,Puente vehicular agrietado impide el paso seguro de vehículos pesados de emergencia.,CRITICO,4
+50612482,Teófilo,Cárdenas Zavala,84,Agrietamiento grave en bases del puente peatonal que cruza el río requiere evacuación.,CRITICO,4
+23568915,Clotildo,Yauri Vilca,77,Poste de alta tensión inclinado genera cortocircuitos intermitentes sobre vereda pública concurrida.,CRITICO,4
+80246914,Petronila,Fernández Soto,64,Solicitud de ripiado y compactación manual en el sendero de tierra que conduce hacia las parcelas productivas altas.,MEDIO,2
+89031256,Martina,Soto Ramos,42,Petición de colocación de señales de tránsito de zona residencial para limitar la velocidad de autos particulares.,MEDIO,2
+52146304,Leandro,Vicente Huamán,74,Subestación eléctrica inundada requiere bombeo de agua para prevenir cortocircuito total.,CRITICO,4
+67890125,Inés,Gutiérrez Mendoza,37,Petición de apoyo con un electricista para instalar fluorescentes en el aula de capacitación del vaso de leche.,MEDIO,2
+12344321,Zacarías,Vilca Fernandez,57,Queja contra lavadero de autos informal que desperdicia agua potable inundando las pistas y desgastando el asfalto.,ALTO,3
+36952148,Demetria,Salazar Palomino,69,Derrumbe de pirca de piedra antigua sepulta canal secundario dejando sin agua a productores de alfalfa.,CRITICO,4
+10475870,Zenaido,Alvares Huamán,71,Desborde del río Cañete inunda sembríos de papa y desestabiliza muros de viviendas ribereñas.,CRITICO,4
+56785678,Toribio,Soto Ramos,44,Denuncia por la presencia de aguas servidas estancadas en las bases de una obra en abandono generando brotes de mosquitos.,ALTO,3
+44668822,Teófilo,Soto Ramos,64,Queja vecinal por ruidos molestos de una congregación religiosa que utiliza altoparlantes pasadas las 11 de la noche.,ALTO,3
+55779955,Primitiva,Chávez Gutiérrez,70,Solicito copia del plano catastral descriptivo de la manzana H de la urbanización para fines de unificación técnica.,BAJO,1
+15948723,Herminio,Rojas Gutiérrez,55,Deslizamiento de tierra en el sector Callanca amenaza con sepultar canal de captación de agua potable comunal.,CRITICO,4
+78901236,Bonifacio,Mendoza Vicente,56,Solicitud de asfalto para bacheo menor en la bajada vehicular que conduce al paradero secundario del pueblo.,MEDIO,2
+12457813,Eulogia,Quispe Zavala,66,Solicitud de reparación de las bisagras oxidadas de los portones metálicos de evacuación de la losa multifuncional.,MEDIO,2
+23344456,Baldomero,Mendoza Vicente,65,Denuncia por la presencia de una jauría de perros guardianes sueltos en un taller mecánico que atacan a los transeúntes.,ALTO,3
+90122109,Aniceto,Chávez Quispe,66,Solicitud de retiro de bloque de concreto abandonado en la pista que ya causó daños a dos vehículos de la zona.,ALTO,3
+88114490,Toribio,Fernández Lázaro,45,Solicito constancia formal de no registrar deudas pendientes por multas tributarias en la gerencia de rentas.,BAJO,1
+36985220,Demetrio,Salazar Palomino,74,Derrumbe de pirca de piedra antigua sepulta canal secundario dejando sin agua cultivos.,CRITICO,4
+34567834,Modesta,Rojas Chávez,49,Solicitud de intervención por vertido de desmonte de construcción civil obstruyendo la mitad de la calzada pública.,ALTO,3
+99113377,Tomasa,Gutiérrez Mendoza,73,Solicitud de inspección a restaurante de menús por no contar con campana extractora llenando de humo las casas de los altos.,ALTO,3
+41236875,Nicanora,Soto Cárdenas,61,Incendio forestal descontrolado destruye plantaciones de eucalipto cerca del anexo de Putinza.,CRITICO,4
+66778923,Santusa,Gutiérrez Mendoza,41,Solicito la autorización permanente para la instalación de un toldo enrollable de lona sin publicidad comercial.,BAJO,1
+14253602,Vicenta,Soto Mendoza,79,Río Omas debilita defensas ribereñas poniendo en peligro cimientos de puente peatonal.,CRITICO,4
+56788765,Aurelio,Mendoza Pampa,49,Denuncia por arrojo sistemático de basura comercial de una clínica local en los contenedores domésticos vecinales.,ALTO,3
+66003378,Ananías,Fernández Quispe,46,Solicitud de pintado de las barandas peatonales del puente vial secundario para mejorar la visibilidad nocturna.,MEDIO,2
+91939507,Fany,Cárdenas Flores,43,Solicito certificado de zonificación comercial para la futura instalación de una distribuidora mayorista de abarrotes.,BAJO,1
+11447701,Serafina,Quispe Tacuri,72,Petición de donación de grass sintético remanente para cubrir el área de juegos de niños del local de madres.,MEDIO,2
+89652302,Genoveva,Zavala Ramos,85,Deslizamiento sepulta canal ganadero dejando sin agua a hatos lecheros de Carania.,CRITICO,4
+89900012,Reynaldo,Chávez Gutiérrez,46,Denuncia por alteración de linderos mediante la colocación de pircas de piedra invadiendo el camino comunal ancho.,ALTO,3
+60800123,Fructuosa,Quispe Zavala,65,Solicitud de clausura de licorería que congrega personas libando en la vía pública impidiendo el tránsito de vecinos.,ALTO,3
+90233109,Primitiva,Rojas Cárdenas,68,Solicitud de inspección a depósito de llantas usadas que acumula agua de lluvia propiciando focos de zancudos del dengue.,ALTO,3
+23456746,Baudilio,Chávez Gutiérrez,56,Petición de asfalto en frío para rellenar zanjas angostas dejadas tras la reparación domiciliaria de una conexión de agua.,MEDIO,2
+89021345,Aniceto,Chávez Quispe,68,Tramitación de divorcio por mutuo acuerdo bajo los alcances del procedimiento no contencioso en la vía municipal.,BAJO,1
+77889045,Clara,Chávez Gutiérrez,34,Tramitación regular de la licencia anual para elementos de publicidad exterior adosados en fachadas comerciales.,BAJO,1
+91358146,Serapio,Huamán Flores,51,Solicito una constancia de no adeudar tributos municipales para efectuar un trámite notarial de compraventa predial.,BAJO,1
+90235712,Fructuosa,Rojas Cárdenas,70,Inscripción ordinaria extemporánea de nacimiento en el registro civil cumpliendo con la presentación de testigos de ley.,BAJO,1
+36251492,Agripina,Suyo Tadeo,80,Cortocircuito en tablero de control de bomba de agua suspende servicio en zona alta.,CRITICO,4
+34353637,Feliciana,Chura Maquera,56,Solicitud de intervención municipal ante la invasión del espacio público de la vereda por parte de una tienda de motos.,ALTO,3
+22558833,Serapio,Soto Ramos,61,Denuncia por instalación precaria de cables de televisión e internet cruzando la calle principal a muy baja altura.,ALTO,3
+46815702,Vicenta,Gutiérrez Mendoza,45,Queja contra taller de soldadura clandestino instalado en una vivienda sin pozos a tierra ni medidas de seguridad básicas.,ALTO,3
+22335566,Agripina,Palomino Condori,71,Denuncia contra una fábrica de colchones informal por emitir polvo de napa y algodón que afecta la respiración vecinal.,ALTO,3
+12543698,Ruperto,Pilco Vilca,53,Solicito copia certificada del acta de asamblea del presupuesto participativo de la zona de expansión urbana.,BAJO,1
+23654589,Modesto,Fernández Soto,52,Denuncia por arrojo de basura orgánica a gran escala a espaldas de la posta médica atrayendo vectores infecciosos.,ALTO,3
+52136984,Saturnino,Gómez Guerra,71,Desprendimiento de lodo bloquea la bocatoma de la central hidroeléctrica dejando al pueblo sin luz.,CRITICO,4
+96587413,Sotera,Ramos Zavala,65,Aguas servidas inundan calles céntricas por colapso de buzón matriz afectando comercios.,CRITICO,4
+13243546,Benjamín,Flores Rojas,60,Queja contra vecinos que arrojan desmonte en el cauce seco de la quebrada incrementando el riesgo ante futuras lluvias.,ALTO,3
+47586913,Eusebio,Quispe Lázaro,69,Relavera minera inactiva se desborda por lluvias amenazando arroyo de consumo de ganado.,CRITICO,4
+36524190,Sabino,Quispe Huamán,66,Bloqueo por derrumbe de pircas históricas corta la única vía de escape peatonal del anexo.,CRITICO,4
+52143698,Saturnina,Gómez Guerra,71,Desprendimiento de lodo bloquea la bocatoma de la central hidroeléctrica menor dejando al pueblo sin fluido eléctrico por más de 24 horas.,CRITICO,4
+67098166,Inés,Mendoza Vicente,38,Solicito la expedición de un certificado negativo de catastro urbano para adjuntar a expediente registral de inmatriculación.,BAJO,1
+46576879,Hilaria,Huamán Lázaro,64,Queja por quema de llantas y basura en las noches por parte de recicladores informales en la ribera del río local.,ALTO,3
+89562314,Valeriano,Salazar Rojas,67,Grietas masivas en el vaso de contención del reservorio de agua potable comunal generan fugas masivas y peligro de rotura.,CRITICO,4
+99225500,Hermógenes,Fernández Soto,66,Solicitud de retiro de vallas publicitarias informales de metal fijadas con alambres a los postes de alumbrado público.,ALTO,3
+24153699,Toribio,Zavala Huamán,79,Fisura en suelo de plaza principal expone redes de agua potable a contaminación inminente.,CRITICO,4
+25482637,Casiano,Yauri Cárdenas,61,Denuncia por rotura de vereda pública por parte de un vecino para instalar una rampa vehicular privada sin autorización.,ALTO,3
+47484950,Vicenta,Chávez Quispe,53,Queja vecinal por emanaciones de gases de pintura de un taller de muebles que no cuenta con chimeneas con filtro.,ALTO,3
+52146302,Leandro,Vicente Huamán,72,Inundación en subestación eléctrica comunal genera alto riesgo de cortocircuito total.,CRITICO,4
+56785679,Cipriano,Quispe Zavala,62,Solicitud de pintura blanca reflectante para el remozado y señalización de los sardineles de concreto de la plaza.,MEDIO,2
+55667701,Silvestre,Mendoza Vicente,62,Petición de colocación de un tacho cilíndrico metálico para residuos comunes en el paradero interprovincial secundario.,MEDIO,2
+78798082,Serafín,Soto Palomino,67,Solicitud de ripiado fino en el sendero peatonal de la bajada a la loza que se vuelve peligroso por las lloviznas.,MEDIO,2
+45456779,Isidro,Chávez Gutiérrez,53,Presentación de requisitos administrativos para la inscripción extemporánea de nacimiento en los libros de registro civil.,BAJO,1
+99001144,Agripina,Quispe Zavala,71,Solicitud de retiro de fierros y estructuras de metal oxidadas abandonadas en las áreas verdes del parque público infantil.,ALTO,3
+91357913,Santusa,Canaza Quispe,50,Denuncia por crianza clandestina de pollos en un tercer piso generando plagas de piojillos y moscas en el barrio.,ALTO,3
+44445555,Primitiva,Rojas Flores,69,Queja contra carnicería del mercado vecinal que desecha restos orgánicos en los tachos públicos generando malos olores.,ALTO,3
+12123435,Sabina,Fernández Soto,66,Solicitud de mantenimiento menor en las uniones de concreto de las veredas peatonales de la tercera etapa del jirón.,MEDIO,2
+13579258,Olegario,Huamán Flores,55,Trámite regular para obtener la renovación del carné de sanidad del personal que labora en el mercado de abastos.,BAJO,1
+96587404,Sotera,Ramos Zavala,67,Colapso de buzón de desagüe inunda con aguas negras las zonas aledañas al mercado.,CRITICO,4
+67901436,Casimiro,Mendoza Soto,56,Solicito certificado de nomenclatura vial para validar la numeración exacta exigida por las empresas de telefonía.,BAJO,1
+36985218,Demetrio,Salazar Palomino,72,Derrumbe de pirca antigua sepulta canal dejando sin riego cultivos de alfalfa.,CRITICO,4
+35412883,Félix,Flores Ramos,77,Aguas servidas inundan el centro de salud por colapso del alcantarillado matriz.,CRITICO,4
+47851237,Restituto,Chamilco Flores,73,"Incendio forestal alcanza linderos de almacén de combustibles del pueblo, peligro extremo.",CRITICO,4
+12141618,Adolfo,Gutiérrez Ramos,54,Solicito la expedición de un certificado negativo de catastro del lote dos para adjuntar a expediente de titulación.,BAJO,1
+96853216,Silverio,Beltrán Candela,74,Laguna Piscococha amenaza con desbordarse debido a precipitaciones extremas sobre Tanta.,CRITICO,4
+12341246,Aniceto,Fernández Soto,69,Solicito un certificado negativo de catastro urbano para adjuntar a expediente técnico de inmatriculación de lote rural.,BAJO,1
+88991122,Erminia,Yana Apaza,47,Denuncia contra empresa telefónica por instalar un poste de concreto inclinado que se apoya levemente sobre mi pared.,ALTO,3
+25143688,Modesta,Huarcaya Cueva,72,Lluvias torrenciales destruyen plataforma de camino vecinal aislando al anexo de Carania.,CRITICO,4
+55668899,Luciano,Alvarado Paucar,49,Denuncia contra un taller de calzado por quemar restos de cuero y jebe por las tardes emanando humo altamente tóxico.,ALTO,3
+90235690,Baldomero,Soto Ramos,65,Solicitud de evaluación estructural de un muro perimetral de adobe antiguo que presenta inclinación severa hacia la acera.,ALTO,3
+45678903,Modesta,Rojas Chávez,49,Petición de colocación de carteles informativos con horarios de recojo de basura en cada esquina del barrio.,MEDIO,2
+12784599,Donato,Rojas de la Cruz,64,Caída de rocas en carretera de acceso a Tupe interrumpe transporte de carga láctea.,CRITICO,4
+15426398,Amadeo,Mendoza Rivera,74,Desprendimiento del talud inferior de la carretera de herradura turística incomunica las zonas de guiado y hospedajes.,CRITICO,4
+67697173,Dionisia,Alvares Huamán,68,Solicito una constancia formal de encontrarse al día en los tributos municipales para presentarlo ante entidad financiera.,BAJO,1
+78907890,Héctor,Huamán Flores,55,Queja contra local de comidas por limpiar sus filtros de grasa en la vereda pública dejando la zona resbalosa para los ancianos.,ALTO,3
+25634178,Martina,Lázaro Vicente,68,"Alerta por huaico y desprendimiento de lodo que mantiene bloqueada la carretera de acceso al distrito de Laraos, impidiendo paso de ambulancias.",CRITICO,4
+53698417,Maximina,Guerra Lázaro,74,Incendio forestal iniciado por corto en transformador de Vilca quema cobertizos.,CRITICO,4
+89809193,Dionisia,Alvares Huamán,70,Petición de donación de maceteros de cemento para embellecer los exteriores del local del adulto mayor.,MEDIO,2
+44556701,Fortunata,Rojas Chávez,60,Solicito constancia formal de no adeudar tributos por concepto de alcabala requerida para una venta notarial de lote.,BAJO,1
+90321499,Agapito,Quispe Lázaro,49,Solicito la exoneración de arbitrios municipales anuales al amparo de la ley general de beneficios tributarios para pensionistas.,BAJO,1
+91361379,Casimiro,Gutiérrez Vicente,58,Petición de rectificación de error ortográfico en el apellido materno dentro del acta de la partida de matrimonio del archivo.,BAJO,1
+90901212,Casiano,Mendoza Vicente,61,Solicitud de clausura de un salón de billar que opera hasta altas horas permitiendo disturbios en la vía pública residencial.,ALTO,3
+12543701,Ananías,Escriba Palacios,85,Cornisa antigua de adobe en peligro inminente de caer sobre zona peatonal transitada.,CRITICO,4
+90321476,Maximiliano,Cruz Cárdenas,49,Tramitación regular de la licencia de anuncios para el letrero identificatorio de una oficina jurídica privada.,BAJO,1
+63251484,Benito,López Rivera,68,Agrietamiento súbito en vaso de represa comunal genera alarma de desborde en el valle.,CRITICO,4
+44668822,Vitaliano,Ccahuana Quispe,59,Solicito la visación y aprobación del plan de contingencia de seguridad para una feria artesanal temporal regulada.,BAJO,1
+90321456,Teofila,Mendoza Soto,60,Solicitud de retiro de carteles publicitarios de metal oxidados fijados a postes de luz con peligro de caída por vientos.,ALTO,3
+26471893,Elena,Chávez Mendoza,61,Caída de rocas de gran tamaño sobre los techos de calamina de tres viviendas en el anexo de Huñec debido al debilitamiento del cerro.,CRITICO,4
+11335500,Basilia,Mendoza Vicente,38,Petición de una campaña informativa sobre cuidado preventivo de las áreas verdes dictada por personal municipal.,MEDIO,2
+78234566,Timoteo,Zavala Ramos,69,Árbol colosal cae y bloquea el puente de acceso a campos ganaderos de Yauyos.,CRITICO,4
+78013479,Teofila,Fernández Soto,60,Solicitud de parchado de baches menores superficiales en la ciclovía asfaltada que conecta con el parque botánico.,MEDIO,2
+88990022,Julio,Chávez Gutiérrez,44,Denuncia contra local multifamiliar que realiza eventos sociales con potentes parlantes en el patio común en las noches.,ALTO,3
+90142390,Ezequiel,Rojas Cárdenas,50,Solicito la actualización de datos del titular en el catastro municipal tras culminar el proceso notarial de sucesión intestada.,BAJO,1
+99113399,Teofila,Soto Ramos,42,Solicito certificado de parámetros urbanísticos obligatorios para el saneamiento físico legal y futuro diseño de vivienda.,BAJO,1
+88990155,Sebastiana,Rojas Cárdenas,64,Solicito la exoneración de arbitrios municipales anuales de acuerdo a los beneficios de ley para jubilados y pensionistas.,BAJO,1
+14253602,Eulogia,Vicente Soto,82,Dañada compuerta de represa agrícola inunda valles destruyendo cosechas de campaña.,CRITICO,4
+78234561,Timoteo,Zavala Ramos,65,Caída de árbol ancestral bloquea el único puente de acceso hacia las zonas de pastoreo del distrito de Yauyos.,CRITICO,4
+23546789,Eusebio,Chávez Soto,51,Denuncia por vertido de aceites lubricantes usados directamente a la red de alcantarillado doméstico por una mecánica.,ALTO,3
+89122100,Silvestre,Gutiérrez Mendoza,63,Presentación de requisitos legales para la inscripción extemporánea de nacimiento en los libros del registro civil distrital.,BAJO,1
+90132456,Marciana,Lázaro Huamán,59,Solicito constancia de no adeudar arbitrios para la formalización de una transferencia de dominio vehicular.,BAJO,1
+67980124,Yolanda,Fernández Lázaro,39,Petición de talleres recreativos de pintura y teatro para niños dictados los fines de semana en el local comunal.,MEDIO,2
+44668801,Silvestre,Soto Lázaro,63,Solicitud de nivelación de terreno con gravilla en el pasaje de acceso de la manzana F de la asociación.,MEDIO,2
+53698413,Maximino,Guerra Lázaro,72,Fuego originado por cortocircuito quema pastizales y cerca cobertizos de animales en Vilca.,CRITICO,4
+99225523,Eufemia,Huamán Rojas,48,Consulta sobre las tasas y derechos estipulados en el TUPA vigente para tramitar el certificado ITSE de detalle de local.,BAJO,1
+36254184,Hilario,Suyo Saldaña,81,"Erosión del río Mala colapsa estribo de puente carrozable, pueblos aislados.",CRITICO,4
+45127901,Gregorio,Chamilco Vílchez,79,Tubería matriz rota inunda sótanos comerciales afectando cimientos de material noble.,CRITICO,4
+14253650,Simeón,Soto Cárdenas,76,Desprendimiento de rocas destruye tubería de agua termal afectando turismo local.,CRITICO,4
+74158632,Petronilo,Mendoza Soto,85,Agrietamiento grave en estructura del puente de acceso vehicular impide el ingreso de camiones.,CRITICO,4
+41257801,Teodora,López Palomino,69,Cuna infantil municipal en riesgo de colapso por graves grietas en paredes de adobe.,CRITICO,4
+79717385,Gisela,Ramos Soto,37,Petición de fraccionamiento de la deuda tributaria del presente ejercicio fiscal referida a tasas de arbitrios.,BAJO,1
+44770056,Nicanor,Soto Huanca,61,Trámite para la emisión del carné de sanidad del personal que labora en el rubro de distribución de productos lácteos.,BAJO,1
+36521403,Baudilio,Fernández Ramos,78,Deslizamiento activo de lodo en quebrada Huallampi amenaza viviendas bajas del pueblo.,CRITICO,4
+89124601,Modesta,Huamán Flores,46,Solicito certificado de parámetros urbanísticos obligatorios para regularizar edificación multifamiliar terminada.,BAJO,1
+23456781,Fructuosa,Quispe Cárdenas,64,Petición de bolsas de cemento para arreglar el piso del almacén de herramientas de la comunidad alta.,MEDIO,2
+67819034,Rufina,Mendoza Quispe,70,Petición de apoyo con listones de madera y clavos para armar la tarima de la asamblea vecinal ordinaria.,MEDIO,2
+35791469,Olegario,Huamán Flores,54,Petición de colocación de un letrero preventivo de despacio zona escolar a cincuenta metros del ingreso del colegio.,MEDIO,2
+89210345,Casimiro,Gutiérrez Vicente,57,Denuncia por la crianza informal de ovinos en el patio delantero de un predio urbano generando problemas sanitarios.,ALTO,3
+12123446,Maximiliana,Quispe Zavala,61,Petición de fraccionamiento de deuda acumulada por multas administrativas no tributarias de periodos anteriores.,BAJO,1
+25262728,Delfina,Flores Condori,38,Denuncia por invasión del pasaje común con la ampliación de una fachada de adobe construida fuera de la línea municipal.,ALTO,3
+45697835,Ricardina,Mendoza Vicente,69,Trámite de rectificación de linderos teóricos por error de digitación en el catastro de la gerencia de rentas municipales.,BAJO,1
+33669922,Modesta,Quispe Cárdenas,45,Solicitud de fiscalización a panadería por la emanación de ceniza fina debido al uso de leña no permitida en sus hornos.,ALTO,3
+25361403,Benigna,Yauri Gutiérrez,79,Poste caído provoca cortocircuitos sobre techos de paja de establos comunales.,CRITICO,4
+89230145,Avelino,Mamani Gutierrez,63,Requiero la emisión de una constancia de posesión actualizada para el trámite de instalación de agua potable.,BAJO,1
+88114478,Timoteo,Lázaro Huamán,66,Solicitud de asfalto en frío para rellenar un bache profundo ubicado frente a la salida del garaje municipal.,MEDIO,2
+11335599,Ermelinda,Vicente Chávez,54,Tramitación de certificado de compatibilidad de uso comercial para el funcionamiento de una botica independiente.,BAJO,1
+66667777,Rufina,Gutiérrez Vicente,52,Solicitud de retiro de cartel publicitario luminoso instalado con cables sueltos que causan chispas durante la lluvia.,ALTO,3
+67890189,Erminia,Fernández Soto,47,Solicitud de inspección a obra civil que realiza vaciado de techos altos sin haber instalado mallas de contención peatonal.,ALTO,3
+33334444,Serapio,Huamán Cárdenas,50,Solicitud de clausura de licorería que congrega personas de mal vivir libando licor en las veredas públicas.,ALTO,3
+85961235,Aniceto,Cárdenas Chávez,74,Derrumbe corta tubería de agua potable principal dejando sin servicio a servicios médicos públicos.,CRITICO,4
+99225588,Vitaliano,Fernández Soto,47,Solicitud de inspección a obra en construcción cuyos andamios se encuentran inclinados sobre los techos de casas vecinas.,ALTO,3
+11558823,Lucía,Huamán Cárdenas,35,Petición de donación de contenedores herméticos de plástico para el almacenamiento seguro de granos del proyecto productivo.,MEDIO,2
+89012301,Teodolinda,Quispe Zavala,69,Denuncia contra empresa eléctrica por instalar un poste de luz inclinado que roza peligrosamente el balcón de mi vivienda.,ALTO,3
+88114412,Valerio,Quispe Cárdenas,62,Solicito la autorización reglamentaria para colocar un toldo enrollable de lona sin publicidad frente al frontis de mi casa.,BAJO,1
+24354657,Zulma,Gutiérrez Chávez,45,Denuncia por funcionamiento de taller gráfico clandestino que emite fuertes olores a tinta y solventes inflamables.,ALTO,3
+52143699,Saturnino,Gómez Guerra,68,Bocatoma de hidroeléctrica obstruida por lodo deja sin suministro eléctrico a toda la cuenca.,CRITICO,4
+89018901,Clotilde,Rojas Cárdenas,67,Denuncia por obstrucción de la ciclovía y vereda con materiales de agregados de construcción depositados por una ferretería.,ALTO,3
+22334422,Leandra,Rojas Cárdenas,57,Denuncia por colocación de puestos ambulantes que obstruyen las puertas de acceso peatonal del centro médico.,ALTO,3
+45697801,Baudilio,Rojas Cárdenas,56,Queja contra cochera informal por almacenar balones de gas GLP al aire libre bajo el sol sin medidas de seguridad.,ALTO,3
+23546790,Fany,Cárdenas Flores,42,Petición de apoyo con plantas ornamentales geranios y ficus para arborizar las bermas centrales de la avenida.,MEDIO,2
+66907812,Fortunata,Colque Huanca,67,Tramitación ordinaria de la licencia para colocación de un anuncio publicitario luminoso en fachada de botica.,BAJO,1
+14253604,Eulogia,Vicente Soto,84,Compuerta dañada en represa inunda valles destruyendo cosechas listas para mercado.,CRITICO,4
+67819057,Priscila,Soto Ramos,35,Inscripción ordinaria extemporánea de nacimiento en el registro civil cumpliendo con la presentación formal de testigos de ley.,BAJO,1
+90123668,Asunta,Fernández Quispe,51,Solicito una constancia de no registrar adeudos tributarios corrientes ante la gerencia de administración de rentas.,BAJO,1
+10475875,Zenón,Alvares Huamán,77,Río Cañete desbordado inunda cultivos e ingresa a patios de viviendas de la zona baja.,CRITICO,4
+74125864,Petronila,Mendoza Soto,81,"Estructura vial cede tras lluvias, impidiendo el paso de vehículos de emergencia médica.",CRITICO,4
+77003366,Silvestre,Gutiérrez Mendoza,62,Queja formal contra restaurante por no realizar mantenimiento a su trampa de grasa inundando de malos olores la calle.,ALTO,3
+90010203,Petronila,Fernández Zavala,51,Solicitud de fiscalización a terminal informal que embarca pasajeros a mitad de la calle generando caos vehicular.,ALTO,3
+67901234,Timotea,Rojas Vicente,65,Petición de donación de tachos diferenciados para reciclaje de papel y plástico en el colegio del distrito.,MEDIO,2
+12131416,Nestor,Ramos Vicente,47,Solicitud de apoyo con un camión compactador para retirar residuos de poda masiva de áreas verdes residenciales.,MEDIO,2
+36521404,Baudilio,Fernández Ramos,79,Lodo desciende activamente por quebrada Huallampi hacia viviendas de zona baja.,CRITICO,4
+89012347,Benigna,Fernández Soto,60,Petición de donación de contenedores con tapa para evitar que los perros callejeros dispersen residuos.,MEDIO,2
+90129013,Silverio,Gutiérrez Mendoza,46,Solicitud de colocación de un tacho cilíndrico metálico fijo para papeles en las cercanías del mirador turístico alto.,MEDIO,2
+88002288,Casimiro,Fernández Soto,56,Trámite regular para la rectificación de la numeración de predio urbano por discordancia con los documentos de registros públicos.,BAJO,1
+22446622,Justo,Quispe Zavala,46,Petición de rectificación de error material ortográfico en el apellido paterno dentro de la partida de matrimonio del archivo.,BAJO,1
+26471896,Elena,Chávez Mendoza,63,Caída de rocas de gran tamaño daña severamente los techos de tres viviendas en Huñec.,CRITICO,4
+44770067,Julio,Gutiérrez Vicente,60,Solicito la visación y aprobación del plan de contingencia de seguridad básico para una feria gastronómica vecinal regulada.,BAJO,1
+45127898,Gregorio,Chamilco Vílchez,76,Rotura de tubería de agua inunda sótanos comerciales afectando cimientos estructurales.,CRITICO,4
+80012345,Modesta,Rojas Cárdenas,49,Denuncia por bloqueo deliberado de rampa de acceso para personas con discapacidad mediante exhibición de mercadería pesada.,ALTO,3
+81048293,Camilo,Ramos Quispe,56,Denuncia por la colocación de un quiosco de periódicos informal en medio de la vereda obstaculizando el paso de sillas de ruedas.,ALTO,3
+89523146,Valeriana,Salazar Rojas,67,Grietas masivas en vaso de contención del reservorio de agua potable generan fugas y peligro.,CRITICO,4
+25361479,Benigna,Yauri Gutiérrez,74,Chispas en cables rotos por caída de árbol amenazan con quemar almacenes de forraje secos.,CRITICO,4
+89562305,Valeriano,Salazar Rojas,72,"Reservorio de agua presenta grieta longitudinal, peligro de vaciado violento.",CRITICO,4
+12345670,Lino,Soto Huamán,53,Solicitud de desarenado de la vía auxiliar que conecta el centro poblado con la red vial asfaltada.,MEDIO,2
+77889911,Leandra,Rojas Cárdenas,55,Queja por la falta de tapas de concreto en buzones de desagüe recién aperturados por la constructora contratista.,ALTO,3
+11223378,Agapito,Chávez Gutiérrez,52,Solicito visación técnica de planos y memoria descriptiva para proceso notarial de prescripción adquisitiva de dominio.,BAJO,1
+23568916,Clotilde,Yauri Vilca,81,Poste de alta tensión a punto de caer genera riesgo eléctrico severo en zona pública.,CRITICO,4
+92930416,Gisela,Ramos Soto,36,Petición de asignación de un operario de limpieza pública permanente para el cuidado integral de la plazuela.,MEDIO,2
+15984727,Héctor,Rojas Gutiérrez,58,Deslizamiento en Callanca amenaza con sepultar canal que surte de agua potable.,CRITICO,4
+55667812,Braulio,Chávez Gutiérrez,71,Petición de rectificación de error material de digitación en el nombre del cónyuge dentro de la partida de matrimonio.,BAJO,1
+90341256,Vielka,Alvarado Paucar,30,Solicito información de transparencia sobre la ejecución presupuestal del programa de vaso de leche del trimestre anterior.,BAJO,1
+96574128,Sotero,Ramos Zavala,63,Colapso del colector principal de desagüe inunda con aguas negras las calles aldedañas al mercado.,CRITICO,4
+22558811,Hermógenes,Soto Huamán,66,Denuncia por la presencia de montículos de desmonte de construcción abandonados frente al local comunal del distrito.,ALTO,3
+11573403,Avelino,Mamani Gutierrez,62,Solicitud de colocación de barandas de seguridad de madera en el sendero peatonal que sube hacia el mirador alto.,MEDIO,2
+55667788,Primitiva,Rojas Flores,69,Petición de apoyo con herramientas manuales palas y picos para la limpieza comunitaria del parque central.,MEDIO,2
+89652301,Genoveva,Zavala Ramos,84,Deslizamiento destruye canal de riego ganadero dejando sin agua a establos de Carania.,CRITICO,4
+34657891,Amador,Gutiérrez Rojas,57,Solicitud de revisión preventiva del cableado de los reflectores de la losa deportiva para evitar cortocircuitos.,MEDIO,2
+15426301,Amadeo,Mendoza Rivera,75,"Tramo de carretera turística destruido por erosión, incomunicando hoteles y cabañas.",CRITICO,4
+34586724,Adolfo,Gutiérrez Mendoza,56,Petición de fraccionamiento de la deuda tributaria del presente ejercicio fiscal referida exclusivamente a tasas de arbitrios.,BAJO,1
+66992277,Casimiro,Chávez Gutiérrez,57,Solicitud de demolición de una tapia de adobe antigua agrietada con alto riesgo de desplome sobre la vía pública vecinal.,ALTO,3
+23456723,Hermógenes,Huamán Rojas,58,Denuncia contra taller de motos que prueba motores sin silenciador en el pasaje peatonal provocando ruido ensordecedor.,ALTO,3
+25143692,Modesto,Huarcaya Cueva,74,Lluvias torrenciales causan pérdida de plataforma en camino vecinal aislando a Carania.,CRITICO,4
+45876944,Modesta,Chávez Gutiérrez,47,Solicito la actualización de datos del titular del inmueble en el padrón predial tras un proceso notarial de sucesión intestada.,BAJO,1
+45697844,Apolonaria,Rojas Cárdenas,58,Queja contra centro estético por desechar agujas y residuos biológicos directamente en las bolsas de basura comunes.,ALTO,3
+99001134,Zacarías,Mendoza Vicente,53,Petición de colocación de carteles de prohibido estacionar frente a las puertas de acceso de emergencia del hospital.,MEDIO,2
+47158298,Marciana,Vilcapuma Espíritu,73,Huaico inunda canales agrícolas con lodo espeso bloqueando riego en San Jerónimo.,CRITICO,4
+45127896,Gregorio,Chamilco Vílchez,75,Ruptura violenta de tubería matriz de agua genera un pozo profundo en la avenida principal inundando sótanos de comercios locales.,CRITICO,4
+35704691,Isidro,Chávez Gutiérrez,52,Solicitud de inspección a obra en construcción que no cuenta con cerco perimétrico ni mallas contra caída de ladrillos.,ALTO,3
+99001156,Clara,Chávez Gutiérrez,36,Petición de talleres lúdicos de manualidades y ajedrez para niños dictados en el local comunal los días sábados.,MEDIO,2
+26593748,Estela,Suyo Palomino,39,Denuncia por instalación clandestina de tubería de desagüe que vierte directamente a un canchón abandonado del barrio.,ALTO,3
+33445578,Lucio,Soto Huamán,64,Petición de nivelación menor con motoniveladora municipal en el acceso vial rústico hacia las chacras productoras.,MEDIO,2
+23475613,Teodosia,Chávez Gutiérrez,67,Consulta formal al área de planeamiento sobre el estado actual de los proyectos aprobados en el presupuesto participativo del año.,BAJO,1
+57913579,Nélida,Pilco Vilca,36,Solicitud de clausura de bar comunal que funciona sin licencia al costado de un nido de niños de educación inicial.,ALTO,3
+22334490,Zacarías,Fernández Soto,56,Petición de fraccionamiento de la deuda del impuesto predial corriente debido a dificultades económicas familiares.,BAJO,1
+50671248,Timotea,Cárdenas Zavala,81,Solicitud de evacuación de emergencia por agrietamiento estructural grave en las bases del puente peatonal.,CRITICO,4
+45876921,Feliciana,Chura Maquera,57,Petición de fraccionamiento de deuda por concepto de multas administrativas de baja complejidad del año pasado.,BAJO,1
+91122234,Amador,Gutiérrez Rojas,57,Solicitud de evaluación de un muro perimetral de un colegio que presenta una inclinación peligrosa hacia la calle.,ALTO,3
+90123490,Apolonaria,Quispe Zavala,63,Solicitud de fiscalización a un taller de lavado de ropa industrial que vierte aguas con tintes en la acequia del pueblo.,ALTO,3
+47851201,Restituto,Chamilco Flores,72,Fuego forestal incontrolable avanza muy cerca del depósito de GLP de la comunidad.,CRITICO,4
+23586914,Clodoaldo,Yauri Vilca,80,Caída de poste de alta tensión sobre la vía pública genera chispas y amaga cortocircuito cerca de viviendas.,CRITICO,4
+63215478,Benita,López Rivera,63,Agrietamiento súbito en el vaso de la represa comunal genera temor de desborde y afectación al valle.,CRITICO,4
+88990023,Santusa,Gutiérrez Mendoza,42,Solicitud de inspección técnica preventiva en las estructuras de los arcos metálicos de fútbol del parque central.,MEDIO,2
+85142641,Casilda,Paucar Raymundo,85,Posta de salud de Huangáscar con bases inundadas presenta peligro de colapso de muros.,CRITICO,4
+57913702,Valeriano,Mendoza Vicente,56,Solicito una constancia de no registrar adeudos tributarios corrientes ante la gerencia de administración tributaria.,BAJO,1
+70142539,Carlos,Mendoza Huamán,50,Hundimiento en asfalto de vía principal pone en peligro de volcadura a vehículos.,CRITICO,4
+85961203,Aniceto,Cárdenas Chávez,75,Derrumbe rompe tuberías principales dejando sin agua potable a la población urbana.,CRITICO,4
+82159304,Teodosia,López Huamán,66,Denuncia contra lavandería por usar químicos corrosivos cuyo olor traspasa las paredes afectando a niños asmáticos.,ALTO,3
+78798081,Serafina,Quispe Tacuri,72,Queja contra restaurante por arrojar desperdicios de comida en la acequia del pueblo provocando atoros recurrentes.,ALTO,3
+66003377,Zacarías,Mendoza Vicente,53,Solicitud de retiro de cables de alta tensión caídos en la loza deportiva tras el impacto fortuito de un camión.,ALTO,3
+25614378,Teófila,Lázaro Fernández,68,"Alerta por huaico mantiene bloqueada la carretera de acceso a Laraos, impidiendo paso de ambulancias de urgencia.",CRITICO,4
+85142642,Casilda,Paucar Raymundo,86,Filtración crítica de agua pluvial daña cimientos de la posta médica de Huangáscar.,CRITICO,4
